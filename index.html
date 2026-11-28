@@ -367,6 +367,13 @@ section .wrap-narrow{max-width:1120px !important;}
 .tl-date{text-align:left; color:var(--accent); font-size:13.5px;}
 .services-list p,.services-list p:last-child{border:0;}
 nav{border-bottom:0; box-shadow:none;}
+#audit{border:0 !important;}
+#projects{background:var(--bg);}
+#experience{background:var(--bg-soft);}
+#skills{background:var(--bg);}
+#about{background:var(--bg-soft);}
+#education{background:var(--bg);}
+#services{background:var(--bg-soft);}
 footer.contact{text-align:left;}
 footer.contact .wrap-narrow{max-width:1120px;}
 footer.contact p{margin-left:0;}
@@ -445,6 +452,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </aside>
 </header>
+
+<section id="audit" aria-labelledby="audit-title">
+<div class="wrap">
+<div class="audit-grid">
+<div>
+<h2 id="audit-title">Recevez un vrai rapport SEO de votre site en une minute</h2>
+<p class="lead">Entrez l'adresse de votre site : vous obtenez une note sur 100 et la liste des corrections à faire en priorité.</p>
+<form id="audit-form" class="audit-form" novalidate>
+<label for="audit-url" class="sr">Adresse du site</label>
+<input id="audit-url" type="url" inputmode="url" autocomplete="url" placeholder="votre-entreprise.fr" required>
+<button type="submit">Lancer l'audit</button>
+</form>
+<label for="audit-kw" class="audit-kw-l">Mots-clés à tester pour les positions Google (facultatif, séparés par des virgules)</label>
+<input id="audit-kw" class="audit-kw" type="text" maxlength="200" placeholder="ex. consultant SEO, Kevin Nsamè, audit SEO">
+<p class="small"><button type="button" id="audit-self" class="audit-self">Ou auditez ce portfolio</button></p>
+<p class="small" style="margin-top:22px">Données de vitesse de Google et robot d'exploration que j'ai développé moi-même.</p>
+</div>
+<div id="audit-panel" class="audit-panel" aria-live="polite">
+<div class="wait-card"><div class="wait-ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/></svg><span>?</span></div><p class="wait-t">Votre note sur 100 s'affichera ici.</p><p class="wait-s">Comptez une minute environ après avoir lancé l'audit.</p></div>
+</div>
+</div>
+</div>
+</section>
 
 <section id="projects" class="soft" aria-labelledby="projects-title">
 <div class="wrap">
@@ -712,29 +742,6 @@ Votre navigateur ne supporte pas la lecture vidéo.
 <li>Design motion et After Effects</li>
 <li>Certification TOSA Photoshop</li>
 </ul>
-</div>
-</div>
-</div>
-</section>
-
-<section id="audit" aria-labelledby="audit-title">
-<div class="wrap">
-<div class="audit-grid">
-<div>
-<h2 id="audit-title">Recevez un vrai rapport SEO de votre site en une minute</h2>
-<p class="lead">Entrez l'adresse de votre site : vous obtenez une note sur 100 et la liste des corrections à faire en priorité.</p>
-<form id="audit-form" class="audit-form" novalidate>
-<label for="audit-url" class="sr">Adresse du site</label>
-<input id="audit-url" type="url" inputmode="url" autocomplete="url" placeholder="votre-entreprise.fr" required>
-<button type="submit">Lancer l'audit</button>
-</form>
-<label for="audit-kw" class="audit-kw-l">Mots-clés à tester pour les positions Google (facultatif, séparés par des virgules)</label>
-<input id="audit-kw" class="audit-kw" type="text" maxlength="200" placeholder="ex. consultant SEO, Kevin Nsamè, audit SEO">
-<p class="small"><button type="button" id="audit-self" class="audit-self">Ou auditez ce portfolio</button></p>
-<p class="small" style="margin-top:22px">Données de vitesse de Google et robot d'exploration que j'ai développé moi-même.</p>
-</div>
-<div id="audit-panel" class="audit-panel" aria-live="polite">
-<div class="wait-card"><div class="wait-ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/></svg><span>?</span></div><p class="wait-t">Votre note sur 100 s'affichera ici.</p><p class="wait-s">Comptez une minute environ après avoir lancé l'audit.</p></div>
 </div>
 </div>
 </div>
