@@ -48,7 +48,7 @@
 "inLanguage": "fr-FR",
 "isPartOf": {"@id": "https://kevinnsame.github.io/#website"},
 "mainEntity": {"@id": "https://kevinnsame.github.io/#person"},
-"dateModified": "2026-11-05"
+"dateModified": "2026-11-28"
 },
 {
 "@type": "Person",
@@ -66,7 +66,7 @@
 "alumniOf": {"@type": "EducationalOrganization", "name": "Digital School of Paris"},
 "knowsLanguage": ["fr", "en"],
 "knowsAbout": ["SEO", "GEO (Generative Engine Optimization)", "SEA", "Google Ads", "Meta Ads", "Google Analytics 4", "Google Tag Manager", "Google Search Console", "Looker Studio", "SEMrush", "Airtable", "PrestaShop", "Agents IA pour le marketing", "Webmarketing", "Création de contenu", "Montage vidéo"],
-"sameAs": ["https://www.linkedin.com/in/kevin-nsame-89b61b1b2"],
+"sameAs": ["https://www.linkedin.com/in/kevin-nsame-89b61b1b2", "https://github.com/kevinnsame"],
 "makesOffer": [
 {"@type": "Offer", "itemOffered": {"@id": "https://kevinnsame.github.io/consultant-seo-yvelines.html#service"}},
 {"@type": "Offer", "itemOffered": {"@id": "https://kevinnsame.github.io/consultant-sea-google-ads-yvelines.html#service"}},
@@ -76,6 +76,9 @@
 ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
 :root{
 --bg:#ffffff;
@@ -314,6 +317,75 @@ nav ul li a.lang-link{color:var(--accent); font-weight:500;}
 
 :focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* refonte 2026-11 : typo Plex, mise en page asymétrique, mêmes couleurs */
+body{font-family:"IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;}
+.num,.hero-proof b,.fact .num,.tl-date,.strip-item .value{font-family:"IBM Plex Mono", ui-monospace, Menlo, monospace; letter-spacing:-0.02em;}
+.wrap{max-width:1120px;}
+nav{background:rgba(255,255,255,0.92);}
+nav .wrap{height:58px;}
+nav .brand{font-size:15px; font-weight:700;}
+nav ul{gap:26px;}
+nav ul li a{font-size:14px; color:var(--text);}
+nav ul li a:hover{color:var(--accent);}
+header.hero{display:grid; grid-template-columns:minmax(0,1fr) 360px; column-gap:72px; align-items:start; max-width:1120px; margin:0 auto; padding:88px 24px 96px; text-align:left; background:none;}
+header.hero > *{grid-column:1;}
+header.hero > .hero-side{grid-column:2; grid-row:1 / span 8; align-self:start;}
+header.hero .eyebrow{font-size:14px; font-weight:600; color:var(--accent); margin-bottom:20px;}
+header.hero h1.hero-claim{font-size:clamp(36px,4.6vw,60px); line-height:1.04; letter-spacing:-0.035em; max-width:none; margin:0 0 24px; text-align:left;}
+header.hero p.subtitle{margin:0 0 36px; max-width:560px; font-size:19px; line-height:1.55;}
+header.hero .cta-row{justify-content:flex-start;}
+header.hero .greet{justify-content:flex-start; margin:0 0 18px;}
+.hero-audit{margin:0 0 28px;}
+.btn{border-radius:8px; padding:13px 22px; font-weight:600;}
+.btn-secondary{background:transparent; color:var(--text); box-shadow:inset 0 0 0 1.5px var(--text);}
+.btn-secondary:hover{background:var(--text); color:#fff;}
+.hero-side{background:var(--bg-soft); border-radius:10px; padding:28px 28px 8px;}
+.id-card{display:flex; align-items:center; gap:16px; margin-bottom:22px;}
+.hero-side .photo-wrap{width:72px; height:72px; margin:0; box-shadow:none; border:0; flex:none;}
+.id-name{font-weight:700; font-size:17px;}
+.id-status{font-size:13.5px; color:var(--text-soft); display:flex; align-items:center; gap:8px; margin-top:2px;}
+.live{width:8px; height:8px; border-radius:50%; background:#1a9e55; flex:none;}
+.hero-side .hero-proof{display:block; margin:0; max-width:none;}
+.hero-side .hero-proof a{display:grid; grid-template-columns:96px 1fr; gap:14px; align-items:baseline; padding:14px 0;}
+.hero-side .hero-proof b{font-size:30px; color:var(--accent);}
+.hero-side .hero-proof span{max-width:none; font-size:14px; color:var(--text);}
+section{padding:88px 0;}
+.section-head{text-align:left; margin-bottom:44px;}
+.section-head p{margin-left:0;}
+.section-head h2,footer.contact h2{letter-spacing:-0.03em;}
+.fact,.skill-card,.project-card,.edu-card{border-radius:10px;}
+.project-card.focus{box-shadow:inset 0 0 0 2px var(--accent);}
+.skill-card li::before{width:10px; height:2px; border-radius:0; top:0.75em;}
+.timeline{margin:0; max-width:820px;}
+.timeline::before{display:none;}
+section .wrap-narrow{max-width:1120px !important;}
+.strip{justify-content:flex-start; gap:56px;}
+.strip-item{text-align:left;}
+.tl-dot{display:none;}
+.tl-item{grid-template-columns:150px 1fr;}
+.tl-date{text-align:left; color:var(--accent); font-size:13.5px;}
+.services-list p,.services-list p:last-child{border:0;}
+nav{border-bottom:0; box-shadow:none;}
+footer.contact{text-align:left;}
+footer.contact .wrap-narrow{max-width:1120px;}
+footer.contact p{margin-left:0;}
+.contact-links{justify-content:flex-start;}
+.contact-links a{border-radius:8px;}
+@media (max-width: 900px){
+header.hero{grid-template-columns:1fr; padding:48px 20px 64px;}
+header.hero > .hero-side{grid-column:1; grid-row:auto; margin-top:40px;}
+nav ul li:nth-child(3), nav ul li:nth-child(4){display:none;}
+}
+@media (max-width: 720px){
+nav ul{gap:14px;}
+nav ul li{display:none !important;}
+nav ul li:nth-child(1), nav ul li:nth-child(5), nav ul li:nth-child(6){display:list-item !important;}
+header.hero h1.hero-claim{font-size:34px;}
+.hero-side{padding:22px 20px 6px;}
+.hero-side .hero-proof a{grid-template-columns:92px 1fr; text-align:left;}
+.hero-side .hero-proof b{font-size:26px; white-space:nowrap;}
+}
 </style>
 <link rel="stylesheet" href="/assets/plus.css">
 <script src="/assets/plus.js" defer></script>
@@ -336,14 +408,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="wrap">
 <div class="brand">Kevin Nsamè</div>
 <ul>
-<li><a href="#about">À propos</a></li>
-<li><a href="#skills">Compétences</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="#audit">Audit gratuit</a></li>
-<li><a href="#projects">Projets</a></li>
+<li><a href="#projects">Résultats</a></li>
 <li><a href="#experience">Expérience</a></li>
-<li><a href="#education">Formation</a></li>
-<li><a href="#geo">GEO</a></li>
+<li><a href="#skills">Compétences</a></li>
+<li><a href="webanalyse.html">Tableau de bord</a></li>
 <li><a href="#contact">Contact</a></li>
 <li class="lang-item"><a class="lang-link" href="/en/" hreflang="en" lang="en">English</a></li>
 </ul>
@@ -352,153 +420,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main>
 <header class="hero">
-<div class="photo-wrap">
-<img src="photo.jpg" width="480" height="480" alt="Portrait de Kevin Nsamè, chargé de marketing digital" fetchpriority="high">
-</div>
-<div class="eyebrow">Kevin Nsamè, chargé de marketing digital</div>
+<div class="eyebrow">Chargé de marketing digital · SEO, GEO, SEA, webanalyse</div>
 <h1 class="hero-claim">+47 % de leads avec Google Ads, et <em>chaque conversion mesurée</em> dans GA4</h1>
 <p class="subtitle">J'attire le trafic (SEO, GEO, Google Ads), je suis chaque formulaire, appel et téléchargement dans GA4 et Tag Manager, et je produis les contenus qui convertissent.</p>
 <div id="hero-audit" class="hero-audit" hidden></div>
-<div class="hero-proof">
-<a href="etudes-de-cas/sea-castles-technology.html"><b>+47 %</b><span>de leads avec Google Ads</span></a>
-<a href="etudes-de-cas/seo-amada-europe.html"><b>4</b><span>mots-clés en 1re position sur Google</span></a>
-<a href="webanalyse.html"><b>En direct</b><span>le tableau de bord GA4 de ce site</span></a>
-</div>
 <div class="cta-row">
 <a class="btn btn-primary" href="#contact">Me contacter</a>
 <a class="btn btn-secondary" href="#projects">Voir mes résultats</a>
 </div>
+<aside class="hero-side" aria-label="En bref">
+<div class="id-card">
+<div class="photo-wrap">
+<img src="photo.jpg" width="480" height="480" alt="Portrait de Kevin Nsamè, chargé de marketing digital" fetchpriority="high">
+</div>
+<div class="id-text">
+<p class="id-name">Kevin Nsamè</p>
+<p class="id-status"><span class="live"></span>Disponible immédiatement, partout en France</p>
+</div>
+</div>
+<div class="hero-proof">
+<a href="etudes-de-cas/sea-castles-technology.html"><b>+47 %</b><span>de leads en deux mois avec Google Ads</span></a>
+<a href="etudes-de-cas/seo-amada-europe.html"><b>4</b><span>mots-clés en 1re position sur Google</span></a>
+<a href="webanalyse.html"><b>3 ans</b><span>d'acquisition et de webanalyse, tableau de bord Looker Studio de ce site en direct</span></a>
+</div>
+</aside>
 </header>
-
-<section id="about" aria-labelledby="about-title">
-<div class="wrap">
-<div class="section-head">
-<h2 id="about-title">À propos</h2>
-</div>
-<div class="about-grid">
-<div>
-<p>Je pilote l'acquisition de trafic et la génération de leads, contenus compris : campagnes SEO et SEA, optimisation pour les moteurs IA et suivi des résultats dans GA4, Tag Manager et Looker Studio. Les visuels, les vidéos et les newsletters, je les produis moi-même.</p>
-<p>Disponible immédiatement, je cherche une opportunité en tant que chargé de marketing digital ou de chargé d'acquisition digitale. Je prends aussi des missions de consultant SEO et SEA.</p>
-<p>Côté chiffres, je construis le plan de marquage dans Tag Manager, je configure les événements GA4 (formulaires, appels, téléchargements de fiches) et je monte les tableaux de bord Looker Studio qui servent à décider. Côté création, je travaille sur Photoshop, Illustrator, Premiere Pro et After Effects.</p>
-</div>
-<div class="facts">
-<div class="fact">
-<div class="num">+47 %</div>
-<div class="label">de leads grâce aux campagnes Google Ads (Castles Technology)</div>
-</div>
-<div class="fact">
-<div class="num">4</div>
-<div class="label">mots-clés stratégiques en 1ère position sur Google (AMADA Europe)</div>
-</div>
-<div class="fact">
-<div class="num">3 ans</div>
-<div class="label">en marketing digital, chez AMADA Europe puis Castles Technology</div>
-</div>
-<div class="fact">
-<div class="num">GA4 + GTM</div>
-<div class="label">plan de marquage, suivi des conversions et tableaux de bord Looker Studio (<a href="webanalyse.html" style="color:var(--accent)">voir celui de ce site</a>)</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<section id="audit" aria-labelledby="audit-title">
-<div class="wrap">
-<div class="audit-grid">
-<div>
-<h2 id="audit-title">Recevez un vrai rapport SEO de votre site en une minute</h2>
-<p class="lead">Entrez l'adresse de votre site : vous obtenez une note sur 100 et la liste des corrections à faire en priorité.</p>
-<form id="audit-form" class="audit-form" novalidate>
-<label for="audit-url" class="sr">Adresse du site</label>
-<input id="audit-url" type="url" inputmode="url" autocomplete="url" placeholder="votre-entreprise.fr" required>
-<button type="submit">Lancer l'audit</button>
-</form>
-<label for="audit-kw" class="audit-kw-l">Mots-clés à tester pour les positions Google (facultatif, séparés par des virgules)</label>
-<input id="audit-kw" class="audit-kw" type="text" maxlength="200" placeholder="ex. consultant SEO, Kevin Nsamè, audit SEO">
-<p class="small"><button type="button" id="audit-self" class="audit-self">Ou auditez ce portfolio</button></p>
-<p class="small" style="margin-top:22px">Données de vitesse de Google et robot d'exploration que j'ai développé moi-même.</p>
-</div>
-<div id="audit-panel" class="audit-panel" aria-live="polite">
-<div class="wait-card"><div class="wait-ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/></svg><span>?</span></div><p class="wait-t">Votre note sur 100 s'affichera ici.</p><p class="wait-s">Comptez une minute environ après avoir lancé l'audit.</p></div>
-</div>
-</div>
-</div>
-</section>
-
-<section id="skills" class="soft" aria-labelledby="skills-title">
-<div class="wrap">
-<div class="section-head">
-<h2 id="skills-title">Compétences</h2>
-</div>
-<div class="skills-grid">
-<div class="skill-card">
-<h3>Acquisition : SEO, GEO, SEA</h3>
-<ul>
-<li>SEA Google Ads (Search, Display, Shopping, Vidéo, Remarketing)</li>
-<li>SEO technique et éditorial</li>
-<li>GEO : visibilité dans les moteurs IA (ChatGPT, Perplexity, AI Overviews)</li>
-<li>Déploiement d'agents IA pour automatiser des workflows marketing</li>
-</ul>
-</div>
-<div class="skill-card">
-<h3>Webanalyse et tracking</h3>
-<ul>
-<li>Plan de marquage et événements GA4</li>
-<li>Google Tag Manager : formulaires, clics e-mail et téléphone, téléchargements</li>
-<li>Tableaux de bord Looker Studio et reporting des KPI</li>
-<li>Search Console, Matomo, audits Core Web Vitals</li>
-</ul>
-</div>
-<div class="skill-card">
-<h3>Outils &amp; plateformes</h3>
-<ul>
-<li>Google Analytics 4, Tag Manager, Google Ads, Looker Studio</li>
-<li>SEMrush, Matomo, Airtable</li>
-<li>WordPress, Typo3, PrestaShop, Mailchimp</li>
-<li>Google Search Console</li>
-</ul>
-</div>
-<div class="skill-card">
-<h3>Création &amp; contenu</h3>
-<ul>
-<li>Photoshop, Illustrator, InDesign</li>
-<li>Première Pro, After Effects</li>
-<li>Rédaction web et réseaux sociaux</li>
-<li>Conception de supports de communication</li>
-</ul>
-</div>
-</div>
-<div class="strip">
-<div class="strip-item">
-<div class="label">Langues</div>
-<div class="value">Français natif, anglais B2</div>
-</div>
-<div class="strip-item">
-<div class="label">Qualités</div>
-<div class="value">Rigueur, agilité, créativité</div>
-</div>
-<div class="strip-item">
-<div class="label">Centre d'intérêt</div>
-<div class="value">Cinéma</div>
-</div>
-</div>
-</div>
-</section>
-
-<section id="services" aria-labelledby="services-title">
-<div class="wrap-narrow">
-<div class="section-head">
-<h2 id="services-title">Services</h2>
-</div>
-<div class="svc2">
-<a class="svc2-col" href="consultant-seo-yvelines.html"><span class="svc2-t">Consultant SEO et référenceur naturel</span><span class="svc2-d">Audit technique, mots-clés, optimisation des pages, contenus et netlinking.</span></a>
-<a class="svc2-col" href="consultant-sea-google-ads-yvelines.html"><span class="svc2-t">Consultant SEA Google Ads</span><span class="svc2-d">Campagnes Search et remarketing, suivi des conversions dans GA4 et Tag Manager.</span></a>
-<a class="svc2-col" href="creation-contenu-digital.html"><span class="svc2-t">Création de contenu digital</span><span class="svc2-d">Vidéos, visuels, brochures, newsletters et rédaction web.</span></a>
-<a class="svc2-col" href="webanalyse.html"><span class="svc2-t">Webanalyse</span><span class="svc2-d">Suivi des conversions dans GA4 et Tag Manager, tableaux de bord Data Studio et reporting des KPI.</span></a>
-</div>
-</div>
-</section>
 
 <section id="projects" class="soft" aria-labelledby="projects-title">
 <div class="wrap">
@@ -652,6 +598,99 @@ Votre navigateur ne supporte pas la lecture vidéo.
 </div>
 </section>
 
+<section id="skills" class="soft" aria-labelledby="skills-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="skills-title">Compétences</h2>
+</div>
+<div class="skills-grid">
+<div class="skill-card">
+<h3>Acquisition : SEO, GEO, SEA</h3>
+<ul>
+<li>SEA Google Ads (Search, Display, Shopping, Vidéo, Remarketing)</li>
+<li>SEO technique et éditorial</li>
+<li>GEO : visibilité dans les moteurs IA (ChatGPT, Perplexity, AI Overviews)</li>
+<li>Déploiement d'agents IA pour automatiser des workflows marketing</li>
+</ul>
+</div>
+<div class="skill-card">
+<h3>Webanalyse et tracking</h3>
+<ul>
+<li>Plan de marquage et événements GA4</li>
+<li>Google Tag Manager : formulaires, clics e-mail et téléphone, téléchargements</li>
+<li>Tableaux de bord Looker Studio et reporting des KPI</li>
+<li>Search Console, Matomo, audits Core Web Vitals</li>
+</ul>
+</div>
+<div class="skill-card">
+<h3>Outils &amp; plateformes</h3>
+<ul>
+<li>Google Analytics 4, Tag Manager, Google Ads, Looker Studio</li>
+<li>SEMrush, Matomo, Airtable</li>
+<li>WordPress, Typo3, PrestaShop, Mailchimp</li>
+<li>Google Search Console</li>
+</ul>
+</div>
+<div class="skill-card">
+<h3>Création &amp; contenu</h3>
+<ul>
+<li>Photoshop, Illustrator, InDesign</li>
+<li>Première Pro, After Effects</li>
+<li>Rédaction web et réseaux sociaux</li>
+<li>Conception de supports de communication</li>
+</ul>
+</div>
+</div>
+<div class="strip">
+<div class="strip-item">
+<div class="label">Langues</div>
+<div class="value">Français natif, anglais B2</div>
+</div>
+<div class="strip-item">
+<div class="label">Qualités</div>
+<div class="value">Rigueur, agilité, créativité</div>
+</div>
+<div class="strip-item">
+<div class="label">Centre d'intérêt</div>
+<div class="value">Cinéma</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" aria-labelledby="about-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="about-title">À propos</h2>
+</div>
+<div class="about-grid">
+<div>
+<p>Je pilote l'acquisition de trafic et la génération de leads, contenus compris : campagnes SEO et SEA, optimisation pour les moteurs IA et suivi des résultats dans GA4, Tag Manager et Looker Studio. Les visuels, les vidéos et les newsletters, je les produis moi-même.</p>
+<p>Disponible immédiatement, je cherche une opportunité en tant que chargé de marketing digital ou de chargé d'acquisition digitale. Je prends aussi des missions de consultant SEO et SEA.</p>
+<p>Côté chiffres, je construis le plan de marquage dans Tag Manager, je configure les événements GA4 (formulaires, appels, téléchargements de fiches) et je monte les tableaux de bord Looker Studio qui servent à décider. Côté création, je travaille sur Photoshop, Illustrator, Premiere Pro et After Effects.</p>
+</div>
+<div class="facts">
+<div class="fact">
+<div class="num">+47 %</div>
+<div class="label">de leads grâce aux campagnes Google Ads (Castles Technology)</div>
+</div>
+<div class="fact">
+<div class="num">4</div>
+<div class="label">mots-clés stratégiques en 1ère position sur Google (AMADA Europe)</div>
+</div>
+<div class="fact">
+<div class="num">3 ans</div>
+<div class="label">en marketing digital, chez AMADA Europe puis Castles Technology</div>
+</div>
+<div class="fact">
+<div class="num">GA4 + GTM</div>
+<div class="label">plan de marquage, suivi des conversions et tableaux de bord Looker Studio (<a href="webanalyse.html" style="color:var(--accent)">voir celui de ce site</a>)</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <section id="education" class="soft" aria-labelledby="education-title">
 <div class="wrap">
 <div class="section-head">
@@ -678,23 +717,42 @@ Votre navigateur ne supporte pas la lecture vidéo.
 </div>
 </section>
 
-<section id="geo" aria-labelledby="geo-title">
-<div class="wrap geo-grid">
-<div class="geo-intro">
-<h2 id="geo-title">Demandez aux IA qui je suis</h2>
-<p>ChatGPT, Perplexity et les AI Overviews de Google résument des pages au lieu de lister des liens. Pour qu'ils parlent de moi correctement, ce site leur donne deux sources propres : un balisage Schema.org Person dans le code et un fichier <a href="/llms.txt">llms.txt</a> qui résume mon parcours en texte brut.</p>
+<section id="audit" aria-labelledby="audit-title">
+<div class="wrap">
+<div class="audit-grid">
+<div>
+<h2 id="audit-title">Recevez un vrai rapport SEO de votre site en une minute</h2>
+<p class="lead">Entrez l'adresse de votre site : vous obtenez une note sur 100 et la liste des corrections à faire en priorité.</p>
+<form id="audit-form" class="audit-form" novalidate>
+<label for="audit-url" class="sr">Adresse du site</label>
+<input id="audit-url" type="url" inputmode="url" autocomplete="url" placeholder="votre-entreprise.fr" required>
+<button type="submit">Lancer l'audit</button>
+</form>
+<label for="audit-kw" class="audit-kw-l">Mots-clés à tester pour les positions Google (facultatif, séparés par des virgules)</label>
+<input id="audit-kw" class="audit-kw" type="text" maxlength="200" placeholder="ex. consultant SEO, Kevin Nsamè, audit SEO">
+<p class="small"><button type="button" id="audit-self" class="audit-self">Ou auditez ce portfolio</button></p>
+<p class="small" style="margin-top:22px">Données de vitesse de Google et robot d'exploration que j'ai développé moi-même.</p>
 </div>
-<div class="geo-ask">
-<p class="geo-q">« Qui est Kevin Nsamè, chargé de marketing digital ? »</p>
-<div class="geo-btns">
-<a id="ask-pplx" target="_blank" rel="noopener" href="https://www.perplexity.ai/search?q=Qui%20est%20Kevin%20Nsam%C3%A8%2C%20charg%C3%A9%20de%20marketing%20digital%20%3F">Demander à Perplexity</a>
-<a id="ask-gpt" target="_blank" rel="noopener" href="https://chatgpt.com/?q=Qui%20est%20Kevin%20Nsam%C3%A8%2C%20charg%C3%A9%20de%20marketing%20digital%20%3F%20Cherche%20sur%20le%20web.">Demander à ChatGPT</a>
+<div id="audit-panel" class="audit-panel" aria-live="polite">
+<div class="wait-card"><div class="wait-ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/></svg><span>?</span></div><p class="wait-t">Votre note sur 100 s'affichera ici.</p><p class="wait-s">Comptez une minute environ après avoir lancé l'audit.</p></div>
 </div>
 </div>
 </div>
 </section>
 
-
+<section id="services" aria-labelledby="services-title">
+<div class="wrap-narrow">
+<div class="section-head">
+<h2 id="services-title">Services</h2>
+</div>
+<div class="svc2">
+<a class="svc2-col" href="consultant-seo-yvelines.html"><span class="svc2-t">Consultant SEO et référenceur naturel</span><span class="svc2-d">Audit technique, mots-clés, optimisation des pages, contenus et netlinking.</span></a>
+<a class="svc2-col" href="consultant-sea-google-ads-yvelines.html"><span class="svc2-t">Consultant SEA Google Ads</span><span class="svc2-d">Campagnes Search et remarketing, suivi des conversions dans GA4 et Tag Manager.</span></a>
+<a class="svc2-col" href="creation-contenu-digital.html"><span class="svc2-t">Création de contenu digital</span><span class="svc2-d">Vidéos, visuels, brochures, newsletters et rédaction web.</span></a>
+<a class="svc2-col" href="webanalyse.html"><span class="svc2-t">Webanalyse</span><span class="svc2-d">Suivi des conversions dans GA4 et Tag Manager, tableaux de bord Looker Studio et reporting des KPI.</span></a>
+</div>
+</div>
+</section>
 </main>
 
 <footer class="contact" id="contact">
