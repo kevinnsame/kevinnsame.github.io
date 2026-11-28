@@ -441,7 +441,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
   calc();
 })();
 
-/* Plan des 90 premiers jours, construit à partir de l'audit automatique (?e=Entreprise&d=domaine) */
+/* Plan des 90 premiers jours : affichage immédiat, instantané /plans/<domaine>.json si présent, sinon enrichi par l'audit en direct */
 (function(){
   var e="", p="", d="";
   try{ e=sessionStorage.getItem("kn_e")||""; p=sessionStorage.getItem("kn_p")||""; d=sessionStorage.getItem("kn_d")||""; }catch(x){}
@@ -450,17 +450,17 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
 
   var L = EN ? {
     kicker:"Prepared for "+e, title:"My first 90 days at "+e,
-    lead:"Built from the audit of "+d+" that ran when you opened this page. I will refine it with your real data in the first week.",
-    wait:"The audit of "+d+" is running. The plan appears here in about a minute.",
-    fail:"The audit of "+d+" could not finish, so this plan stays general.",
+    lead:"Built from the audit of "+d+". I will refine it with your real data in the first week.",
     ph:["Days 1 to 30","Days 31 to 60","Days 61 to 90"],
     pt:["Diagnose and fix the quick wins","Activate the first levers","Measure and scale"],
+    run:"Analysing "+d+": the site's figures are added here as soon as they arrive.",
     fix:"Fix: ", gain:" (estimated saving {s})", lcp:"Cut the mobile display time: the main content shows after {v} (LCP).", noIssue:"Confirm the technical base: the audit found no major blocker.",
     access:"Meet the teams and get access to Search Console, GA4 and the ad accounts.",
     track:"Check GA4 and Google Tag Manager tracking and the conversion goals.",
     kwOut:"Rework the pages targeting {k}, currently outside Google's top 10.",
     kwIn:"Consolidate {k}, already ranking {n}.",
     comp:"Study the content of {h}, present on {c} of your {t} tested keywords.",
+    kwGen:"Map the priority keywords and the pages that should rank for them.",
     geo:"Launch a content plan optimised for Google and AI answer engines (GEO).",
     sea1:"Audit the Google Ads and Meta Ads campaigns: structure, targeting, ads, budgets.",
     sea2:"Speed up the landing pages: mobile LCP is currently {v}.",
@@ -477,22 +477,23 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     con3:"Analyse engagement and double down on the formats that work.",
     web3:"Train the teams to read and use the data.",
     kTitle:"Indicators I would track",
-    kPerf:"Mobile performance", kSeo:"SEO score", kKw:"Tested keywords in the top 10", kGoal:"goal ", kKeep:"keep above 95",
+    kPerf:"Mobile performance", kSeo:"SEO score", kKw:"Tested keywords in the top 10", kGoal:"goal ", kKeep:"keep above {n}",
     kLead:"Cost per lead and conversion rate", kEng:"Engagement rate by format", kConv:"Share of conversions tracked",
-    kMonth:"tracked monthly", cta:"Let's talk about it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
+    kMonth:"tracked monthly", kWait:"measuring", asOf:"Audit of {d}, {date}.",
+    cta:"Let's talk about it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
   } : {
     kicker:"Préparé pour "+e, title:"Mes 90 premiers jours chez "+e,
-    lead:"Construit à partir de l'audit de "+d+" lancé à l'ouverture de cette page. Je l'affinerai avec vos données réelles dès la première semaine.",
-    wait:"L'audit de "+d+" est en cours. Le plan s'affichera ici dans une minute environ.",
-    fail:"L'audit de "+d+" n'a pas pu aboutir, ce plan reste donc général.",
+    lead:"Construit à partir de l'audit de "+d+". Je l'affinerai avec vos données réelles dès la première semaine.",
     ph:["Jours 1 à 30","Jours 31 à 60","Jours 61 à 90"],
     pt:["Diagnostic et corrections rapides","Premiers leviers","Mesure et accélération"],
+    run:"Analyse de "+d+" en cours : les chiffres de votre site s'ajoutent ici dès qu'ils arrivent.",
     fix:"Corriger : ", gain:" (gain estimé {s})", lcp:"Réduire le temps d'affichage mobile : le contenu principal apparaît après {v} (LCP).", noIssue:"Valider les fondations techniques : l'audit ne relève aucun blocage majeur.",
     access:"Rencontrer les équipes et récupérer les accès Search Console, GA4 et régies publicitaires.",
     track:"Vérifier le suivi GA4 et Google Tag Manager, et les objectifs de conversion.",
     kwOut:"Retravailler les pages qui visent {k}, aujourd'hui hors du top 10 Google.",
     kwIn:"Consolider {k}, déjà en {n} position.",
     comp:"Étudier les contenus de {h}, présent sur {c} de vos {t} mots-clés testés.",
+    kwGen:"Cartographier les mots-clés prioritaires et les pages qui doivent se positionner dessus.",
     geo:"Lancer un plan de contenus optimisés pour Google et les moteurs IA (GEO).",
     sea1:"Auditer les campagnes Google Ads et Meta Ads : structure, ciblages, annonces, budgets.",
     sea2:"Accélérer les pages d'atterrissage : le LCP mobile est aujourd'hui de {v}.",
@@ -509,74 +510,86 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     con3:"Analyser l'engagement et renforcer les formats qui fonctionnent.",
     web3:"Former les équipes à lire et utiliser les données.",
     kTitle:"Les indicateurs que je suivrais",
-    kPerf:"Performance mobile", kSeo:"Score SEO", kKw:"Mots-clés testés dans le top 10", kGoal:"objectif ", kKeep:"maintenir au-dessus de 95",
+    kPerf:"Performance mobile", kSeo:"Score SEO", kKw:"Mots-clés testés dans le top 10", kGoal:"objectif ", kKeep:"maintenir au-dessus de {n}",
     kLead:"Coût par lead et taux de conversion", kEng:"Taux d'engagement par format", kConv:"Part des conversions suivies",
-    kMonth:"suivi mensuel", cta:"En parler ensemble", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
+    kMonth:"suivi mensuel", kWait:"mesure en cours", asOf:"Audit de {d}, {date}.",
+    cta:"En parler ensemble", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
   };
 
   var pk = /analy|track|data|mesure/.test(p) ? "web" : /sea|ads|acquisition|traffic|trafic|paid|ppc/.test(p) ? "sea" : /seo|geo|referencement|redact|writer/.test(p) ? "seo" : /contenu|content|communication|video|community|social|graphi|creat|brand/.test(p) ? "con" : "mix";
   function q(s){ return EN ? "“"+s+"”" : "« "+s+" »"; }
   function ord(n){ return EN ? "#"+n : (n===1 ? "1re" : n+"e"); }
-  function sec(ms){ var s=ms/1000; return (s<10? s.toFixed(1) : Math.round(s)).toString().replace(".", EN?".":",")+(EN?" s":" s"); }
+  function sec(ms){ var s=ms/1000; return (s<10? s.toFixed(1) : Math.round(s)).toString().replace(".", EN?".":",")+" s"; }
 
   var S = el("section","plan90"); S.id="plan90"; S.setAttribute("aria-labelledby","plan90-title");
   var W = el("div","wrap"); S.appendChild(W);
   W.appendChild(el("p","plan90-kicker",L.kicker));
   var h=el("h2",null,L.title); h.id="plan90-title"; W.appendChild(h);
-  var lead=el("p","plan90-lead",L.wait); W.appendChild(lead);
+  W.appendChild(el("p","plan90-lead",L.lead));
   var body=el("div","plan90-body"); W.appendChild(body);
   audit.parentNode.insertBefore(S, audit.nextSibling);
 
-  var psi=null, pos=null, psiDone=false;
-  var mine=true;
-  document.addEventListener("kn:audit-start",function(ev){ var u=(ev.detail&&ev.detail.url)||""; mine=u.replace(/^https?:\/\/(www\.)?/,"").indexOf(d)===0; });
-  document.addEventListener("kn:audit-psi",function(ev){ if(!mine) return; psi=ev.detail&&ev.detail.data; psiDone=true; render(); });
-  document.addEventListener("kn:audit-pos",function(ev){ if(!mine) return; pos=ev.detail&&ev.detail.data; if(psiDone) render(); });
-  setTimeout(function(){ if(!psiDone){ psiDone=true; render(); } }, 120000);
+  /* données normalisées : {perf, seo, lcp, issues:[{t,s}], kws:[{keyword,position}], comp:{host,count}, date} */
+  var D = {}, gotPsi=false, gotPos=false, snap=false;
+
+  function fromPsi(j){
+    var lh=j&&j.lighthouseResult; if(!lh){ D.failed=true; return; }
+    var c=lh.categories||{}, au=lh.audits||{}, iss=[];
+    Object.keys(au).forEach(function(id){ var a=au[id], det=a.details||{};
+      if(det.type==="opportunity" && a.score!==null && a.score<0.9 && det.overallSavingsMs>=150) iss.push({t:a.title, s:det.overallSavingsMs}); });
+    iss.sort(function(a,b){ return b.s-a.s; });
+    (c.seo&&c.seo.auditRefs||[]).forEach(function(r){ var a=au[r.id]; if(r.weight>0 && a && a.score===0) iss.splice(Math.min(1,iss.length),0,{t:a.title}); });
+    D.perf = c.performance&&c.performance.score!=null ? Math.round(c.performance.score*100) : null;
+    D.seo = c.seo&&c.seo.score!=null ? Math.round(c.seo.score*100) : null;
+    D.lcp = au["largest-contentful-paint"]&&au["largest-contentful-paint"].numericValue || null;
+    D.issues = iss.slice(0,2).map(function(x){ return {t:x.t.replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").replace(/\.$/,""), s:x.s||0}; });
+  }
+  function fromPos(j){
+    if(!j) return;
+    D.kws=(j.keywords||[]).filter(function(k){return !k.error;}).map(function(k){ return {keyword:k.keyword, position:k.position||null}; });
+    var c=(j.competitors||[])[0]; D.comp = c ? {host:c.host, count:c.count} : null;
+  }
 
   function render(){
-    var lh=psi&&psi.lighthouseResult, cats=(lh&&lh.categories)||{}, au=(lh&&lh.audits)||{};
-    lead.textContent = lh ? L.lead : L.fail;
     body.innerHTML="";
-
-    var issues=[];
-    Object.keys(au).forEach(function(id){ var a=au[id], det=a.details||{};
-      if(det.type==="opportunity" && a.score!==null && a.score<0.9 && det.overallSavingsMs>=150) issues.push({t:a.title, s:det.overallSavingsMs}); });
-    issues.sort(function(a,b){ return b.s-a.s; });
-    (cats.seo&&cats.seo.auditRefs||[]).forEach(function(r){ var a=au[r.id]; if(r.weight>0 && a && a.score===0) issues.splice(Math.min(1,issues.length),0,{t:a.title}); });
-    issues = issues.slice(0,2);
-
-    var lcp=au["largest-contentful-paint"]&&au["largest-contentful-paint"].numericValue;
-    var kws=(pos&&pos.keywords)||[], tested=kws.filter(function(k){return !k.error;});
-    var outK=tested.filter(function(k){return (!k.position || k.position>10) && /\s/.test(String(k.keyword).trim());}).map(function(k){return k.keyword;});
-    var inK=tested.filter(function(k){return k.position && k.position<=10;}).sort(function(a,b){return a.position-b.position;});
-    var comp=(pos&&pos.competitors||[])[0];
+    var kws=D.kws||[];
+    var outK=kws.filter(function(k){return (!k.position || k.position>10) && /\s/.test(String(k.keyword).trim());}).map(function(k){return k.keyword;});
+    var inK=kws.filter(function(k){return k.position && k.position<=10;}).sort(function(a,b){return a.position-b.position;});
+    var comp=D.comp, lcp=D.lcp;
+    var pending = !snap && !gotPsi;
 
     var p1=[L.access];
-    if(lcp && lcp>4000) p1.push(L.lcp.replace("{v}",sec(lcp)));
-    if(issues.length) issues.forEach(function(x){ var t=x.t.replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").replace(/\.$/,""); p1.push((x.s? t + L.gain.replace("{s}",sec(x.s)) : L.fix + t.charAt(0).toLowerCase()+t.slice(1)) + "."); });
-    else if(lh) p1.push(L.noIssue);
+    if(pending) p1.push({wait:L.run});
+    else {
+      if(lcp && lcp>4000) p1.push(L.lcp.replace("{v}",sec(lcp)));
+      if(D.issues && D.issues.length) D.issues.forEach(function(x){ p1.push((x.s? x.t + L.gain.replace("{s}",sec(x.s)) : L.fix + x.t.charAt(0).toLowerCase()+x.t.slice(1)) + "."); });
+      else if(!D.failed && D.perf!=null) p1.push(L.noIssue);
+    }
     p1.push(L.track);
 
     var seoLines=[];
     if(outK.length) seoLines.push(L.kwOut.replace("{k}", outK.slice(0,2).map(q).join(EN?" and ":" et ")));
     if(inK.length) seoLines.push(L.kwIn.replace("{k}", q(inK[0].keyword)).replace("{n}", ord(inK[0].position)));
-    if(comp && tested.length) seoLines.push(L.comp.replace("{h}",comp.host).replace("{c}",comp.count).replace("{t}",tested.length));
+    if(comp && kws.length) seoLines.push(L.comp.replace("{h}",comp.host).replace("{c}",comp.count).replace("{t}",kws.length));
+    if(!seoLines.length) seoLines.push(L.kwGen);
     var lcpLine = (lcp && lcp<=4000) ? L.sea2.replace("{v}",sec(lcp)) : L.sea2b;
 
     var p2, p3;
     if(pk==="seo"){ p2=seoLines.concat([L.geo]); p3=[L.seo3, L.dash, L.ai]; }
     else if(pk==="sea"){ p2=[L.sea1, lcpLine].concat(comp? [L.seaC.replace("{h}",comp.host)] : []); p3=[L.sea3, L.dash, L.ai]; }
-    else if(pk==="con"){ p2=[L.con1, L.con2].concat(comp? [L.comp.replace("{h}",comp.host).replace("{c}",comp.count).replace("{t}",tested.length)] : []); p3=[L.con3, L.dash, L.ai]; }
+    else if(pk==="con"){ p2=[L.con1, L.con2].concat(comp? [L.comp.replace("{h}",comp.host).replace("{c}",comp.count).replace("{t}",kws.length)] : []); p3=[L.con3, L.dash, L.ai]; }
     else if(pk==="web"){ p2=[L.web1, L.web2]; p3=[L.web3, L.dash, L.ai]; }
     else { p2=seoLines.slice(0,2).concat([L.sea1]); if(p2.length<3) p2.push(lcpLine); p3=[L.sea3, L.seo3, L.dash, L.ai]; }
-    if(!p2.length) p2=[L.geo];
 
     var tl=el("ol","plan90-tl");
     [p1,p2,p3].forEach(function(items,i){
       var li=el("li","plan90-ph");
       var hd=el("div","plan90-when"); hd.appendChild(el("span","plan90-days",L.ph[i])); hd.appendChild(el("span","plan90-what",L.pt[i]));
-      var ul=el("ul","plan90-items"); items.slice(0,5).forEach(function(t){ ul.appendChild(el("li",null,t)); });
+      var ul=el("ul","plan90-items");
+      items.slice(0,5).forEach(function(t){
+        if(t && t.wait){ var w=el("li","plan90-wait"); w.appendChild(el("span","ha-spin")); w.appendChild(document.createTextNode(t.wait)); ul.appendChild(w); }
+        else ul.appendChild(el("li",null,t));
+      });
       li.appendChild(hd); li.appendChild(ul); tl.appendChild(li);
     });
     body.appendChild(tl);
@@ -584,20 +597,38 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     var k=el("div","plan90-kpi"); k.appendChild(el("h3",null,L.kTitle));
     var dl=el("dl");
     function row(label, now, goal){ var r=el("div","plan90-row"); r.appendChild(el("dt",null,label)); var dd=el("dd"); if(now!=null) dd.appendChild(el("b",null,now)); dd.appendChild(el("span",null,goal)); r.appendChild(dd); dl.appendChild(r); }
-    var pf=cats.performance&&cats.performance.score!==null&&cats.performance.score!==undefined ? Math.round(cats.performance.score*100) : null;
-    var sc=cats.seo ? Math.round(cats.seo.score*100) : null;
-    if(pf!==null) row(L.kPerf, pf+"/100", pf<80 ? L.kGoal+"80" : L.kKeep.replace("95","80"));
-    if(sc!==null) row(L.kSeo, sc+"/100", sc<95 ? L.kGoal+"95" : L.kKeep);
-    if(tested.length) row(L.kKw, inK.length+"/"+tested.length, L.kMonth);
+    if(pending){ row(L.kPerf, "…", L.kWait); row(L.kSeo, "…", L.kWait); }
+    else {
+      if(D.perf!=null) row(L.kPerf, D.perf+"/100", D.perf<80 ? L.kGoal+"80" : L.kKeep.replace("{n}","80"));
+      if(D.seo!=null) row(L.kSeo, D.seo+"/100", D.seo<95 ? L.kGoal+"95" : L.kKeep.replace("{n}","95"));
+    }
+    if(kws.length) row(L.kKw, inK.length+"/"+kws.length, L.kMonth);
     row(pk==="con" ? L.kEng : pk==="web" ? L.kConv : L.kLead, null, L.kMonth);
     k.appendChild(dl);
+    if(snap && D.date) k.appendChild(el("p","plan90-asof",L.asOf.replace("{d}",d).replace("{date}",D.date)));
     var a=el("a","plan90-cta",L.cta+" →"); a.href="#contact";
     a.addEventListener("click",function(){ push({event:"plan90_contact", entreprise:e}); });
     k.appendChild(a);
     body.appendChild(k);
     body.appendChild(el("p","plan90-foot",L.foot));
-    push({event:"plan90_affiche", entreprise:e, domaine:d, poste:pk});
+    try{ window.__plan90 = {d:d, date:new Date().toISOString().slice(0,10), perf:D.perf, seo:D.seo, lcp:D.lcp, issues:D.issues, kws:D.kws, comp:D.comp, psi:gotPsi, pos:gotPos}; }catch(x){}
   }
+
+  render();
+  push({event:"plan90_affiche", entreprise:e, domaine:d, poste:pk});
+
+  var mine=true;
+  document.addEventListener("kn:audit-start",function(ev){ var u=(ev.detail&&ev.detail.url)||""; mine=u.replace(/^https?:\/\/(www\.)?/,"").indexOf(d)===0; });
+  document.addEventListener("kn:audit-psi",function(ev){ if(!mine || snap) return; gotPsi=true; fromPsi(ev.detail&&ev.detail.data); render(); });
+  document.addEventListener("kn:audit-pos",function(ev){ if(!mine || snap) return; gotPos=true; fromPos(ev.detail&&ev.detail.data); render(); });
+  setTimeout(function(){ if(!snap && !gotPsi){ gotPsi=true; D.failed=true; render(); } }, 90000);
+
+  fetch("/plans/"+d+".json",{cache:"no-cache"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    if(!j || (gotPsi && gotPos)) return;
+    snap=true;
+    D={perf:j.perf, seo:j.seo, lcp:j.lcp, issues:j.issues||[], kws:j.kws||[], comp:j.comp||null, date:j.date ? new Date(j.date).toLocaleDateString(EN?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"}) : ""};
+    render();
+  }).catch(function(){});
 })();
 
 })();

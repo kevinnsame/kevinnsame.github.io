@@ -586,3 +586,7 @@ footer.contact .fine a:hover{text-decoration:underline;}
   #plan90{padding:72px 0 64px;}
   .plan90-ph{grid-template-columns:1fr; gap:12px; padding:22px 0;}
 }
+.plan90-wait{display:flex; align-items:center; gap:10px; color:var(--text-soft);}
+.plan90-wait .ha-spin{flex:none; display:inline-block; width:12px; height:12px; border-radius:50%; border:2px solid var(--accent); border-right-color:transparent; animation:p90spin .9s linear infinite;}
+@keyframes p90spin{to{transform:rotate(360deg);}}
+.plan90-asof{font-size:12.5px; color:var(--text-soft); margin-top:10px;}
