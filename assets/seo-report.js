@@ -146,12 +146,116 @@ function rules(f, psi, pos){
     if(perf!=null && perf<0.9 && opps.length) add({cat:"perf", sev:perf<0.5?"high":"med", eff:"mid", t:L("Score de performance mobile : "+Math.round(perf*100)+"/100","Mobile performance score: "+Math.round(perf*100)+"/100"), ev:opps.slice(0,5).map(function(o){ return o.t+" : −"+sec(o.s)+" s"; }), fix:L("Traitez ces chantiers dans l'ordre : ils sont classés par temps gagné, mesuré par Lighthouse.","Work through these in order: they are ranked by time saved, as measured by Lighthouse.")});
   }
 
+  expert(f, html, add, origin);
+
   // Positions
   if(pos && pos.keywords && pos.keywords.length){
     var out=pos.keywords.filter(function(k){ return !k.error && !k.position; });
     if(out.length) add({cat:"content", sev:"med", eff:"proj", t:L(out.length+" mot(s)-clé(s) hors du top 10 Google",out.length+" keyword(s) outside Google's top 10"), ev:out.slice(0,4).map(function(k){ return "« "+k.keyword+" »"+((k.top&&k.top[0])?L(" : 1er "," : #1 ")+k.top[0].host:""); }), fix:L("Créez ou renforcez une page dédiée à chaque requête (titre, H1, 600 mots qui répondent à l'intention, maillage depuis l'accueil). Étudiez la page n°1 pour voir ce qu'elle couvre et vous pas.","Create or strengthen a page for each query (title, H1, 600 words matching intent, link from the homepage). Study the #1 page to see what it covers that you don't.")});
   }
   return R;
+}
+
+
+/* ---------- Analyse approfondie (30 pages) ---------- */
+var STOP=/^(le|la|les|de|des|du|un|une|et|en|au|aux|pour|par|sur|dans|avec|vos|votre|nos|notre|the|and|for|with|your|our|a|of|to|in|on|est|qui|que|à|d|l)$/i;
+function toks(t, brandTok){ return (t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").split(/[^a-z0-9]+/).filter(function(w){ return w.length>2 && !STOP.test(w) && brandTok.indexOf(w)<0; }); }
+function hamming(a,b){ var x=(parseInt(a,16)^parseInt(b,16))>>>0, n=0; while(x){ n+=x&1; x>>>=1; } return n; }
+function norm(u){ try{ var x=new URL(u); x.hash=""; return x.href.replace(/\/$/,""); }catch(e){ return u; } }
+var HREFLANG=/^(x-default|[a-z]{2,3}(-[A-Za-z]{2}|-[A-Za-z]{4}(-[A-Za-z]{2})?|-\d{3})?)$/;
+
+function expert(f, html, add, origin){
+  if(!f.queue) return; // ancien worker : pas de données pour l'analyse approfondie
+  function canon(c){ try{ return c.canonical && norm(new URL(c.canonical,c.url).href)!==norm(c.final||c.url); }catch(e){ return false; } }
+  function moved(c){ return c.final && norm(c.final)!==norm(c.url); }
+  var seen={}; html=html.filter(function(c){ var k=norm(c.final||c.url); if(moved(c) || seen[k]) return false; seen[k]=1; return true; });
+  var p=f.page, cr=f.crawl||[], home=norm(f.url);
+  var all=[{url:f.url, title:p.title, desc:p.desc, h1:p.h1.length, h1t:p.h1[0]||"", words:p.words, sim:p.sim, links:p.links.internalUrls, canonical:p.canonical, noindex:p.noindex, status:f.http.status}].concat(html);
+  // Graphe de liens internes
+  var inl={}; all.forEach(function(pg){ (pg.links||[]).forEach(function(u){ var k=norm(u); if(k===norm(pg.url)) return; (inl[k]=inl[k]||[]).push(norm(pg.url)); }); });
+  function from(u){ var s=(inl[norm(u)]||[]).slice(0,2).map(short); return s.length ? L(" (lien depuis "," (linked from ")+s.join(", ")+")" : ""; }
+
+  // 1. Pages en erreur ou en redirection, avec la page source
+  var bad=cr.filter(function(c){ return (c.status>=400 || c.status===0) && inl[norm(c.url)]; });
+  if(bad.length) add({cat:"links", sev:"high", eff:"quick", t:L(bad.length+" lien(s) interne(s) mènent à une page en erreur",bad.length+" internal link(s) lead to an error page"), ev:bad.slice(0,6).map(function(c){ return short(c.url)+" : "+(c.status||L("pas de réponse","no response"))+from(c.url); }), fix:L("Corrigez le lien dans la page source, ou redirigez en 301 l'ancienne adresse vers la page la plus proche. Chaque lien cassé gaspille le budget de crawl et l'autorité transmise.","Fix the link in the source page, or 301-redirect the old URL to the closest page. Each broken link wastes crawl budget and link equity.")});
+
+  // 2. Sitemap pollué
+  var sm=(f.sitemap&&f.sitemap.list)||[], smSet={}; sm.forEach(function(u){ smSet[norm(u)]=1; });
+  var smBad=cr.filter(function(c){ return smSet[norm(c.url)] && (moved(c) || c.status>=300 || c.status===0 || c.noindex || (c.canonical && norm(new URL(c.canonical,c.url).href)!==norm(c.final||c.url))); });
+  if(smBad.length) add({cat:"index", sev:"med", eff:"quick", t:L(smBad.length+" URL du sitemap ne devraient pas y être",smBad.length+" sitemap URL(s) should not be listed"), ev:smBad.slice(0,6).map(function(c){ return short(c.url)+" : "+(moved(c) ? L("redirigée vers ","redirects to ")+short(c.final) : c.status>=300||!c.status ? (c.status||L("pas de réponse","no response")) : c.noindex ? "noindex" : L("canonical vers une autre page","canonical to another page")); }), fix:L("Le sitemap ne doit lister que des pages en 200, indexables et canoniques. Sinon Google perd confiance dans le fichier et explore moins bien le site.","The sitemap must only list 200, indexable, canonical pages. Otherwise Google trusts it less and crawls the site less efficiently.")});
+
+  // 3. Pages orphelines (dans le sitemap, aucun lien depuis les pages analysées)
+  var orph=cr.filter(function(c){ return smSet[norm(c.url)] && c.status>=200 && c.status<300 && !inl[norm(c.url)] && norm(c.url)!==home; });
+  if(orph.length) add({cat:"links", sev:"med", eff:"mid", t:L(orph.length+" page(s) orpheline(s) : présentes dans le sitemap mais jamais liées",orph.length+" orphan page(s): in the sitemap but never linked"), ev:orph.slice(0,6).map(function(c){ return short(c.url); }), fix:L("Google accorde peu de poids à une page que le site lui-même ne relie pas. Ajoutez des liens depuis les pages du même thème, le menu ou le pied de page.","Google gives little weight to a page the site itself does not link to. Add links from related pages, the menu or the footer.")});
+
+  // 4. Canonicals des pages internes
+  var canOther=html.filter(function(c){ if(!c.canonical) return false; try{ return norm(new URL(c.canonical,c.url).href)!==norm(c.final||c.url); }catch(e){ return false; } });
+  if(canOther.length) add({cat:"index", sev:"high", eff:"quick", t:L(canOther.length+" page(s) déclarent une autre page comme canonique",canOther.length+" page(s) declare another page as canonical"), ev:canOther.slice(0,5).map(function(c){ return short(c.url)+" → "+short(new URL(c.canonical,c.url).href); }), fix:L("Ces pages demandent à Google de ne pas les indexer au profit d'une autre. Vérifiez que c'est voulu (variantes, filtres). Sinon, mettez une canonical vers la page elle-même.","These pages ask Google to index another URL instead. Check it is intended (variants, filters). Otherwise use a self-referencing canonical.")});
+  var canTarget=canOther.filter(function(c){ var t=norm(new URL(c.canonical,c.url).href), hit=cr.filter(function(x){ return norm(x.url)===t; })[0]; return hit && (hit.status>=300 || hit.noindex); });
+  if(canTarget.length) add({cat:"index", sev:"high", eff:"quick", t:L("Des canonicals pointent vers une page redirigée, en erreur ou en noindex","Canonicals point to a redirected, broken or noindex page"), ev:canTarget.slice(0,4).map(function(c){ return short(c.url)+" → "+short(c.canonical); }), fix:L("Une canonical doit viser une page en 200 et indexable, sinon Google l'ignore.","A canonical must target a 200, indexable page, otherwise Google ignores it.")});
+  var noCan=html.filter(function(c){ return !c.canonical && !c.noindex; });
+  if(html.length>=5 && noCan.length/html.length>0.3) add({cat:"index", sev:"med", eff:"quick", t:L(noCan.length+" page(s) sans balise canonical",noCan.length+" page(s) without a canonical tag"), ev:noCan.slice(0,5).map(function(c){ return short(c.url); }), fix:L("Ajoutez une canonical auto-référente sur chaque page : elle neutralise les doublons créés par les paramètres (UTM, tri, filtres).","Add a self-referencing canonical on every page: it neutralises duplicates created by parameters (UTM, sorting, filters).")});
+
+  // 5. Titres, descriptions et H1 des pages internes
+  var noTitle=html.filter(function(c){ return !c.title; }), longT=html.filter(function(c){ return c.title && c.title.length>65; }), noDesc=html.filter(function(c){ return !c.desc && !c.noindex; });
+  if(noTitle.length) add({cat:"content", sev:"high", eff:"quick", t:L(noTitle.length+" page(s) sans balise title",noTitle.length+" page(s) without a title tag"), ev:noTitle.slice(0,5).map(function(c){ return short(c.url); }), fix:L("Sans title, Google invente un titre à partir du contenu, souvent mal.","Without a title, Google makes one up from the content, often badly.")});
+  if(longT.length>=2) add({cat:"content", sev:"low", eff:"quick", t:L(longT.length+" titres trop longs, coupés dans Google",longT.length+" titles too long, truncated in Google"), ev:longT.slice(0,4).map(function(c){ return short(c.url)+" : "+c.title.length+L(" caractères"," characters"); }), fix:L("Ramenez-les sous 60 caractères, mot-clé en tête.","Cut them under 60 characters, keyword first.")});
+  if(noDesc.length>=2) add({cat:"content", sev:"med", eff:"mid", t:L(noDesc.length+" page(s) sans meta description",noDesc.length+" page(s) without a meta description"), ev:noDesc.slice(0,6).map(function(c){ return short(c.url); }), fix:L("Rédigez une description unique par page (140 à 155 caractères) : elle fait le taux de clic dans Google.","Write a unique description per page (140 to 155 characters): it drives click-through rate in Google.")});
+  var h1m={}; all.forEach(function(x){ var v=(x.h1t||"").trim().toLowerCase(); if(v) (h1m[v]=h1m[v]||[]).push(x.url); });
+  var dh=Object.keys(h1m).filter(function(v){ return h1m[v].length>1; });
+  if(dh.length) add({cat:"content", sev:"med", eff:"mid", t:L("Le même H1 est utilisé sur plusieurs pages","The same H1 is used on several pages"), ev:dh.slice(0,3).map(function(v){ return "« "+v.slice(0,60)+" » : "+h1m[v].map(short).join(", "); }), fix:L("Le H1 dit à Google le sujet de la page. Deux pages avec le même H1 se disputent la même requête.","The H1 tells Google what the page is about. Two pages with the same H1 compete for the same query.")});
+
+  // 6. Contenus quasi identiques (empreinte simhash)
+  var withSim=all.filter(function(x){ return x.sim && !x.noindex && !canon(x); }), near=[];
+  for(var i=0;i<withSim.length;i++) for(var j=i+1;j<withSim.length;j++) if(hamming(withSim[i].sim,withSim[j].sim)<=3 && norm(withSim[i].url)!==norm(withSim[j].url)) near.push(short(withSim[i].url)+" ≈ "+short(withSim[j].url));
+  if(near.length) add({cat:"content", sev:"high", eff:"proj", t:L(near.length+" paire(s) de pages au contenu quasi identique",near.length+" pair(s) of near-duplicate pages"), ev:near.slice(0,5), fix:L("Google n'en garde qu'une et ignore les autres. Réécrivez chaque page avec un angle propre (ville, service, cible), ou fusionnez-les et redirigez en 301.","Google keeps one and ignores the others. Rewrite each page with its own angle (city, service, audience), or merge them and 301-redirect.")});
+
+  // 7. Cannibalisation : titres qui visent la même requête
+  var bt=toks(brand(f)+" "+f.host.replace(/^www\./,"").split(".")[0], []), tt=all.filter(function(x){ return x.title && !x.noindex && !canon(x); }).map(function(x){ return {u:x.url, k:toks(x.title, bt)}; }), cann=[];
+  for(var a=0;a<tt.length;a++) for(var b=a+1;b<tt.length;b++){ var A=tt[a].k, B=tt[b].k; if(A.length<2||B.length<2) continue; var inter=A.filter(function(w){ return B.indexOf(w)>-1; }).length, uni=A.length+B.length-inter; if(uni && inter/uni>=0.6 && norm(tt[a].u)!==norm(tt[b].u)) cann.push(short(tt[a].u)+" / "+short(tt[b].u)+" : « "+A.filter(function(w){ return B.indexOf(w)>-1; }).slice(0,4).join(" ")+" »"); }
+  if(cann.length) add({cat:"content", sev:"med", eff:"mid", t:L("Risque de cannibalisation : "+cann.length+" paire(s) de pages visent la même requête","Cannibalisation risk: "+cann.length+" pair(s) of pages target the same query"), ev:cann.slice(0,4), fix:L("Attribuez une requête principale à chaque page (tableau mot-clé → URL), différenciez titres et H1, et faites pointer la page secondaire vers la principale.","Assign one main query per page (keyword → URL map), differentiate titles and H1s, and link the secondary page to the main one.")});
+
+  // 8. Données structurées des pages internes
+  var sErr=html.filter(function(c){ return c.jsonldErr; }), miss=[];
+  [{url:f.url, schemaMissing:(p.jsonld.missing||[])}].concat(html).forEach(function(c){ (c.schemaMissing||[]).forEach(function(m){ if(miss.length<6) miss.push(short(c.url)+" : "+m); }); });
+  if(sErr.length) add({cat:"schema", sev:"high", eff:"quick", t:L(sErr.length+" page(s) avec un JSON-LD invalide",sErr.length+" page(s) with invalid JSON-LD"), ev:sErr.slice(0,5).map(function(c){ return short(c.url); }), fix:L("Google ignore un bloc invalide. Testez chaque page dans le test des résultats enrichis.","Google ignores an invalid block. Test each page in the Rich Results Test.")});
+  if(miss.length) add({cat:"schema", sev:"med", eff:"quick", t:L("Propriétés obligatoires manquantes dans les données structurées","Required properties missing in structured data"), ev:miss, fix:L("Sans ces champs, la page n'est pas éligible aux résultats enrichis (étoiles, prix, FAQ, fil d'Ariane).","Without these fields the page is not eligible for rich results (stars, prices, FAQ, breadcrumbs).")});
+
+  // 9. Hreflang : codes valides et liens de retour
+  var hp=all.filter(function(x){ return x.hreflang && x.hreflang.length; }), badCode=[], noBack=[];
+  if(!hp.length && p.hreflang && p.hreflang.length) hp=[{url:f.url, hreflang:p.hreflang}];
+  hp.forEach(function(x){ x.hreflang.forEach(function(h){ if(!HREFLANG.test(h.lang||"") || /-uk$/i.test(h.lang||"")) badCode.push(short(x.url)+" : hreflang=\""+h.lang+"\""); try{ var t=norm(new URL(h.href,x.url).href), tgt=all.filter(function(y){ return norm(y.url)===t; })[0]; if(tgt && t!==norm(x.url) && !(tgt.hreflang||[]).some(function(k){ try{ return norm(new URL(k.href,tgt.url).href)===norm(x.url); }catch(e){ return false; } })) noBack.push(short(x.url)+" → "+short(t)); }catch(e){} }); });
+  if(badCode.length) add({cat:"index", sev:"med", eff:"quick", t:L("Codes hreflang invalides","Invalid hreflang codes"), ev:badCode.slice(0,5), fix:L("Utilisez le format langue-PAYS ISO (fr-FR, en-GB, fr-BE). « en-UK » ou « fr_FR » sont ignorés par Google.","Use the ISO language-COUNTRY format (fr-FR, en-GB). \"en-UK\" or \"fr_FR\" are ignored by Google.")});
+  if(noBack.length) add({cat:"index", sev:"med", eff:"quick", t:L("Hreflang sans lien de retour","Hreflang without return links"), ev:noBack.slice(0,5), fix:L("Chaque version doit citer toutes les autres, et elle-même. Sans réciprocité, Google ignore l'annotation.","Each version must list every other version and itself. Without reciprocity Google ignores the annotation.")});
+
+  // 10. Contenu mixte, vitesse serveur et images sur tout le site
+  var mixP=html.filter(function(c){ return c.mixed; }); if(mixP.length) add({cat:"tech", sev:"high", eff:"quick", t:L(mixP.length+" page(s) chargent des ressources en HTTP",mixP.length+" page(s) load resources over HTTP"), ev:mixP.slice(0,5).map(function(c){ return short(c.url); }), fix:L("Passez toutes les ressources en https:// (rechercher-remplacer dans la base sur WordPress).","Switch every resource to https:// (search-replace in the database on WordPress).")});
+  var slow=html.filter(function(c){ return c.ttfb>1200; }); if(slow.length>=2) add({cat:"perf", sev:"med", eff:"proj", t:L(slow.length+" pages répondent en plus de 1,2 s",slow.length+" pages respond in over 1.2 s"), ev:slow.slice(0,5).map(function(c){ return short(c.url)+" : "+c.ttfb+" ms"; }), fix:L("Le temps de réponse serveur pèse sur le LCP et sur le crawl. Cache de page, CDN, base de données à optimiser.","Server response time weighs on LCP and crawling. Page cache, CDN, database tuning.")});
+  var noAltTot=html.reduce(function(s,c){ return s+(c.imgNoAlt||0); },0), pgNoAlt=html.filter(function(c){ return c.imgNoAlt; }).length;
+  if(noAltTot>=5) add({cat:"content", sev:"med", eff:"mid", t:L(noAltTot+" images sans alt sur "+pgNoAlt+" page(s) internes",noAltTot+" images without alt on "+pgNoAlt+" inner page(s)"), ev:html.filter(function(c){ return c.imgNoAlt; }).slice(0,5).map(function(c){ return short(c.url)+" : "+c.imgNoAlt; }), fix:L("Le texte alternatif sert à Google Images, aux IA multimodales et à l'accessibilité (obligatoire pour les services publics, et pour beaucoup d'entreprises depuis 2025).","Alt text feeds Google Images, multimodal AI and accessibility (a legal requirement for many businesses since 2025).")});
+
+  // 11. Hygiène des URL
+  var urlBad=all.filter(function(x){ try{ var u=new URL(x.url); return /[A-Z]/.test(u.pathname) || /_/.test(u.pathname) || u.href.length>115 || /[?&](sessionid|sid|utm_|PHPSESSID)/i.test(u.search); }catch(e){ return false; } });
+  if(urlBad.length>=2) add({cat:"links", sev:"low", eff:"proj", t:L(urlBad.length+" adresses de pages mal formées",urlBad.length+" poorly formed page URLs"), ev:urlBad.slice(0,5).map(function(x){ return short(x.url); }), fix:L("Préférez des URL courtes, en minuscules, avec des tirets et le mot-clé. À corriger seulement avec des redirections 301.","Prefer short lowercase URLs with hyphens and the keyword. Only change them with 301 redirects.")});
+
+  // 12. Profondeur : pages importantes trop loin de l'accueil
+  var lvl1={}; (p.links.internalUrls||[]).forEach(function(u){ lvl1[norm(u)]=1; });
+  var deep=html.filter(function(c){ return !lvl1[norm(c.url)] && inl[norm(c.url)] && !inl[norm(c.url)].some(function(s){ return lvl1[s]; }); });
+  if(deep.length>=3) add({cat:"links", sev:"low", eff:"mid", t:L(deep.length+" page(s) à 3 clics ou plus de l'accueil",deep.length+" page(s) 3 or more clicks from the homepage"), ev:deep.slice(0,5).map(function(c){ return short(c.url); }), fix:L("Plus une page est loin de l'accueil, moins Google l'explore et la valorise. Remontez les pages stratégiques dans le menu ou via des liens contextuels.","The further a page is from the homepage, the less Google crawls and values it. Bring key pages up through the menu or contextual links.")});
+
+  // 13. Signaux de confiance (E-E-A-T)
+  var tr=p.links.trust||{}, missT=[];
+  if(!tr.legal) missT.push(L("mentions légales","legal notice")); if(!tr.contact) missT.push(L("page contact","contact page")); if(!tr.about) missT.push(L("page « à propos » / équipe","about / team page")); if(!tr.privacy) missT.push(L("politique de confidentialité","privacy policy"));
+  if(missT.length) add({cat:"content", sev:missT.length>=3?"high":"med", eff:"mid", t:L("Signaux de confiance absents de l'accueil (E-E-A-T)","Trust signals missing from the homepage (E-E-A-T)"), ev:missT.map(function(x){ return L("Pas de lien vers : ","No link to: ")+x; }), fix:L("Google évalue l'expérience, l'expertise, l'autorité et la fiabilité (E-E-A-T). Des pages identifiables (qui êtes-vous, comment vous joindre, cadre légal) en sont la base. Les mentions légales sont aussi obligatoires en France.","Google assesses experience, expertise, authoritativeness and trust (E-E-A-T). Identifiable pages (who you are, how to reach you, legal framework) are the foundation.")});
+
+  // 14. SEO local
+  var types=(p.jsonld.types||[]).concat.apply([], html.map(function(c){ return c.jsonld||[]; }));
+  var isLocal=types.some(function(t){ return /LocalBusiness|Store|Restaurant|Hotel|Dentist|Physician|Attorney|AutoDealer|RealEstateAgent|ProfessionalService|HomeAndConstructionBusiness/i.test(t); });
+  if(p.local && p.local.address && !isLocal) add({cat:"geo", sev:"med", eff:"quick", t:L("Adresse affichée mais pas de balisage LocalBusiness","Address shown but no LocalBusiness markup"), ev:[L("Adresse postale détectée sur l'accueil","Street address found on the homepage")], fix:L("Balisez l'entreprise en LocalBusiness (nom, adresse, téléphone, horaires, geo) avec exactement les mêmes informations que la fiche Google Business Profile. La cohérence NAP pèse sur le pack local.","Mark up the business as LocalBusiness (name, address, phone, hours, geo) with exactly the same details as the Google Business Profile. NAP consistency drives the local pack.")});
+
+  // 15. En-têtes de sécurité
+  var sh=f.secHeaders; if(sh){ var ms=[]; if(!sh.nosniff) ms.push("X-Content-Type-Options"); if(!sh.frame) ms.push("X-Frame-Options / frame-ancestors"); if(!sh.referrer) ms.push("Referrer-Policy");
+    if(ms.length>=2) add({cat:"tech", sev:"low", eff:"quick", t:L("En-têtes de sécurité HTTP manquants","Missing HTTP security headers"), ev:ms, fix:L("Ce n'est pas un critère de classement direct, mais un site compromis (spam injecté, redirections pirates) perd ses positions du jour au lendemain. Ajoutez ces en-têtes au niveau du serveur ou du CDN.","Not a direct ranking factor, but a hacked site (injected spam, rogue redirects) loses rankings overnight. Add these headers at server or CDN level.")}); }
 }
 
 function passes(f){
@@ -171,6 +275,11 @@ function passes(f){
   o(f.notFound.status===404, L("Vraies erreurs 404","Proper 404 errors"));
   o(p.stack && (p.stack.ga4||p.stack.gtm), L("Mesure d'audience installée","Analytics installed"));
   o(p.stack && p.stack.consent, L("Bannière de consentement","Consent banner"));
+  var cr=(f.crawl||[]).filter(function(c){ return c.title!==undefined; });
+  o(cr.length>=5 && cr.every(function(c){ return c.title; }) , L("Toutes les pages analysées ont un titre","Every page checked has a title"));
+  o(cr.length>=5 && cr.every(function(c){ return c.h1===1; }), L("Un H1 unique sur chaque page analysée","A single H1 on every page checked"));
+  o(cr.length>=5 && !(f.crawl||[]).some(function(c){ return c.status>=400 || c.status===0; }), L("Aucune page en erreur parmi les pages analysées","No error pages among the pages checked"));
+  var t=(p.links&&p.links.trust)||{}; o(t.legal && t.contact && t.privacy, L("Mentions légales, contact et confidentialité accessibles","Legal notice, contact and privacy pages linked"));
   return ok;
 }
 
@@ -354,7 +463,7 @@ function render(){
     t.appendChild(tbo); tw.appendChild(t); full.appendChild(tw);
     var st=f.page.stack||{}, tech=[st.cms, st.gtm&&"Google Tag Manager", st.ga4&&"GA4", st.ads&&"Google Ads", st.meta&&"Meta Pixel", st.linkedin&&"LinkedIn Insight", st.matomo&&"Matomo", st.hotjar&&"Hotjar / Clarity", st.consent&&L("bannière de cookies","cookie banner")].filter(Boolean);
     if(tech.length) full.appendChild(el("p","rp-note",L("Outils repérés sur le site : ","Tools found on the site: ")+tech.join(", ")+"."));
-    full.appendChild(el("p","rp-note",L("Analyse automatique de la page d'accueil et de "+(f.crawl||[]).length+" pages liées. La vitesse et les positions viennent de Google. Un audit complet ajoute la Search Console, toutes les pages du site et les liens externes.","Automated analysis of the homepage and "+(f.crawl||[]).length+" linked pages. Speed and rankings come from Google. A full audit adds Search Console, every page of the site and backlinks.")));
+    full.appendChild(el("p","rp-note",L("Analyse automatique de la page d'accueil et de "+(f.crawl||[]).length+" pages liées : indexation, sitemap, canonicals, maillage interne, pages orphelines, contenus dupliqués, cannibalisation, données structurées, hreflang, E-E-A-T, SEO local et visibilité dans les IA. La vitesse et les positions viennent de Google. Un audit complet ajoute la Search Console, les logs serveur, toutes les pages du site et les liens externes.","Automated analysis of the homepage and "+(f.crawl||[]).length+" linked pages: indexing, sitemap, canonicals, internal linking, orphan pages, duplicate content, cannibalisation, structured data, hreflang, E-E-A-T, local SEO and AI visibility. Speed and rankings come from Google. A full audit adds Search Console, server logs, every page of the site and backlinks.")));
     box.appendChild(full);
   }
 
@@ -404,7 +513,18 @@ function start(url){
   var my=url;
   fetch(REPORT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({url:url})})
     .then(function(r){ return r.json(); })
-    .then(function(j){ if(state.url!==my) return; if(!j || j.error) state.err=(j&&j.detail)||L("site injoignable","site unreachable"); else state.facts=j; render(); if(state.facts && !document.querySelector("#audit-panel .audit-status")) compactPanel(); })
+    .then(function(j){
+      if(state.url!==my) return;
+      if(!j || j.error){ state.err=(j&&j.detail)||L("site injoignable","site unreachable"); render(); return; }
+      var q=(j.queue||[]).slice(0,16), fin=function(){ if(state.url!==my) return; state.facts=j; render(); if(!document.querySelector("#audit-panel .audit-status")) compactPanel(); };
+      if(!q.length) return fin();
+      // 2e vague : pages découvertes depuis les premières pages et dans le sitemap (30 pages au total)
+      var done=false, to=setTimeout(function(){ if(!done){ done=true; fin(); } }, 25000);
+      fetch(REPORT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:"pages", url:j.url, urls:q})})
+        .then(function(r){ return r.json(); })
+        .then(function(w){ if(done) return; done=true; clearTimeout(to); if(w && w.crawl) j.crawl=(j.crawl||[]).concat(w.crawl); fin(); })
+        .catch(function(){ if(done) return; done=true; clearTimeout(to); fin(); });
+    })
     .catch(function(){ if(state.url!==my) return; state.box.hidden=true; state.box.innerHTML=""; });
 }
 
