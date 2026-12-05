@@ -481,7 +481,8 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     kPerf:"Mobile performance", kSeo:"SEO score", kKw:"Tested keywords in the top 10", kGoal:"goal ", kKeep:"keep above {n}",
     kLead:"Cost per lead and conversion rate", kEng:"Engagement rate by format", kConv:"Share of conversions tracked",
     kMonth:"tracked monthly", kWait:"measuring", asOf:"Audit of {d}, {date}.",
-    cta:"Let's talk about it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
+    cta:"Let's talk about it", leadJob:"Built from the job description and the audit of "+d+". One block per mission in the ad.",
+    mSeen:"What I see: ", mKpi:"Measured by: ", mUnsaid:"What the ad does not say, and how I would handle it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
   } : {
     kicker:"Préparé pour "+e, title:"Mes 90 premiers jours chez "+e,
     lead:"Construit à partir de l'audit de "+d+". Je l'affinerai avec vos données réelles dès la première semaine.",
@@ -514,7 +515,8 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     kPerf:"Performance mobile", kSeo:"Score SEO", kKw:"Mots-clés testés dans le top 10", kGoal:"objectif ", kKeep:"maintenir au-dessus de {n}",
     kLead:"Coût par lead et taux de conversion", kEng:"Taux d'engagement par format", kConv:"Part des conversions suivies",
     kMonth:"suivi mensuel", kWait:"mesure en cours", asOf:"Audit de {d}, {date}.",
-    cta:"En parler ensemble", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
+    cta:"En parler ensemble", leadJob:"Construit à partir de la fiche de poste et de l'audit de "+d+". Un bloc par mission de l'annonce.",
+    mSeen:"Ce que je constate : ", mKpi:"Mesuré par : ", mUnsaid:"Ce que l'annonce ne dit pas, et comment je m'y prendrais", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
   };
 
   var pk = /analy|track|data|mesure/.test(p) ? "web" : /sea|ads|acquisition|traffic|trafic|paid|ppc/.test(p) ? "sea" : /seo|geo|referencement|redact|writer/.test(p) ? "seo" : /contenu|content|communication|video|community|social|graphi|creat|brand/.test(p) ? "con" : "mix";
@@ -582,8 +584,29 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     else if(pk==="web"){ p2=[L.web1, L.web2]; p3=[L.web3, L.dash, L.ai]; }
     else { p2=seoLines.slice(0,2).concat([L.sea1]); if(p2.length<3) p2.push(lcpLine); p3=[L.sea3, L.seo3, L.dash, L.ai]; }
 
-    var tl=el("ol","plan90-tl");
-    [p1,p2,p3].forEach(function(items,i){
+    var tl;
+    if(D.missions && D.missions.length){
+      // Plan mission par mission, tiré de la fiche de poste (plans/<domaine>.json)
+      var lead=S.querySelector(".plan90-lead"); if(lead) lead.textContent=L.leadJob;
+      tl=el("div","plan90-ms");
+      var ol=el("ol","plan90-tl");
+      D.missions.forEach(function(m){
+        var li=el("li","plan90-m");
+        var hd=el("div","plan90-mhd"); hd.appendChild(el("h3","plan90-mt",m.m)); if(m.quand) hd.appendChild(el("span","plan90-days",m.quand)); li.appendChild(hd);
+        if(m.vu){ var v=el("p","plan90-seen"); v.appendChild(el("span",null,L.mSeen)); v.appendChild(document.createTextNode(m.vu)); li.appendChild(v); }
+        var ul=el("ul","plan90-items"); (m.faire||[]).slice(0,3).forEach(function(t){ ul.appendChild(el("li",null,t)); }); li.appendChild(ul);
+        if(m.kpi) li.appendChild(el("p","plan90-mk",L.mKpi+m.kpi));
+        ol.appendChild(li);
+      });
+      tl.appendChild(ol);
+      if(D.implicite && D.implicite.length){
+        tl.appendChild(el("h3","plan90-ut",L.mUnsaid));
+        var u=el("ul","plan90-items plan90-un");
+        D.implicite.slice(0,4).forEach(function(x){ var li=el("li"); li.appendChild(el("b",null,x.t)); li.appendChild(document.createTextNode(" "+x.faire)); u.appendChild(li); });
+        tl.appendChild(u);
+      }
+    } else tl=el("ol","plan90-tl");
+    if(!(D.missions && D.missions.length)) [p1,p2,p3].forEach(function(items,i){
       var li=el("li","plan90-ph");
       var hd=el("div","plan90-when"); hd.appendChild(el("span","plan90-days",L.ph[i])); hd.appendChild(el("span","plan90-what",L.pt[i]));
       var ul=el("ul","plan90-items");
@@ -625,9 +648,10 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
   setTimeout(function(){ if(!snap && !gotPsi){ gotPsi=true; D.failed=true; render(); } }, 90000);
 
   fetch("/plans/"+d+".json",{cache:"no-cache"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
-    if(!j || (gotPsi && gotPos)) return;
+    if(!j) return;
+    if(gotPsi && gotPos){ if(j.missions){ D.missions=j.missions; D.implicite=j.implicite||[]; render(); } return; }
     snap=true;
-    D={perf:j.perf, seo:j.seo, lcp:j.lcp, issues:j.issues||[], kws:j.kws||[], comp:j.comp||null, date:j.date ? new Date(j.date).toLocaleDateString(EN?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"}) : ""};
+    D={missions:j.missions||null, implicite:j.implicite||[], perf:j.perf, seo:j.seo, lcp:j.lcp, issues:j.issues||[], kws:j.kws||[], comp:j.comp||null, date:j.date ? new Date(j.date).toLocaleDateString(EN?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"}) : ""};
     render();
   }).catch(function(){});
 })();

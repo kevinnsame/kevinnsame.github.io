@@ -590,3 +590,13 @@ footer.contact .fine a:hover{text-decoration:underline;}
 .plan90-wait .ha-spin{flex:none; display:inline-block; width:12px; height:12px; border-radius:50%; border:2px solid var(--accent); border-right-color:transparent; animation:p90spin .9s linear infinite;}
 @keyframes p90spin{to{transform:rotate(360deg);}}
 .plan90-asof{font-size:12.5px; color:var(--text-soft); margin-top:10px;}
+
+/* plan mission par mission */
+.plan90-m{padding:0 0 34px;}
+.plan90-mhd{display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:8px;}
+.plan90-mt{font-size:18px; font-weight:600; line-height:1.3; margin:0; max-width:520px;}
+.plan90-seen{font-size:15px; line-height:1.55; color:var(--text-soft); margin:0 0 10px;}
+.plan90-seen span{color:var(--text); font-weight:600;}
+.plan90-mk{font-size:13.5px; color:var(--accent); margin:10px 0 0;}
+.plan90-ut{font-size:18px; font-weight:600; margin:14px 0 14px;}
+.plan90-un b{font-weight:600;}
