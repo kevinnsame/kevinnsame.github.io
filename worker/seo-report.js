@@ -23,7 +23,7 @@ function simhash(text) {
   let out = 0; for (let b = 0; b < 32; b++) if (v[b] > 0) out |= 1 << b;
   return (out >>> 0).toString(16);
 }
-const CRAWL_LIMIT = 15;      // 1re vague (appel principal)
+const CRAWL_LIMIT = 0;       // les pages internes sont lues ensuite, une par requête (limite CPU du plan gratuit)
 const WAVE_LIMIT = 16;       // vagues suivantes (mode "pages")
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot"];
 
@@ -316,6 +316,7 @@ async function audit(input) {
   const seen = new Set([finalUrl.split("#")[0], ...toCrawl]);
   const queue = [];
   const pushQ = (u) => { try { const x = new URL(u); x.hash = ""; if (x.hostname.replace(/^www\./, "") === bare && !seen.has(x.href) && !queue.includes(x.href)) queue.push(x.href); } catch {} };
+  page.links.internalUrls.forEach(pushQ);
   crawled.forEach((c) => (c.links || []).forEach(pushQ));
   (sitemap.sample || []).forEach(pushQ);
 
@@ -340,7 +341,6 @@ async function audit(input) {
 }
 
 export default {
-  audit, pages,
   async fetch(req) {
     const origin = req.headers.get("Origin") || "";
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(origin) });
