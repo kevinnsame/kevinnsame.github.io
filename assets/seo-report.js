@@ -516,14 +516,23 @@ function start(url){
     .then(function(j){
       if(state.url!==my) return;
       if(!j || j.error){ state.err=(j&&j.detail)||L("site injoignable","site unreachable"); render(); return; }
-      var q=(j.queue||[]).slice(0,16), fin=function(){ if(state.url!==my) return; state.facts=j; render(); if(!document.querySelector("#audit-panel .audit-status")) compactPanel(); };
+      var q=(j.queue||[]).slice(0,30), fin=function(){ if(state.url!==my) return; state.facts=j; render(); if(!document.querySelector("#audit-panel .audit-status")) compactPanel(); };
       if(!q.length) return fin();
-      // 2e vague : pages découvertes depuis les premières pages et dans le sitemap (30 pages au total)
-      var done=false, to=setTimeout(function(){ if(!done){ done=true; fin(); } }, 25000);
-      fetch(REPORT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:"pages", url:j.url, urls:q})})
-        .then(function(r){ return r.json(); })
-        .then(function(w){ if(done) return; done=true; clearTimeout(to); if(w && w.crawl) j.crawl=(j.crawl||[]).concat(w.crawl); fin(); })
-        .catch(function(){ if(done) return; done=true; clearTimeout(to); fin(); });
+      // Pages internes : une requête par page (le plan gratuit de Cloudflare limite le calcul par requête), 8 en parallèle
+      j.crawl=j.crawl||[];
+      var done=false, i=0, active=0, to=setTimeout(function(){ if(!done){ done=true; fin(); } }, 35000);
+      var next=function(){
+        if(done) return;
+        if(i>=q.length && !active){ done=true; clearTimeout(to); return fin(); }
+        while(active<8 && i<q.length){ (function(u){ active++;
+          fetch(REPORT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:"pages", url:j.url, urls:[u]})})
+            .then(function(r){ return r.json(); })
+            .then(function(w){ if(w && w.crawl) j.crawl=j.crawl.concat(w.crawl); })
+            .catch(function(){ j.crawl.push({url:u, status:-1}); })
+            .then(function(){ active--; next(); });
+        })(q[i++]); }
+      };
+      next();
     })
     .catch(function(){ if(state.url!==my) return; state.box.hidden=true; state.box.innerHTML=""; });
 }
