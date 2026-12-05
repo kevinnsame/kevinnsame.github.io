@@ -215,7 +215,8 @@ function parse(html, pageUrl) {
     scripts: { total: scripts.length, external: ext.length, blockingHead: headScripts, thirdParty: [...new Set(ext.map((s) => { try { return new URL(s, pageUrl).hostname; } catch { return ""; } }).filter((h) => h && h.replace(/^www\./, "") !== host))].slice(0, 12) },
     css, mixed, stack,
     iframes: tags(bodyHtml, "iframe").length,
-    sim: simhash(text),
+    // empreinte sur le contenu principal seulement (sans en-tête, menu, pied de page ni barre latérale)
+    sim: simhash(strip(((clean.match(/<main\b[\s\S]*<\/main>/i) || [clean])[0]).replace(/<(header|nav|footer|aside)\b[\s\S]*?<\/\1>/gi, " "))),
     local: { phone: /(?:\+33\s?|0)[1-9](?:[\s.-]?\d{2}){4}/.test(text), address: /\b\d{1,4}(?:\s?(?:bis|ter))?,?\s+(?:rue|avenue|av\.|boulevard|bd|place|chemin|route|all[ée]e|impasse|quai|cours)\b[^.]{3,60}\b\d{5}\b/i.test(text) },
   };
 }
@@ -335,7 +336,8 @@ async function audit(input) {
     notFound: { status: notFound.status },
     sitemap: { ...sitemap, sample: undefined, list: (sitemap.sample || []).slice(0, 400) },
     crawl: crawled,
-    queue: queue.slice(0, 80),
+    // pages sans paramètres d'abord (les filtres et tris sont rarement des pages à indexer)
+    queue: [...queue.filter((u) => !u.includes("?")), ...queue.filter((u) => u.includes("?"))].slice(0, 80),
     secHeaders: { nosniff: !!h.get("x-content-type-options"), frame: !!(h.get("x-frame-options") || /frame-ancestors/i.test(h.get("content-security-policy") || "")), csp: !!h.get("content-security-policy"), referrer: !!h.get("referrer-policy") },
   };
 }
