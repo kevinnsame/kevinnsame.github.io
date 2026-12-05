@@ -341,7 +341,8 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
       push({event:"audit_auto", domaine:d});
     },{once:true});
     input.value=d;
-    run("https://"+d+"/", true);
+    var go=function(){ run("https://"+d+"/", true); };
+    if(window.KNSeoReport) go(); else document.addEventListener("DOMContentLoaded", go);
   })();
 
   [["ask-pplx","perplexity"],["ask-gpt","chatgpt"]].forEach(function(p){ var a=document.getElementById(p[0]); if(a) a.addEventListener("click",function(){ push({event:"geo_test", moteur:p[1]}); }); });
