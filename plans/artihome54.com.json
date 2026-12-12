@@ -1,0 +1,99 @@
+{
+ "d": "artihome54.com",
+ "date": "2026-12-12",
+ "perf": 89,
+ "seo": 100,
+ "lcp": 3560,
+ "issues": [
+  {
+   "t": "Évitez les redirections de page multiples",
+   "s": 751
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "humidité, charpente, toiture, façade à nancy",
+   "position": 1
+  },
+  {
+   "keyword": "humidité, charpente, toiture, façade : votre entreprise",
+   "position": null
+  }
+ ],
+ "comp": {
+  "host": "facades-et-toitures.com",
+  "count": 1
+ },
+ "missions": [
+  {
+   "m": "SEO local : humidité, charpente, toiture, façade, ville par ville",
+   "quand": "Mois 1",
+   "vu": "artihome54.com est déjà 1er sur « humidité, charpente, toiture, façade à Nancy », mais le site cite dix villes (Metz, Thionville, Épinal, Verdun…) sans page propre à chacune.",
+   "faire": [
+    "Lister les recherches métier + ville qui amènent des chantiers, à partir du CRM et de la Search Console.",
+    "Créer d'abord les pages locales des villes où vous signez déjà le plus."
+   ],
+   "kpi": "positions par métier et par ville, demandes venues du SEO"
+  },
+  {
+   "m": "Technique : indexation, vitesse, balisage, maillage interne",
+   "quand": "Mois 1",
+   "vu": "l'accueil passe par plusieurs redirections (751 ms perdues) et affiche son contenu principal en 3,6 s sur mobile. Le H1 est placé sous le bandeau d'accueil, et le titre de partage ne correspond pas au titre de la page.",
+   "faire": [
+    "Supprimer la chaîne de redirections, remonter le H1 et aligner les titres.",
+    "Relier chaque page locale à sa page métier, et chaque guide aux deux."
+   ],
+   "kpi": "temps d'affichage mobile, pages indexées dans la Search Console"
+  },
+  {
+   "m": "Contenus : pages métiers, pages locales, guides",
+   "quand": "Mois 1 et 2",
+   "vu": "le lien Blog existe, mais l'accueil ne met aucun guide en avant, et les mêmes descriptions de services reviennent dans plusieurs blocs.",
+   "faire": [
+    "Un guide par problème que les clients tapent dans Google : salpêtre, remontées capillaires, mousse sur la toiture, façade qui noircit.",
+    "Des pages écrites pour être citées par Google et ChatGPT : réponse en tête, fourchette de prix, FAQ balisée."
+   ],
+   "kpi": "clics organiques sur les guides et les pages métiers"
+  },
+  {
+   "m": "Fiche Google, avis clients et annuaires",
+   "quand": "Mois 1 à 3",
+   "vu": "le site renvoie vers les avis Google mais n'en affiche aucun sur l'accueil.",
+   "faire": [
+    "Demander un avis après chaque chantier terminé, avec un lien court envoyé par SMS.",
+    "Afficher les avis sur les pages métiers, et harmoniser nom, adresse et téléphone dans les annuaires."
+   ],
+   "kpi": "nombre et note des avis, appels depuis la fiche Google"
+  },
+  {
+   "m": "Google Ads par métier",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Une campagne par métier avec ses mots-clés, ses annonces et ses exclusions (bricolage, emploi, produits à acheter soi-même).",
+    "Envoyer chaque annonce vers la page du métier et de la ville, pas vers l'accueil."
+   ],
+   "kpi": "coût par demande, coût par chantier signé"
+  },
+  {
+   "m": "Savoir ce que rapporte chaque euro",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Remonter les chantiers signés du CRM dans Google Ads, pour enchérir sur le chiffre d'affaires et pas seulement sur les demandes.",
+    "Un tableau Looker Studio par canal : demandes, devis, chantiers signés."
+   ],
+   "kpi": "chiffre d'affaires signé par canal"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Ouverture de nouvelles agences.",
+   "faire": "Pour chaque agence, je prépare dès l'ouverture sa fiche Google, ses pages locales et une campagne Google Ads limitée à sa zone."
+  },
+  {
+   "t": "L'IA au quotidien.",
+   "faire": "Je crée des agents IA : un pour rédiger les premières versions des pages locales, que je relis, un pour préparer le rapport mensuel."
+  }
+ ]
+}
