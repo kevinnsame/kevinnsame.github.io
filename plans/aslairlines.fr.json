@@ -1,0 +1,85 @@
+{
+ "d": "aslairlines.fr",
+ "date": "2026-12-12",
+ "perf": 65,
+ "seo": 100,
+ "lcp": 3752,
+ "issues": [
+  {
+   "t": "Évitez les redirections de page multiples",
+   "s": 751
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "réservation de vols pas chers",
+   "position": null
+  }
+ ],
+ "comp": {
+  "host": "airfrance.fr",
+  "count": 1
+ },
+ "missions": [
+  {
+   "m": "CRM et fidélisation : segmenter et animer la base clients",
+   "quand": "Mois 1",
+   "vu": "aslairlines.fr propose une inscription à la newsletter, mais je n'y trouve aucune mention d'un programme de fidélité.",
+   "faire": [
+    "Segmenter la base par ligne, fréquence de voyage et date du dernier vol.",
+    "Des scénarios automatiques par e-mail et SMS : confirmation, rappel avant le départ, relance après le voyage, offre avant les vacances scolaires."
+   ],
+   "kpi": "taux d'ouverture et de clic, part de clients qui revolent dans l'année"
+  },
+  {
+   "m": "Programme de fidélité",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Définir les règles avec la direction commerciale : points par vol, paliers, avantages simples (bagage, choix du siège).",
+    "Le lancer d'abord auprès des clients qui ont volé au moins deux fois, puis l'ouvrir à tous."
+   ],
+   "kpi": "adhérents, part des réservations faites par des adhérents"
+  },
+  {
+   "m": "Suivi des agences : SEO, SEA et Social Ads",
+   "quand": "Mois 1",
+   "vu": "le site ne ressort pas dans le top 10 de Google sur « réservation de vols pas chers », où Air France est présent. L'accueil met 3,8 s à afficher son contenu principal sur mobile.",
+   "faire": [
+    "Un brief et des objectifs chiffrés par agence, puis un point mensuel sur leurs résultats.",
+    "Des pages par ligne (Paris–Alger, Lyon–Alger, Lille–Sétif…) pour viser les recherches où vous pouvez gagner."
+   ],
+   "kpi": "coût par réservation par canal, positions sur les recherches par ligne"
+  },
+  {
+   "m": "Marketing opérationnel : campagnes multicanales et partenariats",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un calendrier des opérations calé sur les périodes de forte demande de chaque ligne.",
+    "Des partenariats suivis avec un code promo par partenaire, pour mesurer ce que chacun rapporte."
+   ],
+   "kpi": "réservations et chiffre d'affaires par opération"
+  },
+  {
+   "m": "Site, application et parcours de réservation",
+   "quand": "Mois 1 à 3",
+   "vu": "la réservation se fait sur un autre domaine (booking.aslairlinesfrance.com) : sans suivi entre les deux domaines, GA4 perd l'origine des ventes. Sur l'accueil, une destination porte un libellé de test au lieu d'un nom de ville, et le zoom est bloqué sur mobile.",
+   "faire": [
+    "Configurer le suivi GA4 entre les deux domaines et mesurer chaque étape de la réservation.",
+    "Corriger ces deux points, puis traiter les étapes où les clients abandonnent le plus."
+   ],
+   "kpi": "taux de conversion du parcours de réservation, satisfaction client"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le reporting.",
+   "faire": "Un tableau Looker Studio unique : réservations par canal, résultats CRM et coûts des agences, mis à jour chaque jour."
+  },
+  {
+   "t": "Les tâches répétitives.",
+   "faire": "Je crée des agents IA pour préparer les rapports et proposer des variantes d'e-mails à tester."
+  }
+ ]
+}
