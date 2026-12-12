@@ -1,0 +1,58 @@
+{
+ "d": "m-agency.fr",
+ "date": "2026-12-12",
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "kws": [],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Construire et piloter les campagnes des clients",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre les comptes déjà en portefeuille : structure, audiences, conversions suivies, budgets.",
+    "Une première série de tests par client sur Google Ads, puis sur les autres plateformes selon la cible."
+   ],
+   "kpi": "ROAS et coût d'acquisition par client"
+  },
+  {
+   "m": "Mettre en place le suivi : pixels, conversions, tableaux de bord",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Vérifier GA4, Google Tag Manager et les pixels de chaque client avant d'augmenter un budget.",
+    "Un tableau Looker Studio par client, mis à jour automatiquement."
+   ],
+   "kpi": "part des ventes correctement suivies"
+  },
+  {
+   "m": "Des créas qui performent, avec les studios",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un brief créa court par campagne, tiré des chiffres : quel visuel, quel message, quel format.",
+    "Tester chaque mois plusieurs visuels et garder ceux qui convertissent."
+   ],
+   "kpi": "taux de clic et taux de conversion par créa"
+  },
+  {
+   "m": "Reporting mensuel et rendez-vous commerciaux",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un rapport mensuel par client : résultats, ce qui a marché, les trois prochaines actions.",
+    "Une grille de chiffrage de l'offre ads pour les rendez-vous commerciaux, avec des cas clients."
+   ],
+   "kpi": "clients fidélisés, offres ads signées"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Les tâches répétitives.",
+   "faire": "Je crée des agents IA pour préparer les rapports et proposer des variantes d'annonces à tester."
+  }
+ ]
+}
