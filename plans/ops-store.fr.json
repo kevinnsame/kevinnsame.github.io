@@ -1,0 +1,68 @@
+{
+ "d": "ops-store.fr",
+ "date": "2026-12-12",
+ "perf": 60,
+ "seo": 100,
+ "lcp": 6231,
+ "issues": [
+  {"t": "Évitez les redirections de page multiples", "s": 1352},
+  {"t": "Réduisez les ressources CSS inutilisées", "s": 600}
+ ],
+ "kws": [],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Bannières et visuels e-commerce et Ads",
+   "quand": "Mois 1",
+   "vu": "ops-store.fr enchaîne des redirections qui coûtent 1,3 seconde avant l'affichage, sur des pages où arrivent les clics publicitaires.",
+   "faire": [
+    "Un gabarit de bannières décliné pour OPS-Store, EVO-Hunt et TOM-Airgun, aux formats des sites, des réseaux et des Ads.",
+    "Signaler les redirections à corriger sur les pages d'atterrissage des campagnes."
+   ],
+   "kpi": "taux de clic des bannières, délai de production"
+  },
+  {
+   "m": "Vidéo produit",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Tourner des démonstrations courtes des répliques et équipements les plus vendus.",
+    "Monter une version longue pour les fiches produits et des versions courtes pour les réseaux."
+   ],
+   "kpi": "vues, taux de conversion des fiches avec vidéo"
+  },
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un planning de publications par enseigne, calé sur les arrivages et les événements airsoft.",
+    "Des contenus avec la communauté : parties, terrains, avis clients."
+   ],
+   "kpi": "engagement, abonnés, ventes attribuées"
+  },
+  {
+   "m": "Newsletters et mailings",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Segmenter les clients par pratique (airsoft, airgun, chasse) et par historique d'achat.",
+    "Une newsletter régulière et des relances panier abandonné."
+   ],
+   "kpi": "taux d'ouverture, chiffre d'affaires par envoi"
+  },
+  {
+   "m": "IA dans la création et suivi des performances",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Utiliser l'IA pour accélérer les déclinaisons de visuels et les textes de fiches produits.",
+    "Un bilan mensuel des campagnes avec les axes d'amélioration."
+   ],
+   "kpi": "volume produit par semaine, ROAS des campagnes"
+  }
+ ],
+ "implicite": [
+  {"t": "Un secteur réglementé sur les plateformes publicitaires", "faire": "Vérifier les règles Meta et Google sur les répliques pour éviter les refus d'annonces."}
+ ]
+}
