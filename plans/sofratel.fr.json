@@ -5,12 +5,20 @@
  "seo": 92,
  "lcp": 6526,
  "issues": [
-  {"t": "Réduisez les ressources CSS inutilisées", "s": 900},
-  {"t": "Le fichier robots.txt n'est pas valide", "s": 0}
+  {
+   "t": "Réduisez les ressources CSS inutilisées",
+   "s": 900
+  }
  ],
  "kws": [
-  {"keyword": "sofratel, société française de télésurveillance", "position": 1},
-  {"keyword": "accueil", "position": null}
+  {
+   "keyword": "sofratel, société française de télésurveillance",
+   "position": 1
+  },
+  {
+   "keyword": "accueil",
+   "position": null
+  }
  ],
  "comp": null,
  "missions": [
@@ -27,9 +35,9 @@
   {
    "m": "Référencement naturel",
    "quand": "Mois 1",
-   "vu": "Le fichier robots.txt de sofratel.fr n'est pas valide, et une page s'appelle simplement « accueil » pour Google.",
+   "vu": "Une page de sofratel.fr apparaît dans Google sous le simple titre « accueil », sans mot-clé métier.",
    "faire": [
-    "Corriger le robots.txt et réécrire les balises title page par page.",
+    "Réécrire les balises title et meta description page par page.",
     "Cibler les recherches locales et métier : télésurveillance, alarme maison, téléassistance senior, par ville."
    ],
    "kpi": "pages indexées, positions sur les requêtes métier"
@@ -66,6 +74,9 @@
   }
  ],
  "implicite": [
-  {"t": "Une entreprise adaptée", "faire": "Montrer dans les contenus l'engagement social de Sofratel, qui est aussi un argument commercial auprès des entreprises."}
+  {
+   "t": "Une entreprise adaptée",
+   "faire": "Montrer dans les contenus l'engagement social de Sofratel, qui est aussi un argument commercial auprès des entreprises."
+  }
  ]
 }
