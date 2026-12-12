@@ -446,6 +446,13 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
 (function(){
   var e="", p="", d="";
   try{ e=sessionStorage.getItem("kn_e")||""; p=sessionStorage.getItem("kn_p")||""; d=sessionStorage.getItem("kn_d")||""; }catch(x){}
+  // Lien envoyé sans d= : retrouver le domaine de l'entreprise dans plans/index.json
+  if(e && !d){
+    try{
+      var xr=new XMLHttpRequest(); xr.open("GET","/plans/index.json",false); xr.send(null);
+      if(xr.status===200){ var ix=JSON.parse(xr.responseText); d=ix[e.toLowerCase()]||""; if(d){ try{ sessionStorage.setItem("kn_d", d); }catch(x){} } }
+    }catch(x){}
+  }
   if(!e || !d) return;
   var audit=document.getElementById("audit"); if(!audit) return;
 
