@@ -1,0 +1,71 @@
+{
+ "d": "sofratel.fr",
+ "date": "2026-12-12",
+ "perf": 65,
+ "seo": 92,
+ "lcp": 6526,
+ "issues": [
+  {"t": "Réduisez les ressources CSS inutilisées", "s": 900},
+  {"t": "Le fichier robots.txt n'est pas valide", "s": 0}
+ ],
+ "kws": [
+  {"keyword": "sofratel, société française de télésurveillance", "position": 1},
+  {"keyword": "accueil", "position": null}
+ ],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Refonte du site : design, UX et parcours",
+   "quand": "Mois 1",
+   "vu": "sofratel.fr met 6,5 secondes à afficher son contenu principal sur mobile et charge 900 ms de CSS inutile.",
+   "faire": [
+    "Inventorier les pages et les parcours qui mènent à une demande de devis alarme ou téléassistance.",
+    "Maquetter la nouvelle identité et les gabarits clés avant de toucher au site en ligne."
+   ],
+   "kpi": "temps de chargement mobile, demandes de devis"
+  },
+  {
+   "m": "Référencement naturel",
+   "quand": "Mois 1",
+   "vu": "Le fichier robots.txt de sofratel.fr n'est pas valide, et une page s'appelle simplement « accueil » pour Google.",
+   "faire": [
+    "Corriger le robots.txt et réécrire les balises title page par page.",
+    "Cibler les recherches locales et métier : télésurveillance, alarme maison, téléassistance senior, par ville."
+   ],
+   "kpi": "pages indexées, positions sur les requêtes métier"
+  },
+  {
+   "m": "Réseaux sociaux et calendrier éditorial",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un calendrier par audience : particuliers, professionnels, aidants de seniors.",
+    "Des formats courts tournés sur le terrain : pose d'alarme, centre de télésurveillance, conseils sécurité."
+   ],
+   "kpi": "engagement, visites du site depuis les réseaux"
+  },
+  {
+   "m": "Campagnes webmarketing",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Tester Google Ads sur les requêtes de devis à forte intention, avec des pages d'atterrissage rapides.",
+    "Mesurer le coût par demande de devis par offre."
+   ],
+   "kpi": "coût par demande de devis"
+  },
+  {
+   "m": "Mesure et optimisation",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Brancher GA4 et Search Console, suivre formulaires et appels.",
+    "Un tableau Looker Studio mensuel partagé avec la direction."
+   ],
+   "kpi": "taux de conversion du site"
+  }
+ ],
+ "implicite": [
+  {"t": "Une entreprise adaptée", "faire": "Montrer dans les contenus l'engagement social de Sofratel, qui est aussi un argument commercial auprès des entreprises."}
+ ]
+}
