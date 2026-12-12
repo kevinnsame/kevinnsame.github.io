@@ -594,7 +594,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     var tl;
     if(D.missions && D.missions.length){
       // Plan mission par mission, tiré de la fiche de poste (plans/<domaine>.json)
-      var lead=S.querySelector(".plan90-lead"); if(lead) lead.textContent=L.leadJob;
+      var lead=S.querySelector(".plan90-lead"); if(lead) lead.remove();
       tl=el("div","plan90-ms");
       var ol=el("ol","plan90-tl");
       D.missions.forEach(function(m){
