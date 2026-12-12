@@ -1,0 +1,85 @@
+{
+ "d": "tokimo.eu",
+ "date": "2026-12-12",
+ "perf": 51,
+ "seo": 100,
+ "lcp": 25319,
+ "issues": [
+  {
+   "t": "Réduisez les ressources CSS inutilisées",
+   "s": 150
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "crowdfunding immobilier dès 100 €, sans frais",
+   "position": 1
+  },
+  {
+   "keyword": "crowdfunding immobilier : investissez dans des projets",
+   "position": null
+  }
+ ],
+ "comp": {
+  "host": "wiseed.com",
+  "count": 2
+ },
+ "missions": [
+  {
+   "m": "Acquisition payante : Google Ads et Meta Ads",
+   "quand": "Mois 1",
+   "vu": "tokimo.eu met plus de 25 secondes à afficher son contenu principal sur mobile, alors que les annonces y envoient du trafic.",
+   "faire": [
+    "Auditer les campagnes : coût par lead, ROAS, mots-clés et audiences, en tenant compte des règles de l'AMF.",
+    "Accélérer les pages d'atterrissage avant d'augmenter les budgets."
+   ],
+   "kpi": "coût par lead, coût par investisseur actif"
+  },
+  {
+   "m": "Pilotage par la donnée",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Vérifier le suivi GA4 de l'inscription à l'investissement.",
+    "Un tableau Looker Studio mensuel : leads, conversion, coût d'acquisition par canal."
+   ],
+   "kpi": "taux de conversion inscription vers premier investissement"
+  },
+  {
+   "m": "Éditorial, newsletter et AEO",
+   "quand": "Mois 2",
+   "vu": "tokimo.eu est 1er sur son slogan, mais Wiseed ressort sur deux des recherches testées.",
+   "faire": [
+    "Des articles qui répondent aux questions des investisseurs : risques, rendement, fiscalité, garanties.",
+    "Les écrire pour être cités par Google et ChatGPT : réponse en tête, chiffres sourcés, FAQ balisée."
+   ],
+   "kpi": "trafic organique, inscriptions issues du blog"
+  },
+  {
+   "m": "Lead nurturing et séquences d'e-mails",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Segmenter les inscrits : jamais investi, un projet, plusieurs projets.",
+    "Une séquence par segment, avec l'actualité des projets et la pédagogie du crowdfunding."
+   ],
+   "kpi": "taux d'ouverture, part des inscrits qui investissent"
+  },
+  {
+   "m": "Vidéo, réseaux sociaux, influence et presse",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Une vidéo par projet financé (avant, pendant, remboursement) pour LinkedIn, YouTube et les Reels.",
+    "Une liste suivie d'influenceurs finance et immobilier, de podcasts et de journalistes, avec un calendrier de prises de contact."
+   ],
+   "kpi": "vues, inscriptions attribuées aux partenariats"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Inspirer confiance.",
+   "faire": "Je mets en avant sur chaque page l'agrément AMF, les garanties et les projets déjà remboursés."
+  }
+ ]
+}
