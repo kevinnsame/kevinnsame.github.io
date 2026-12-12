@@ -1,0 +1,89 @@
+{
+ "d": "ma-bonne-impression.fr",
+ "date": "2026-12-12",
+ "perf": 30,
+ "seo": 92,
+ "lcp": 20380,
+ "issues": [
+  {
+   "t": "Réduisez les ressources CSS inutilisées",
+   "s": 1350
+  },
+  {
+   "t": "Des éléments d'image n'ont pas d'attribut [alt]",
+   "s": 0
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "imprimerie mbi",
+   "position": 1
+  },
+  {
+   "keyword": "imprimerie en ligne pas cher & rapide",
+   "position": null
+  }
+ ],
+ "comp": {
+  "host": "easyflyer.fr",
+  "count": 1
+ },
+ "missions": [
+  {
+   "m": "Audit et reprise de Google Ads, Google Shopping et Meta Ads",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Auditer les comptes : structure, flux Shopping, termes de recherche, conversions et marge par produit.",
+    "Couper ce qui dépense sans vendre et réorganiser les campagnes par famille de produits."
+   ],
+   "kpi": "ROAS et coût d'acquisition par famille de produits"
+  },
+  {
+   "m": "Vitesse et conversion du site",
+   "quand": "Mois 1",
+   "vu": "l'accueil met plus de 20 secondes à afficher son contenu principal sur mobile, et des images n'ont pas de texte alternatif.",
+   "faire": [
+    "Avec le développeur : alléger le CSS et les images des pages qui reçoivent le plus de budget.",
+    "Analyser le tunnel de commande dans GA4 et corriger les étapes où les clients abandonnent."
+   ],
+   "kpi": "temps d'affichage mobile, taux de conversion"
+  },
+  {
+   "m": "SEO : catégories, fiches produits et articles",
+   "quand": "Mois 2",
+   "vu": "ma-bonne-impression.fr est 1er sur « imprimerie MBI », mais pas dans le top 10 sur sa promesse « imprimerie en ligne pas cher et rapide », où easyflyer.fr est présent.",
+   "faire": [
+    "Cibler les recherches par produit et par usage (flyers, bâches, roll-up, cartes de visite).",
+    "Réécrire les catégories prioritaires et publier des guides qui aident à choisir."
+   ],
+   "kpi": "clics organiques et commandes issues du SEO"
+  },
+  {
+   "m": "GEO : être cité par les IA",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Des pages qui répondent clairement aux questions des clients : formats, délais, papiers, fichiers à fournir.",
+    "Suivre chaque mois la présence de MBI dans les réponses de ChatGPT et Perplexity."
+   ],
+   "kpi": "citations dans les réponses IA"
+  },
+  {
+   "m": "Mesure et tableaux de bord",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Vérifier GA4, Google Tag Manager et le suivi des conversions dans chaque régie.",
+    "Un tableau Looker Studio : coût d'acquisition, chiffre d'affaires attribué, ROAS, rentabilité."
+   ],
+   "kpi": "part des commandes correctement attribuées"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le mi-temps.",
+   "faire": "Je concentre les premières semaines sur les actions qui rapportent le plus vite : campagnes payantes et vitesse des pages."
+  }
+ ]
+}
