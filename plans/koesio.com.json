@@ -1,0 +1,63 @@
+{
+ "d": "koesio.com",
+ "date": "2026-12-12",
+ "kws": [
+  {"keyword": "koesio connexion maximale", "position": 1}
+ ],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Campagnes marketing sur le CRM",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre les campagnes HubSpot en cours et leurs résultats avec l'équipe.",
+    "Une première campagne ciblée par offre : impression, informatique, téléphonie."
+   ],
+   "kpi": "rendez-vous générés par campagne"
+  },
+  {
+   "m": "Segmentation et qualification des bases",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Nettoyer les doublons et compléter secteur, taille et équipement actuel des comptes.",
+    "Des segments réutilisables par les chargés de développement commercial."
+   ],
+   "kpi": "part des contacts qualifiés"
+  },
+  {
+   "m": "Supports commerciaux",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Scripts d'appels, fiches mémo et mails types alignés sur chaque campagne.",
+    "Recueillir le retour des commerciaux après chaque vague."
+   ],
+   "kpi": "taux de transformation appel vers rendez-vous"
+  },
+  {
+   "m": "Actions multicanales et leads",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Coupler e-mailing, LinkedIn et webinaires sur un même thème par trimestre.",
+    "Tester une campagne LinkedIn Ads sur les décideurs PME de la région."
+   ],
+   "kpi": "leads par canal, coût par lead"
+  },
+  {
+   "m": "Tableau de bord et IA",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Automatiser le tableau de suivi des campagnes depuis HubSpot et Excel.",
+    "Utiliser l'IA pour préparer les variantes de mails et résumer les résultats."
+   ],
+   "kpi": "temps de reporting gagné, chiffre d'affaires influencé"
+  }
+ ],
+ "implicite": [
+  {"t": "Un groupe présent sur tout le territoire", "faire": "Des campagnes déclinables par agence pour que chaque commercial les utilise localement."}
+ ]
+}
