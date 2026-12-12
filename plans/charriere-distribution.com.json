@@ -1,0 +1,68 @@
+{
+ "d": "charriere-distribution.com",
+ "date": "2026-12-12",
+ "perf": 100,
+ "seo": null,
+ "lcp": 784,
+ "issues": [],
+ "kws": [],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Sites Internet du groupe et référencement naturel",
+   "quand": "Mois 1",
+   "vu": "charriere-distribution.com présente 11 agences, trois sociétés (Charrière Distribution, Agrovial, Cer'aliment) et une large gamme, mais sur une page d'accueil au texte court, sans blog ni page par agence. Les images du bandeau n'ont pas de texte alternatif.",
+   "faire": [
+    "Une page par agence et par grand rayon (motoculture, nutrition animale, biocontrôle), avec fiche Google à jour pour chaque agence.",
+    "Corriger les textes alternatifs et les liens vides, puis suivre les positions dans la Search Console."
+   ],
+   "kpi": "visites organiques, appels et itinéraires depuis les fiches Google"
+  },
+  {
+   "m": "Réseaux sociaux, contenus et emailing",
+   "quand": "Mois 1 et 2",
+   "vu": "le site n'affiche aucun lien vers des comptes Facebook, Instagram ou LinkedIn.",
+   "faire": [
+    "Un calendrier éditorial par saison : préparation des sols, tonte, récoltes, foires et journées techniques.",
+    "Des photos et vidéos courtes en agence et chez les clients, et un e-mail mensuel par cible (agriculteurs, particuliers, collectivités)."
+   ],
+   "kpi": "abonnés, taux d'ouverture et de clic des e-mailings"
+  },
+  {
+   "m": "Création graphique : affiches, flyers, catalogues",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Des gabarits Canva et InDesign aux couleurs du groupe, que chaque agence peut réutiliser pour ses opérations commerciales.",
+    "Une charte simple par société pour garder une identité cohérente."
+   ],
+   "kpi": "délai de production d'un support, supports réalisés par mois"
+  },
+  {
+   "m": "Intelligence artificielle au quotidien",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Des agents IA pour rédiger les premières versions des posts, fiches produits et e-mailings, relues avant diffusion.",
+    "Automatiser la veille sur les sites et réseaux des concurrents, avec un résumé chaque semaine."
+   ],
+   "kpi": "heures gagnées par semaine"
+  },
+  {
+   "m": "E-commerce et suivi des performances",
+   "quand": "Mois 3",
+   "vu": "le site renvoie vers des boutiques partenaires mais n'a pas de panier propre.",
+   "faire": [
+    "Mesurer avec GA4 et Google Tag Manager les clics vers les boutiques, les appels et les demandes de contact.",
+    "Un tableau Looker Studio mensuel partagé avec la direction."
+   ],
+   "kpi": "demandes et ventes en ligne attribuées au digital"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Devenir le référent digital et IA du groupe.",
+   "faire": "Je forme les équipes des agences à deux ou trois outils IA simples, avec des modèles prêts à l'emploi."
+  }
+ ]
+}
