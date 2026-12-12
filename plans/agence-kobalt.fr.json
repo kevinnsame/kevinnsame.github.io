@@ -1,0 +1,79 @@
+{
+ "d": "agence-kobalt.fr",
+ "date": "2026-12-12",
+ "perf": 97,
+ "seo": 92,
+ "lcp": 2326,
+ "issues": [
+  {
+   "t": "Réduisez les ressources CSS inutilisées",
+   "s": 450
+  },
+  {
+   "t": "Les liens ne peuvent pas être explorés",
+   "s": 0
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "agence marketing digital à lyon",
+   "position": null
+  },
+  {
+   "keyword": "plus de leads",
+   "position": null
+  }
+ ],
+ "comp": {
+  "host": "noiise.com",
+  "count": 1
+ },
+ "missions": [
+  {
+   "m": "Stratégies SEO des clients, en lead-gen et e-commerce",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Un état des lieux par client : crawl, indexation, Core Web Vitals, mots-clés qui amènent des leads.",
+    "Un plan d'action priorisé par compte, validé avec le client."
+   ],
+   "kpi": "leads et ventes issus du SEO par client"
+  },
+  {
+   "m": "Référent SEO de l'agence et accompagnement du junior",
+   "quand": "Mois 1 à 3",
+   "vu": "sur agence-kobalt.fr, certains liens ne peuvent pas être explorés par Google, et le site ne ressort pas dans le top 10 sur « agence marketing digital à Lyon », où NOIISE est présent.",
+   "faire": [
+    "Corriger ces liens et travailler les pages de l'agence sur ses propres recherches.",
+    "Des check-lists communes (audit, migration, contenu) et un point hebdomadaire avec le chef de projet junior."
+   ],
+   "kpi": "positions de l'agence, délai de production d'un audit"
+  },
+  {
+   "m": "GEO : visibilité dans les réponses des IA",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Mesurer la présence des clients dans ChatGPT, Perplexity et les AI Overviews de Google sur leurs requêtes clés.",
+    "Restructurer les pages : réponse en tête, chiffres, FAQ balisée, données structurées."
+   ],
+   "kpi": "citations dans les réponses IA"
+  },
+  {
+   "m": "Avant-vente et relation client",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un modèle d'audit SEO réutilisable pour les propositions commerciales, comme l'outil d'audit de mon portfolio.",
+    "Des rapports clairs, avec les chiffres qui comptent pour un dirigeant."
+   ],
+   "kpi": "taux de signature des propositions"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "L'IA dans les productions.",
+   "faire": "Je crée des agents IA pour les briefs de contenu et les rapports, relus avant envoi."
+  }
+ ]
+}
