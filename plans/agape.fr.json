@@ -1,0 +1,86 @@
+{
+ "d": "agape.fr",
+ "date": "2026-12-13",
+ "perf": 73,
+ "seo": 100,
+ "lcp": 7374,
+ "issues": [
+  {
+   "t": "Réduisez les ressources CSS inutilisées",
+   "s": 300
+  },
+  {
+   "t": "Réduisez la taille des ressources CSS",
+   "s": 150
+  }
+ ],
+ "kws": [
+  {
+   "keyword": "groupe industriel français, de la conception au",
+   "position": 7
+  },
+  {
+   "keyword": "agapè",
+   "position": null
+  }
+ ],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Sites internet des marques",
+   "quand": "Mois 1",
+   "vu": "agape.fr met 7,4 secondes à afficher son contenu principal sur mobile.",
+   "faire": [
+    "Faire l'inventaire des sites des sept marques : pages, fiches produits, références, actualités à jour ou non.",
+    "Fixer un rythme de mise à jour et un brief type pour les prestataires web."
+   ],
+   "kpi": "pages à jour, délai de mise en ligne"
+  },
+  {
+   "m": "Référencement naturel",
+   "quand": "Mois 1",
+   "vu": "Le nom Agapè est partagé avec un mot grec très présent dans Google : sur la recherche « agapè », agape.fr ne ressort pas.",
+   "faire": [
+    "Travailler les recherches métier plutôt que le nom seul : mobilier urbain, abris, aménagement d'espaces publics, avec les noms des marques.",
+    "Des pages références par projet et par ville, et le suivi des positions dans Search Console."
+   ],
+   "kpi": "trafic organique, positions sur les requêtes métier"
+  },
+  {
+   "m": "LinkedIn des marques",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un calendrier éditorial par marque : chantiers livrés, savoir-faire des usines, salons.",
+    "Des formats courts en vidéo tournés en atelier et sur site."
+   ],
+   "kpi": "abonnés, engagement, visites du site depuis LinkedIn"
+  },
+  {
+   "m": "Campagnes Google Ads",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Des campagnes sur les recherches des acheteurs publics et des bureaux d'études, marque par marque.",
+    "Un budget piloté au coût par demande de contact."
+   ],
+   "kpi": "coût par contact, demandes de devis"
+  },
+  {
+   "m": "Supports et appels d'offres",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Un gabarit commun pour les plaquettes, fiches produits et présentations, décliné par marque.",
+    "Des modèles de mise en page pour les mémoires techniques, pour gagner du temps à chaque appel d'offres."
+   ],
+   "kpi": "délai de production d'un mémoire technique"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Sept marques, une seule personne",
+   "faire": "Prioriser chaque mois les marques selon les appels d'offres et les salons à venir, pour ne pas disperser l'effort."
+  }
+ ]
+}
