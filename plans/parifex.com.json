@@ -1,0 +1,67 @@
+{
+ "d": "parifex.com",
+ "date": "2026-12-13",
+ "perf": 69,
+ "seo": 100,
+ "lcp": 15492,
+ "issues": [],
+ "kws": [
+  {"keyword": "parifex, expert en gestion de projets et", "position": 1}
+ ],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Plan d'actions marketing et campagnes emailing",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre le plan d'actions en cours avec le responsable du développement commercial et lister les cibles : collectivités, gestionnaires de routes, industriels.",
+    "Une première campagne emailing par cible, avec un objectif de rendez-vous commerciaux."
+   ],
+   "kpi": "taux d'ouverture, rendez-vous générés"
+  },
+  {
+   "m": "Site web, LinkedIn, SEO et assistants IA",
+   "quand": "Mois 1",
+   "vu": "Lors de mon test du 13/12, la page d'accueil de parifex.com a mis plus de 15 secondes à afficher son contenu principal sur mobile.",
+   "faire": [
+    "Mesurer la vitesse du site sur plusieurs jours et traiter avec le prestataire web ce qui la ralentit.",
+    "Des pages par produit et par usage (radar urbain, contrôle multi-infractions, ingénierie) rédigées pour Google et pour être citées par les assistants IA."
+   ],
+   "kpi": "trafic organique, citations dans les réponses IA"
+  },
+  {
+   "m": "Salons et rendez-vous d'affaires",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un calendrier des salons France et international, avec un budget et un objectif de contacts pour chacun.",
+    "Avant chaque salon : invitations par emailing et LinkedIn ; après : relance des contacts sous 48 heures."
+   ],
+   "kpi": "contacts qualifiés par salon"
+  },
+  {
+   "m": "Supports commerciaux FR/EN",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un gabarit commun pour les présentations, fiches produits et argumentaires, en français et en anglais.",
+    "Mettre à jour en priorité les supports des produits les plus demandés par les commerciaux."
+   ],
+   "kpi": "supports à jour, délai de production"
+  },
+  {
+   "m": "Suivi des leads et reporting",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Un tableau mensuel : leads par canal, coût par lead qualifié, budget consommé.",
+    "Former l'alternant(e) aux outils et lui confier une partie de la production de contenus."
+   ],
+   "kpi": "coût par lead qualifié"
+  }
+ ],
+ "implicite": [
+  {"t": "Des clients publics", "faire": "Caler les campagnes sur le calendrier des collectivités (budgets, marchés publics) plutôt que sur un rythme commercial classique."}
+ ]
+}
