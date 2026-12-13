@@ -1,0 +1,62 @@
+{
+ "d": "legouessant.com",
+ "date": "2026-12-13",
+ "issues": [],
+ "kws": [],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Pilotage des projets de communication",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Rencontrer les responsables des quatre pôles (élevage et productions végétales, alimentaire, aquaculture, spécialités nutritionnelles) pour lister leurs besoins de communication.",
+    "Un plan d'actions partagé, avec plannings, budgets et prestataires pour chaque projet."
+   ],
+   "kpi": "projets livrés dans les délais et le budget"
+  },
+  {
+   "m": "Articles, newsletters et magazine",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Un calendrier éditorial commun à la newsletter, au magazine et aux réseaux, pour qu'un même sujet serve plusieurs supports.",
+    "Des interviews d'adhérents et de salariés, en texte, photo et courte vidéo."
+   ],
+   "kpi": "taux d'ouverture, lecture des articles"
+  },
+  {
+   "m": "Contenus digitaux",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Décliner chaque article en publications LinkedIn et en pages du site, rédigées pour être trouvées sur Google.",
+    "Des montages vidéo simples tournés en élevage, en usine et sur les salons."
+   ],
+   "kpi": "audience des réseaux, trafic du site"
+  },
+  {
+   "m": "Événements et salons",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Préparer l'assemblée générale et les journées techniques avec un rétroplanning et une check-list prestataires.",
+    "Annoncer chaque événement avant, le raconter pendant, en publier le bilan après."
+   ],
+   "kpi": "participants, retombées"
+  },
+  {
+   "m": "Relations presse et mesure de l'impact",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Un fichier presse agricole et régionale à jour, et un communiqué par temps fort.",
+    "Un bilan trimestriel des retombées pour la direction marketing et communication."
+   ],
+   "kpi": "retombées presse, portée des messages"
+  }
+ ],
+ "implicite": [
+  {"t": "Des publics très différents", "faire": "Adapter le ton entre adhérents, salariés, clients et presse, sans multiplier les supports."}
+ ]
+}
