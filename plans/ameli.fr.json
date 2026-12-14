@@ -1,0 +1,62 @@
+{
+ "d": "ameli.fr",
+ "date": "2026-12-14",
+ "issues": [],
+ "kws": [],
+ "comp": null,
+ "missions": [
+  {
+   "m": "Stratégie et plan marketing annuel du service",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Faire le point avec le service sur les publics prioritaires de l'Essonne (assurés, professionnels de santé, employeurs) et les actions déjà menées.",
+    "Construire le plan annuel : objectifs par public, canaux, calendrier, et un indicateur par action."
+   ],
+   "kpi": "actions du plan lancées dans les délais"
+  },
+  {
+   "m": "Campagnes de communication et d'accompagnement des publics",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Des campagnes e-mail et SMS segmentées par public et par démarche (compte ameli, prévention, accès aux droits).",
+    "Des messages simples et testés : deux versions par campagne pour garder la plus efficace."
+   ],
+   "kpi": "taux d'ouverture et de clic, démarches réalisées"
+  },
+  {
+   "m": "Indicateurs et tableaux de bord",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Choisir peu d'indicateurs par campagne et les réunir dans un tableau de bord mensuel.",
+    "Présenter les résultats au service avec une recommandation par campagne."
+   ],
+   "kpi": "tableau de bord mis à jour chaque mois"
+  },
+  {
+   "m": "Tracking, analytics et optimisation",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Vérifier que chaque campagne est mesurable de bout en bout : liens tracés, conversions suivies.",
+    "Repérer chaque mois l'action la moins performante et proposer une correction."
+   ],
+   "kpi": "part des campagnes mesurées, progression des résultats"
+  },
+  {
+   "m": "Études et retours des publics",
+   "quand": "Mois 3",
+   "vu": "",
+   "faire": [
+    "Une courte enquête après chaque campagne importante pour comprendre ce qui a été compris ou non.",
+    "Intégrer ces retours dans le plan du trimestre suivant."
+   ],
+   "kpi": "satisfaction des publics, ajustements réalisés"
+  }
+ ],
+ "implicite": [
+  {"t": "Des publics fragiles ou éloignés du numérique", "faire": "Prévoir pour chaque campagne un relais hors ligne (courrier, accueil, partenaires locaux) pour ne laisser personne de côté."}
+ ]
+}
