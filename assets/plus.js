@@ -642,7 +642,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     a.addEventListener("click",function(){ push({event:"plan90_contact", entreprise:e}); });
     k.appendChild(a);
     body.appendChild(k);
-    body.appendChild(el("p","plan90-foot",L.foot));
+    /* mention de bas de plan retirée */
     try{ window.__plan90 = {d:d, date:new Date().toISOString().slice(0,10), perf:D.perf, seo:D.seo, lcp:D.lcp, issues:D.issues, kws:D.kws, comp:D.comp, psi:gotPsi, pos:gotPos}; }catch(x){}
   }
 
