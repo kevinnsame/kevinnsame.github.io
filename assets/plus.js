@@ -489,7 +489,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     kLead:"Cost per lead and conversion rate", kEng:"Engagement rate by format", kConv:"Share of conversions tracked",
     kMonth:"tracked monthly", kWait:"measuring", asOf:"Audit of {d}, {date}.",
     cta:"Let's talk about it", leadJob:"Built from the job description and the audit of "+d+". One block per mission in the ad.",
-    mSeen:"What I see: ", mKpi:"Measured by: ", mUnsaid:"What the ad does not say, and how I would handle it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
+    mSeen:"What I see: ", mAd:"In the job ad: ", mKpi:"Measured by: ", mUnsaid:"What the ad does not say, and how I would handle it", foot:"Plan generated automatically from public data. The actions are proposals, not promises."
   } : {
     kicker:"Préparé pour "+e, title:"Mes 90 premiers jours chez "+e,
     lead:"Construit à partir de l'audit de "+d+". Je l'affinerai avec vos données réelles dès la première semaine.",
@@ -523,7 +523,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     kLead:"Coût par lead et taux de conversion", kEng:"Taux d'engagement par format", kConv:"Part des conversions suivies",
     kMonth:"suivi mensuel", kWait:"mesure en cours", asOf:"Audit de {d}, {date}.",
     cta:"En parler ensemble", leadJob:"Construit à partir de la fiche de poste et de l'audit de "+d+". Un bloc par mission de l'annonce.",
-    mSeen:"Ce que je constate : ", mKpi:"Mesuré par : ", mUnsaid:"Ce que l'annonce ne dit pas, et comment je m'y prendrais", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
+    mSeen:"Ce que je constate : ", mAd:"Dans l'annonce : ", mKpi:"Mesuré par : ", mUnsaid:"Ce que l'annonce ne dit pas, et comment je m'y prendrais", foot:"Plan généré automatiquement à partir de données publiques. Les actions sont des propositions, pas des promesses."
   };
 
   var pk = /analy|track|data|mesure/.test(p) ? "web" : /sea|ads|acquisition|traffic|trafic|paid|ppc/.test(p) ? "sea" : /seo|geo|referencement|redact|writer/.test(p) ? "seo" : /contenu|content|communication|video|community|social|graphi|creat|brand/.test(p) ? "con" : "mix";
@@ -600,6 +600,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
       D.missions.forEach(function(m){
         var li=el("li","plan90-m");
         var hd=el("div","plan90-mhd"); hd.appendChild(el("h3","plan90-mt",m.m)); if(m.quand) hd.appendChild(el("span","plan90-days",m.quand)); li.appendChild(hd);
+        if(m.annonce){ var ad=el("p","plan90-seen plan90-ad"); ad.appendChild(el("span",null,L.mAd)); ad.appendChild(document.createTextNode(m.annonce)); li.appendChild(ad); }
         if(m.vu){ var v=el("p","plan90-seen"); v.appendChild(el("span",null,L.mSeen)); v.appendChild(document.createTextNode(m.vu)); li.appendChild(v); }
         var ul=el("ul","plan90-items"); (m.faire||[]).slice(0,3).forEach(function(t){ ul.appendChild(el("li",null,t)); }); li.appendChild(ul);
         if(m.kpi) li.appendChild(el("p","plan90-mk",L.mKpi+m.kpi));
