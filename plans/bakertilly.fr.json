@@ -1,0 +1,92 @@
+{
+ "d": "bakertilly.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Plan d'actions webmarketing",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Voir avec les équipes commerciales quels services et quels clients passent en premier.",
+    "Classer les actions par effet attendu et par effort."
+   ],
+   "kpi": "actions lancées sur les priorités fixées"
+  },
+  {
+   "m": "Audits SEO et GEO",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Quatre volets : technique, mots-clés, performance, concurrence.",
+    "Une liste courte de corrections, classées et expliquées à l'équipe web."
+   ],
+   "kpi": "corrections mises en ligne"
+  },
+  {
+   "m": "Référencement naturel et visibilité locale",
+   "quand": "Mois 1 à 3",
+   "vu": "Le site présente environ 60 bureaux. Chacun peut répondre aux recherches de sa ville.",
+   "faire": [
+    "Travailler d'abord les pages services les plus proches d'une prise de contact.",
+    "Donner à chaque page bureau un contenu propre : équipe, métiers, secteurs suivis."
+   ],
+   "kpi": "clics Google vers les services et les bureaux"
+  },
+  {
+   "m": "Contenus avec les équipes éditoriales",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Partir des questions que posent les dirigeants, les DAF et les DRH.",
+    "Une réponse claire en début d'article, datée et signée par un expert.",
+    "Mettre à jour les anciens articles avant d'en écrire de nouveaux."
+   ],
+   "kpi": "contacts venus des articles"
+  },
+  {
+   "m": "Parcours et canaux d'acquisition",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Relier chaque article au service et au bureau qui correspondent.",
+    "Vérifier que les formulaires et les appels sont bien suivis dans GA4."
+   ],
+   "kpi": "taux de conversion en contact"
+  },
+  {
+   "m": "Analyse et reporting",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau mensuel : trafic, positions, conversions, contacts.",
+    "Chaque bilan finit par les actions du mois suivant."
+   ],
+   "kpi": "contacts qualifiés par mois"
+  },
+  {
+   "m": "Veille",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Suivre les réponses de Google et des moteurs IA sur les sujets du cabinet.",
+    "Partager l'utile en quelques lignes."
+   ],
+   "kpi": "réponses IA qui citent le site"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un expert a peu de temps.",
+   "faire": "Je prépare les questions et un premier texte, il corrige et valide."
+  },
+  {
+   "t": "Une règle comptable ou sociale change vite.",
+   "faire": "Je tiens la liste des pages à relire à chaque nouvelle loi."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "d": "proman-emploi.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Reprendre le poste sans coupure",
+   "quand": "Semaine 1",
+   "vu": "",
+   "faire": [
+    "Récupérer les accès, la charte, le calendrier et les dossiers en cours.",
+    "Finir d'abord ce qui a une date."
+   ],
+   "kpi": "dossiers repris"
+  },
+  {
+   "m": "Réseaux sociaux professionnels",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier simple, centré sur LinkedIn : produits, métiers, vie de l'entreprise.",
+    "Préparer les visuels et les vidéos par lots."
+   ],
+   "kpi": "publications tenues et clics vers le site"
+  },
+  {
+   "m": "Site internet et référencement",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Mettre à jour les pages les plus consultées : titres, textes, images.",
+    "Corriger les liens cassés et les contenus périmés."
+   ],
+   "kpi": "clics Google"
+  },
+  {
+   "m": "Brochures, catalogues et fiches produits",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Lister les supports à mettre à jour et commencer par ceux que les commerciaux utilisent.",
+    "Travailler dans InDesign et Illustrator, à la charte."
+   ],
+   "kpi": "supports à jour"
+  },
+  {
+   "m": "Newsletters et communication interne",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un modèle réutilisable et un rythme que l'équipe peut garder.",
+    "Des sujets fournis par les services, réécrits simplement."
+   ],
+   "kpi": "taux de clic"
+  },
+  {
+   "m": "IA pour gagner du temps",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Préparer les premiers jets et les déclinaisons avec l'IA, puis relire et corriger.",
+    "Laisser à l'équipe des consignes prêtes à l'emploi."
+   ],
+   "kpi": "heures gagnées par mois"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "La mission a une fin.",
+   "faire": "Je range les fichiers et j'écris une note de passage pour la personne qui revient."
+  },
+  {
+   "t": "Il faut être utile vite.",
+   "faire": "Je demande dès le premier jour les trois urgences du responsable marketing."
+  }
+ ]
+}

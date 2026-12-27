@@ -1,0 +1,93 @@
+{
+ "d": "options.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Campagnes Google Ads avec l'agence",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Lire les comptes par marque et par pays : objectifs, budgets, conversions suivies.",
+    "Un point régulier avec l'agence : termes de recherche, annonces, budget.",
+    "Regrouper les campagnes par besoin : réception, mariage, salon, entreprise."
+   ],
+   "kpi": "coût par demande de devis"
+  },
+  {
+   "m": "Campagnes sur les réseaux sociaux",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un objectif par réseau : inspiration sur Instagram, clients professionnels sur LinkedIn.",
+    "Relancer les visiteurs qui ont commencé un devis sans l'envoyer."
+   ],
+   "kpi": "devis venus des réseaux"
+  },
+  {
+   "m": "Budgets par pays",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Un tableau par pays : prévu, dépensé, demandes reçues.",
+    "Une alerte dès qu'un écart apparaît, avec une proposition de correction."
+   ],
+   "kpi": "écart entre budget prévu et dépensé"
+  },
+  {
+   "m": "Suivi des conversions et tableaux de bord",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Contrôler les balises Google Tag Manager et GA4 sur chaque site.",
+    "Écrire une règle UTM commune, courte, et la montrer aux équipes locales.",
+    "Un tableau Looker Studio par marque."
+   ],
+   "kpi": "part des devis dont on connaît l'origine"
+  },
+  {
+   "m": "Relier les devis au chiffre d'affaires",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Rapprocher les devis web signés du canal qui les a apportés.",
+    "Revoir la répartition du budget avec ces chiffres."
+   ],
+   "kpi": "chiffre d'affaires par canal"
+  },
+  {
+   "m": "Parcours et tests A/B",
+   "quand": "Mois 2 et 3",
+   "vu": "Le configurateur de tables permet déjà de demander un devis. Je mesure combien de visiteurs vont au bout.",
+   "faire": [
+    "Repérer dans Clarity et GA4 où les visiteurs quittent la demande de devis.",
+    "Tester un seul changement à la fois."
+   ],
+   "kpi": "devis terminés"
+  },
+  {
+   "m": "Calendrier et bilans mensuels",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Construire le calendrier des campagnes avec les commerciaux et les équipes locales.",
+    "Un bilan par site et par pays, avec les décisions à prendre."
+   ],
+   "kpi": "campagnes lancées à la date prévue"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "L'événementiel a ses saisons.",
+   "faire": "Je prépare les pages et les budgets avant les périodes de réservation, pays par pays."
+  },
+  {
+   "t": "Une demande de devis n'est pas encore une vente.",
+   "faire": "Je demande aux commerciaux quels devis étaient sérieux, et je règle les campagnes avec leur réponse."
+  }
+ ]
+}
