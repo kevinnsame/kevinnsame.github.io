@@ -1,0 +1,81 @@
+{
+ "d": "kevinnsame.github.io",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Prendre en main les comptes publicitaires",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lire chaque compte : objectifs, structure, budget, conversions suivies.",
+    "Classer les comptes par urgence avec le responsable acquisition."
+   ],
+   "kpi": "comptes audités"
+  },
+  {
+   "m": "Fiabiliser le suivi des conversions",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Contrôler Google Tag Manager et GA4 : formulaires, appels, doublons.",
+    "Corriger le suivi avant de toucher aux enchères."
+   ],
+   "kpi": "part des conversions bien comptées"
+  },
+  {
+   "m": "Piloter et optimiser Google Ads et Meta Ads",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Nettoyer les termes de recherche et revoir les annonces chaque semaine.",
+    "Déplacer le budget vers ce qui apporte des contacts qualifiés."
+   ],
+   "kpi": "coût par contact qualifié"
+  },
+  {
+   "m": "Campagnes nationales et locales",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Une structure commune pour les réseaux d'enseignes, avec des zones et des annonces par point de vente.",
+    "Une page d'arrivée qui correspond à la ville annoncée."
+   ],
+   "kpi": "contacts par point de vente"
+  },
+  {
+   "m": "Tests A/B avec la création et le social media",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un seul élément testé à la fois : titre, visuel ou page.",
+    "Un brief court pour l'équipe création, tiré des résultats."
+   ],
+   "kpi": "taux de conversion des variantes"
+  },
+  {
+   "m": "Tableaux de bord et recommandations",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un tableau Looker Studio par client, lisible en deux minutes.",
+    "Des agents IA pour préparer les rapports, que je relis avant l'envoi."
+   ],
+   "kpi": "temps de reporting gagné"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le client doit comprendre.",
+   "faire": "Chaque bilan finit par trois décisions claires, sans jargon."
+  },
+  {
+   "t": "Le SEO aide le SEA.",
+   "faire": "Je croise les termes qui convertissent en publicité avec les pages à travailler en référencement naturel."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "d": "composteur-et-creation.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Fiches produits et catalogue",
+   "quand": "Mois 1",
+   "vu": "Sur la page d'accueil de la boutique, 16 images sur 28 n'ont pas de texte alternatif.",
+   "faire": [
+    "Commencer par les meilleures ventes : composteurs, grilles anti-rongeurs, tables de rempotage.",
+    "Une fiche qui répond aux vraies questions : quelle taille choisir, comment monter, où l'installer.",
+    "Compléter les textes alternatifs des images."
+   ],
+   "kpi": "taux de conversion des fiches revues"
+  },
+  {
+   "m": "Référencement et pages catégories",
+   "quand": "Mois 1 et 2",
+   "vu": "La page d'accueil compte 8 titres principaux (H1). Un seul suffit pour annoncer le sujet de la page.",
+   "faire": [
+    "Garder un seul titre principal par page et classer les autres.",
+    "Enrichir les catégories avec des conseils simples sur le compostage."
+   ],
+   "kpi": "clics Google vers les catégories"
+  },
+  {
+   "m": "Animation commerciale",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Préparer la saison du jardinage dès janvier : produits mis en avant, offres, bannières.",
+    "Vérifier les stocks avec la logistique avant chaque opération."
+   ],
+   "kpi": "chiffre d'affaires par opération"
+  },
+  {
+   "m": "Newsletters et e-mails automatiques",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Deux scénarios d'abord : bienvenue et panier abandonné.",
+    "Une newsletter régulière avec un conseil de saison et un produit."
+   ],
+   "kpi": "ventes venues des e-mails"
+  },
+  {
+   "m": "Réseaux sociaux et visuels",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Filmer l'atelier, le montage d'un composteur et son usage au jardin.",
+    "Décliner chaque tournage pour Instagram, Facebook et LinkedIn."
+   ],
+   "kpi": "clics vers la boutique"
+  },
+  {
+   "m": "Google Shopping, Meta Ads et mesure",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Vérifier le suivi des achats avant d'augmenter un budget.",
+    "Un tableau mensuel : trafic, conversion, panier moyen, chiffre d'affaires."
+   ],
+   "kpi": "coût par vente"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Deux publics, deux façons d'acheter.",
+   "faire": "Des pages simples pour les particuliers, des preuves et des quantités pour les collectivités."
+  },
+  {
+   "t": "Une fabrication solidaire et locale.",
+   "faire": "Je montre le travail des équipes avec leur accord, sur la boutique et les réseaux."
+  }
+ ]
+}

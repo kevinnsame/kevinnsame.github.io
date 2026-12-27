@@ -1,0 +1,82 @@
+{
+ "d": "antargaz.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Faire évoluer le site",
+   "quand": "Mois 1 et 2",
+   "vu": "Sur la page d'accueil, 15 images sur 32 n'ont pas de texte alternatif.",
+   "faire": [
+    "Lister avec l'agence web et l'informatique les évolutions en cours, puis les classer par effet attendu.",
+    "Revoir le parcours de demande de devis, sur mobile d'abord.",
+    "Compléter les textes alternatifs, utiles pour l'accessibilité (RGAA)."
+   ],
+   "kpi": "demandes de devis terminées"
+  },
+  {
+   "m": "Générer des contacts avec le SEO et le SEA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Partir des besoins : citerne, bouteille, GPL, usage professionnel.",
+    "Comparer pour chaque besoin ce que rapportent le référencement et Google Ads."
+   ],
+   "kpi": "coût par contact qualifié"
+  },
+  {
+   "m": "Être cité par les moteurs IA",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Relever les questions posées à ChatGPT, Gemini et Perplexity sur le gaz en citerne et en bouteille.",
+    "Écrire des réponses courtes, datées et sourcées dans les guides pratiques."
+   ],
+   "kpi": "réponses IA qui citent le site"
+  },
+  {
+   "m": "Mesurer et améliorer",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Vérifier que chaque formulaire et chaque appel sont bien suivis.",
+    "Un tableau mensuel par offre, avec les actions proposées."
+   ],
+   "kpi": "taux de conversion par offre"
+  },
+  {
+   "m": "Rendre le réseau de distribution visible",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Contrôler par lots les fiches des points de vente : adresse, horaires, produits.",
+    "Corriger d'abord les zones les plus recherchées."
+   ],
+   "kpi": "fiches exactes et itinéraires demandés"
+  },
+  {
+   "m": "Piloter les prestataires et le budget",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un point régulier par prestataire : objectif, dépense, résultat.",
+    "Déplacer le budget selon le coût par contact, pas selon l'habitude."
+   ],
+   "kpi": "budget tenu et rentabilité par canal"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le froid fait monter la demande.",
+   "faire": "Je prépare les pages et les budgets avant les pics, et je garde une réserve pour les semaines froides."
+  },
+  {
+   "t": "La sécurité passe avant la conversion.",
+   "faire": "Les contenus sur l'usage du gaz sont validés par les experts avant leur mise en ligne."
+  }
+ ]
+}
