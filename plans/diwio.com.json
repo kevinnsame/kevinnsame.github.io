@@ -1,0 +1,91 @@
+{
+ "d": "diwio.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Informer les usagers des parkings",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Préparer des modèles pour chaque situation : ouverture, travaux, incident, retour à la normale.",
+    "Décliner chaque message en affiche, e-mail et texte pour l'application."
+   ],
+   "kpi": "délai entre l'événement et l'information"
+  },
+  {
+   "m": "E-mails automatiques aux abonnés",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Trois scénarios pour commencer : bienvenue, abonnement qui se termine, abonné inactif.",
+    "Mettre à jour les textes et les captures de l'application sur les stores."
+   ],
+   "kpi": "taux de renouvellement des abonnements"
+  },
+  {
+   "m": "LinkedIn et contenus pour les collectivités",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier éditorial calé avec le marketing et les commerciaux.",
+    "Des études de cas : le besoin de la ville, l'installation, l'usage constaté."
+   ],
+   "kpi": "demandes venues des collectivités"
+  },
+  {
+   "m": "Site WordPress, SEO et pages de campagne",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Travailler les recherches des collectivités et des opérateurs, pas seulement celles des cyclistes.",
+    "Une page et un formulaire par campagne, avec un guide à télécharger."
+   ],
+   "kpi": "contacts qualifiés venus du site"
+  },
+  {
+   "m": "LinkedIn Ads et Google Ads",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Vérifier le suivi des conversions avant de dépenser.",
+    "Commencer avec un petit budget, puis le déplacer vers ce qui apporte des contacts."
+   ],
+   "kpi": "coût par contact qualifié"
+  },
+  {
+   "m": "Supports commerciaux, salons et version anglaise",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Mettre à jour plaquettes et présentations sous InDesign et Illustrator.",
+    "Adapter les supports en anglais, avec un lexique commun relu par l'équipe."
+   ],
+   "kpi": "supports prêts avant chaque rendez-vous"
+  },
+  {
+   "m": "Mesurer et transmettre les contacts",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau mensuel : trafic, conversions, LinkedIn, e-mails, budget.",
+    "Une règle claire avec les commerciaux sur ce qu'est un contact prêt à être rappelé."
+   ],
+   "kpi": "contacts transmis et rappelés"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Deux publics très différents.",
+   "faire": "Un ton simple et rapide pour les cyclistes, des preuves et des chiffres pour les collectivités."
+  },
+  {
+   "t": "Un remplacement jusqu'en juillet 2027.",
+   "faire": "Je range les modèles, les accès et le calendrier pour faciliter la reprise."
+  }
+ ]
+}

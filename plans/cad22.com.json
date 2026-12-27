@@ -1,0 +1,68 @@
+{
+ "d": "cad22.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Achat de mots-clés et d'espaces",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Reprendre les campagnes en cours : budget, mots-clés, pages d'arrivée, conversions suivies.",
+    "Répartir le budget par période : vacances d'hiver, Pâques, ponts de mai.",
+    "Suivre la dépense chaque semaine."
+   ],
+   "kpi": "coût par visite utile"
+  },
+  {
+   "m": "Sites web touristiques",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Mettre à jour les pages de saison et les événements du printemps.",
+    "Faire un contrôle technique régulier : liens cassés, vitesse, formulaires."
+   ],
+   "kpi": "pages à jour avant chaque période de vacances"
+  },
+  {
+   "m": "Référencement naturel",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Partir des questions des visiteurs : que faire quand il pleut, avec des enfants, sans voiture.",
+    "Relier entre eux les articles, l'agenda et les hébergements."
+   ],
+   "kpi": "clics Google vers les pages de séjour"
+  },
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un planning hebdomadaire avec textes, photos et vidéos courtes.",
+    "Relayer les offices de tourisme et les habitants, avec leur accord."
+   ],
+   "kpi": "partages et clics vers les sites"
+  },
+  {
+   "m": "Bilan d'activité et plan d'action",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Réunir les chiffres et les photos tôt, puis monter la maquette sous InDesign.",
+    "Une version imprimée et une version web légère."
+   ],
+   "kpi": "documents livrés à la date fixée"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le contrat se termine juste avant l'été.",
+   "faire": "Je prépare aussi les contenus de juin à août et je laisse un dossier de suivi clair."
+  }
+ ]
+}

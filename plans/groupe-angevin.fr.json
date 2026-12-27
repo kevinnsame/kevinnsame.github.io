@@ -1,0 +1,76 @@
+{
+ "d": "groupe-angevin.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Raconter les chantiers",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un reportage régulier avec les chefs de chantier, filmé et monté par moi.",
+    "Montrer un geste technique, une personne ou une étape à la fois.",
+    "Décliner chaque reportage pour LinkedIn, l'intranet et la newsletter."
+   ],
+   "kpi": "vues et réactions par reportage"
+  },
+  {
+   "m": "Le journal interne",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Un correspondant par filiale pour faire remonter les sujets.",
+    "Des rubriques fixes : chantiers, sécurité, formation, vie des équipes."
+   ],
+   "kpi": "filiales présentes dans chaque numéro"
+  },
+  {
+   "m": "Communication à 360° autour d'un projet",
+   "quand": "Mois 2 et 3",
+   "vu": "Votre site a publié le 16 décembre la visite du chantier du futur siège par les élus de Rennes Métropole.",
+   "faire": [
+    "Choisir un chantier et le suivre partout : site, LinkedIn, journal, affichage.",
+    "Le futur siège du groupe est un bon premier sujet."
+   ],
+   "kpi": "contenus tirés d'un même projet"
+  },
+  {
+   "m": "Marque employeur et supports",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Des portraits de compagnons, conducteurs de travaux et apprentis.",
+    "Plaquettes et affiches mises à jour sous InDesign et Illustrator."
+   ],
+   "kpi": "candidatures reçues"
+  },
+  {
+   "m": "Filiales, prestataires et événements",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier commun : séminaires, mécénat, sponsoring, demandes des agences.",
+    "Un brief écrit court pour chaque agence, imprimeur ou photographe."
+   ],
+   "kpi": "délais et budgets tenus"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un chantier ne s'arrête pas pour une photo.",
+   "faire": "Je prépare les prises de vues avec le chef de chantier et je respecte les consignes de sécurité."
+  },
+  {
+   "t": "Tout le monde n'a pas d'ordinateur.",
+   "faire": "Je pense aussi à l'affichage et aux formats lisibles sur téléphone."
+  },
+  {
+   "t": "Seize sociétés, un seul groupe.",
+   "faire": "Des modèles communs, avec la place de chaque filiale."
+  }
+ ]
+}

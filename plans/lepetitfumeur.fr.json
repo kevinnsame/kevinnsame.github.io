@@ -1,0 +1,73 @@
+{
+ "d": "lepetitfumeur.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Construire et régler les offres du site",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Reprendre les offres passées avec la direction : marge, taux de conversion, panier moyen, ce qui a vraiment vendu.",
+    "Tester une offre à la fois, avec une durée et un objectif fixés avant le lancement.",
+    "Garder, corriger ou arrêter selon le résultat."
+   ],
+   "kpi": "marge et panier moyen par offre"
+  },
+  {
+   "m": "Travailler chaque jour avec Claude",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Écrire des consignes réutilisables pour les tâches qui reviennent : offre, fiche produit, newsletter.",
+    "Contrôler chaque prix, dosage et contenance avant la mise en ligne."
+   ],
+   "kpi": "temps gagné et erreurs trouvées avant publication"
+  },
+  {
+   "m": "Valider les fiches produits et les newsletters",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Une grille de relecture courte : exactitude, clarté, réponse aux questions du client.",
+    "Commencer par les fiches les plus visitées qui vendent peu."
+   ],
+   "kpi": "taux de conversion des fiches revues"
+  },
+  {
+   "m": "Appliquer les bonnes pratiques SEO",
+   "quand": "Mois 2",
+   "vu": "Sur la page d'accueil, 173 images sur 310 n'ont pas de texte alternatif.",
+   "faire": [
+    "Compléter les textes alternatifs, en commençant par les meilleures ventes.",
+    "Choisir avec la personne chargée du référencement les catégories à enrichir en premier."
+   ],
+   "kpi": "clics Google vers les catégories et les fiches"
+  },
+  {
+   "m": "Faire évoluer l'application interne",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Noter pendant un mois ce qui bloque ou se fait encore à la main.",
+    "Proposer au développeur des demandes courtes : le problème, le résultat attendu, un exemple.",
+    "Tester chaque nouveauté sur de vrais produits avant de la généraliser."
+   ],
+   "kpi": "tâches manuelles supprimées"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "La publicité pour la vape est très encadrée.",
+   "faire": "Je mise sur le référencement, les fiches et les clients existants, et je fais valider les messages sensibles."
+  },
+  {
+   "t": "Une boutique se cherche aussi sur Google Maps.",
+   "faire": "Une page et une fiche Google par magasin, prêtes avant chaque ouverture."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "d": "oplezio.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Réussir la passation",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lister avec la personne en poste les tâches, les accès, les prestataires et les dates à venir.",
+    "Tenir le calendrier déjà prévu avant d'y ajouter quoi que ce soit."
+   ],
+   "kpi": "aucune échéance manquée"
+  },
+  {
+   "m": "Réseaux sociaux et e-mailing",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un planning simple par réseau : LinkedIn, Instagram et Facebook.",
+    "Des e-mails différents pour les cavistes, les vignerons, les brasseurs et les épiceries.",
+    "Un e-mail par moment d'achat, assez tôt pour laisser le temps de commander."
+   ],
+   "kpi": "clics et demandes de devis par envoi"
+  },
+  {
+   "m": "Mettre à jour le site e-commerce",
+   "quand": "Mois 1 et 2",
+   "vu": "Sur la page d'accueil, 8 images sur 9 n'ont pas de texte alternatif.",
+   "faire": [
+    "Compléter les textes alternatifs et les fiches des produits les plus demandés.",
+    "Relire le parcours, de la recherche d'un coffret jusqu'à la commande."
+   ],
+   "kpi": "trafic Google et taux de conversion"
+  },
+  {
+   "m": "Catalogues, brochures et PLV",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Reprendre les modèles existants sous InDesign et Illustrator.",
+    "Partir d'une seule base produits pour le site et le catalogue, afin d'éviter les écarts."
+   ],
+   "kpi": "supports livrés à la date prévue"
+  },
+  {
+   "m": "Photos, visuels et vidéos produits",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Préparer une liste de prises de vues par gamme avant chaque shooting.",
+    "Monter des vidéos courtes : un emballage, son montage, le produit fini."
+   ],
+   "kpi": "fiches avec photo et vidéo à jour"
+  },
+  {
+   "m": "Analyse et reporting",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau mensuel d'une page : trafic, conversions, e-mails, réseaux.",
+    "Finir chaque point par deux ou trois actions pour le mois suivant."
+   ],
+   "kpi": "actions décidées et réalisées"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "La fin d'année se prépare tôt.",
+   "faire": "Je pose dès le premier trimestre le calendrier des coffrets et cadeaux de Noël."
+  },
+  {
+   "t": "La salariée remplacée reviendra.",
+   "faire": "Je documente tout ce que je fais pour qu'elle reprenne sans perdre de temps."
+  }
+ ]
+}

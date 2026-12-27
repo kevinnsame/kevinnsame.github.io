@@ -1,0 +1,72 @@
+{
+ "d": "refood.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Animer LinkedIn et le calendrier éditorial",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Proposer à la cogérance un programme de trois mois, avec un thème par type de client.",
+    "Répondre aux messages et transmettre chaque demande commerciale à la bonne personne."
+   ],
+   "kpi": "demandes entrantes depuis LinkedIn"
+  },
+  {
+   "m": "Créer des contenus sur le terrain",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Aller sur les sites pour filmer la collecte, les métiers et la valorisation.",
+    "Des vidéos courtes et des portraits qui expliquent une étape à la fois.",
+    "Faire valider les données techniques avant chaque publication."
+   ],
+   "kpi": "vues complètes et partages"
+  },
+  {
+   "m": "Mettre à jour le site et sa visibilité",
+   "quand": "Mois 1 et 2",
+   "vu": "Le titre de la page d'accueil est « Home - ReFood.fr » : il ne dit pas à Google ce que vous faites.",
+   "faire": [
+    "Réécrire les titres de page avec les mots des clients, comme collecte de biodéchets.",
+    "Une page complète par public : restaurants, industrie, distribution, collectivités."
+   ],
+   "kpi": "trafic Google et demandes de collecte"
+  },
+  {
+   "m": "Campagnes et supports commerciaux",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Une fiche d'une page par segment, écrite avec les commerciaux.",
+    "Des références clients publiées après leur accord."
+   ],
+   "kpi": "supports utilisés en rendez-vous"
+  },
+  {
+   "m": "Mesurer et améliorer",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un bilan mensuel : portée, clics, trafic du site, demandes reçues.",
+    "Une bibliothèque de photos, vidéos et textes déjà validés."
+   ],
+   "kpi": "demandes par canal"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Les promesses écologiques se prouvent.",
+   "faire": "Chaque chiffre publié a une source interne et une validation."
+  },
+  {
+   "t": "Les sites sont loin les uns des autres.",
+   "faire": "Je regroupe les tournages : une journée sur place doit donner plusieurs semaines de contenus."
+  }
+ ]
+}
