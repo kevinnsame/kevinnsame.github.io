@@ -52,7 +52,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     try{ if(!sessionStorage.getItem("kn_ping")){ sessionStorage.setItem("kn_ping","1"); new Image().src = RELANCE_URL+"?a=ouverture&e="+encodeURIComponent(e); } }catch(x){}
   }
   try{
-    if(e){ sessionStorage.setItem("kn_e", e); if(p) sessionStorage.setItem("kn_p", p); }
+    if(e){ if(!d && sessionStorage.getItem("kn_e")!==e) sessionStorage.removeItem("kn_d"); sessionStorage.setItem("kn_e", e); if(p) sessionStorage.setItem("kn_p", p); }
     else { e = sessionStorage.getItem("kn_e") || ""; p = p || sessionStorage.getItem("kn_p") || ""; }
   }catch(x){}
   if(!e) return;
@@ -449,7 +449,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
   // Lien envoyé sans d= : retrouver le domaine de l'entreprise dans plans/index.json
   if(e && !d){
     try{
-      var xr=new XMLHttpRequest(); xr.open("GET","/plans/index.json",false); xr.send(null);
+      var xr=new XMLHttpRequest(); xr.open("GET","/plans/index.json?v="+Math.floor(Date.now()/6e4),false); xr.send(null);
       if(xr.status===200){ var ix=JSON.parse(xr.responseText); d=ix[e.toLowerCase()]||""; if(d){ try{ sessionStorage.setItem("kn_d", d); }catch(x){} } }
     }catch(x){}
   }
