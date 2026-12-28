@@ -1,0 +1,91 @@
+{
+ "d": "groupe-laganier.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Amener des clients en concession et à l'atelier",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Google Ads pour ceux qui cherchent un modèle, un entretien ou une réparation autour d'Alès.",
+    "Une campagne par objectif : véhicules neufs, occasions, atelier."
+   ],
+   "kpi": "ventes et entrées atelier par campagne"
+  },
+  {
+   "m": "Fichier clients",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Nettoyer le CRM avec les commerciaux : doublons, coordonnées, consentement.",
+    "Trois listes utiles : fins de financement, entretiens à venir, professionnels."
+   ],
+   "kpi": "clients revenus après un message"
+  },
+  {
+   "m": "Présence sur le terrain",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier des expositions, du sponsoring et des portes ouvertes.",
+    "Noter chaque contact pris sur place et le transmettre au chef des ventes."
+   ],
+   "kpi": "essais pris pendant les événements"
+  },
+  {
+   "m": "Photos, vidéos et réseaux sociaux",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Filmer les équipes, l'atelier et la carrosserie en vidéos courtes.",
+    "Préparer les publications par lots pour tenir le rythme."
+   ],
+   "kpi": "messages et appels venus des réseaux"
+  },
+  {
+   "m": "Avis Google, fiches et site",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Mettre à jour chaque fiche Google : horaires, photos, services.",
+    "Demander un avis après chaque livraison et répondre à tous."
+   ],
+   "kpi": "nombre et note des avis"
+  },
+  {
+   "m": "Agents IA et automatisations",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Commencer par une tâche qui prend du temps, par exemple le tri des demandes.",
+    "Une personne relit avant tout envoi à un client."
+   ],
+   "kpi": "heures gagnées par semaine"
+  },
+  {
+   "m": "Budget et résultats",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau simple : dépense, contacts, ventes, entrées atelier.",
+    "Un point avec la direction pour arrêter ou renforcer chaque action."
+   ],
+   "kpi": "coût par vente"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "La concession Geely ouvre en mars 2027.",
+   "faire": "Je commence tôt : liste d'intéressés, fiche Google, premiers essais, puis portes ouvertes."
+  },
+  {
+   "t": "Le poste est nouveau.",
+   "faire": "J'écris au fur et à mesure ce qui marche, pour que l'équipe puisse s'en servir."
+  }
+ ]
+}

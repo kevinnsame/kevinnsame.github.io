@@ -1,0 +1,93 @@
+{
+ "d": "iconics-france.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Assurer la continuité",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre pendant la passation les accès, le calendrier et les campagnes en cours.",
+    "Finir d'abord ce qui a une date : salons, e-mails, publications."
+   ],
+   "kpi": "actions tenues à la date prévue"
+  },
+  {
+   "m": "Génération de leads et e-mails automatiques",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Relire avec les commerciaux les parcours et les scores en place : quels contacts étaient bons ?",
+    "Un parcours par sujet : supervision, MES, cybersécurité.",
+    "Mesurer chaque séquence et couper ce qui ne sert pas."
+   ],
+   "kpi": "contacts retenus par les commerciaux"
+  },
+  {
+   "m": "Sites web, SEO et GEO",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Partir des questions que posent les clients industriels.",
+    "Une page claire par solution, en français et en anglais.",
+    "Adapter les contenus à la Suisse et au Maroc."
+   ],
+   "kpi": "demandes venues des sites"
+  },
+  {
+   "m": "Réseaux sociaux et campagnes",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Fixer chaque mois les priorités avec la consultante community manager.",
+    "Google Ads pour ceux qui cherchent déjà, LinkedIn Ads pour les métiers visés."
+   ],
+   "kpi": "coût par contact qualifié"
+  },
+  {
+   "m": "Salons et événements",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier unique pour la France, la Suisse et le Maroc.",
+    "Invitations avant, relance dans la semaine qui suit."
+   ],
+   "kpi": "rendez-vous pris par salon"
+  },
+  {
+   "m": "Supports commerciaux et cas clients",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Demander aux commerciaux les supports qui leur manquent.",
+    "Refaire les fiches les plus utilisées et écrire un cas client par secteur."
+   ],
+   "kpi": "supports utilisés en rendez-vous"
+  },
+  {
+   "m": "Tableau de bord, budget et agents IA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau par canal et par pays, prêt pour le bilan trimestriel.",
+    "Relire tout ce que produisent les agents IA avant publication."
+   ],
+   "kpi": "retour sur investissement par canal"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un client expert repère vite une approximation.",
+   "faire": "Je fais relire chaque contenu technique par un ingénieur."
+  },
+  {
+   "t": "Un projet industriel se décide en plusieurs mois.",
+   "faire": "Je garde le contact avec des contenus utiles, sans relancer trop souvent."
+  }
+ ]
+}

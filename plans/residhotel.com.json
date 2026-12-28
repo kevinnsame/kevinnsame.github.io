@@ -1,0 +1,91 @@
+{
+ "d": "residhotel.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Stratégie webmarketing",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Regarder d'où viennent les réservations : site, plateformes, téléphone, entreprises.",
+    "Fixer avec la Direction Commerciale les résidences et les périodes à pousser en premier."
+   ],
+   "kpi": "part des réservations faites en direct"
+  },
+  {
+   "m": "Campagnes Google Ads et budget",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Séparer les recherches sur le nom du groupe, sur les villes et sur les longs séjours.",
+    "Suivre le coût par réservation pour chaque résidence et déplacer le budget chaque mois."
+   ],
+   "kpi": "retour sur dépenses publicitaires"
+  },
+  {
+   "m": "Référencement naturel",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Travailler une page par ville : quartier, accès, gare, parking, séjours professionnels.",
+    "Tenir à jour les fiches Google de chaque résidence."
+   ],
+   "kpi": "clics Google vers les pages résidences"
+  },
+  {
+   "m": "Site et taux de conversion",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Suivre chaque étape de la réservation dans GA4 et repérer où les visiteurs partent.",
+    "Corriger une étape à la fois, avec le prestataire du moteur de réservation."
+   ],
+   "kpi": "réservations terminées"
+  },
+  {
+   "m": "E-mailing et fidélisation",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Trier la base : séjours professionnels, familles, longs séjours.",
+    "Trois messages pour commencer : avant l'arrivée, après le départ, puis une offre pour revenir en direct."
+   ],
+   "kpi": "clients qui réservent une deuxième fois"
+  },
+  {
+   "m": "Suivi des résultats",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau Looker Studio : trafic, conversion, coût d'acquisition, chiffre d'affaires.",
+    "Un point mensuel, avec les décisions à prendre."
+   ],
+   "kpi": "décisions prises à partir des chiffres"
+  },
+  {
+   "m": "Veille et intelligence artificielle",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Vérifier ce que ChatGPT et Google répondent quand on cherche un appart'hôtel dans chaque ville.",
+    "Compléter les pages qui ne sont pas citées."
+   ],
+   "kpi": "résidences citées dans les réponses IA"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Chaque résidence a sa saison.",
+   "faire": "Je demande aux équipes sur place leurs semaines creuses et je prépare les campagnes avant."
+  },
+  {
+   "t": "Une réservation en direct évite une commission.",
+   "faire": "Je mets en avant sur le site ce que le client gagne à réserver chez vous."
+  }
+ ]
+}
