@@ -1,1 +1,94 @@
-{"d":"reparstores.com","date":"2026-12-14","issues":[],"kws":[],"comp":null,"missions":[{"m":"Reprise des comptes Google Ads","quand":"Mois 1","vu":"","faire":["Auditer les comptes des deux marques avec les agences : structure, mots-clés, enchères, budgets, Performance Max.","Fixer avec le Responsable Marketing Digital les objectifs par marque : coût par lead pour Répar'stores, ROAS pour La boutique du volet."],"kpi":"coût par lead, ROAS"},{"m":"Social Ads et marketplaces","quand":"Mois 1-2","vu":"","faire":["Reprendre les campagnes Meta avec des visuels avant/après de chantiers, testés par zone de franchisés.","Nettoyer les flux Google Merchant Center et marketplaces : titres, attributs, images."],"kpi":"leads Meta qualifiés, ventes marketplaces"},{"m":"Conversion du site e-commerce","quand":"Mois 2","vu":"","faire":["Analyser le parcours d'achat dans GA4 et repérer les pages qui font fuir.","Améliorer les fiches produits les plus vues et aligner chaque annonce sur sa page d'arrivée."],"kpi":"taux de conversion, panier moyen"},{"m":"Nouveaux leviers et veille paid","quand":"Mois 3","vu":"","faire":["Tester un nouveau format (vidéo, annonces dans les moteurs de réponse IA) avec un budget limité et une recommandation chiffrée.","Une veille mensuelle des annonces et offres concurrentes."],"kpi":"résultats des tests, coût d'acquisition"}],"implicite":[{"t":"Deux modèles d'acquisition différents","faire":"Un reporting séparé pour les leads et pour l'e-commerce, pour arbitrer les budgets sur les bons chiffres."},{"t":"Un réseau de 250 franchisés","faire":"Répartir les leads selon les zones couvertes pour ne pas acheter des contacts qu'aucun franchisé ne peut traiter."}]}
+{
+ "d": "reparstores.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Google Ads avec les agences",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lire les comptes des deux marques : structure, mots-clés, termes de recherche, enchères, budgets.",
+    "Apporter à chaque point agence une courte liste de questions et de tests, classés par gain attendu.",
+    "Garder une trace de chaque décision et de son résultat."
+   ],
+   "kpi": "coût par lead qualifié et ROAS"
+  },
+  {
+   "m": "Répar'stores : des demandes qui deviennent des interventions",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Suivre chaque appel et chaque demande de devis dans GA4 et Tag Manager.",
+    "Demander au réseau quelles demandes étaient sérieuses, et régler les campagnes avec leur réponse.",
+    "Répartir le budget selon les zones où les franchisés ont de la place dans leur planning."
+   ],
+   "kpi": "taux de qualification des leads"
+  },
+  {
+   "m": "La boutique du volet : vendre la bonne pièce",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Relire le flux produits : titres, références, dimensions, photos, disponibilité.",
+    "Mettre en avant les pièces les plus demandées et sortir des campagnes ce qui ne se vend pas.",
+    "Repérer où les visiteurs quittent le panier, corriger une étape à la fois."
+   ],
+   "kpi": "chiffre d'affaires et taux de conversion"
+  },
+  {
+   "m": "Campagnes sur les réseaux sociaux",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Partir de vrais chantiers : avant, après, et le technicien qui explique.",
+    "Relancer les visiteurs qui n'ont pas terminé leur demande."
+   ],
+   "kpi": "coût par lead"
+  },
+  {
+   "m": "Marketplaces",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Apprendre les outils en place avec l'équipe, puis comparer prix et fiches avec les concurrents.",
+    "Commencer par une courte liste de références à pousser."
+   ],
+   "kpi": "ventes et position des fiches"
+  },
+  {
+   "m": "Publicités dans les IA et nouveaux canaux",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Noter ce que ChatGPT et Google répondent à « mon volet roulant est bloqué ».",
+    "Tester un canal à la fois : petit budget, durée fixée, bilan chiffré."
+   ],
+   "kpi": "tests menés jusqu'au bilan"
+  },
+  {
+   "m": "Veille et reporting",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau par marque, car les deux n'ont pas le même objectif.",
+    "Automatiser le relevé des annonces concurrentes avec un agent IA, puis le relire."
+   ],
+   "kpi": "décisions prises chaque mois"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Deux marques, deux façons de compter.",
+   "faire": "Je ne compare jamais un lead et une vente : chaque marque garde son objectif et son budget."
+  },
+  {
+   "t": "Un volet bloqué, c'est urgent.",
+   "faire": "Je sépare les recherches de dépannage des projets de rénovation, avec une annonce et une page pour chacun."
+  }
+ ]
+}

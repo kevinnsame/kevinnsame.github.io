@@ -1,0 +1,91 @@
+{
+ "d": "but.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Animation commerciale du site",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre le calendrier des opérations nationales et préparer leur version web.",
+    "Un brief court par opération : offre, visuels, page, date."
+   ],
+   "kpi": "opérations en ligne à la date prévue"
+  },
+  {
+   "m": "Pages des opérations",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un modèle de page réutilisable, vérifié sur mobile avant chaque lancement.",
+    "Comparer les pages d'une opération à l'autre et garder ce qui marche."
+   ],
+   "kpi": "taux de clic et de conversion"
+  },
+  {
+   "m": "Calendrier éditorial",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lier chaque contenu à un temps fort : soldes, rentrée, literie, jardin.",
+    "Prévoir les guides d'achat plusieurs semaines avant la saison."
+   ],
+   "kpi": "contenus publiés avant le temps fort"
+  },
+  {
+   "m": "Guides d'achat et articles, avec le SEO",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Partir des questions des clients : dimensions, matières, entretien, livraison.",
+    "Mettre à jour les guides existants avant d'en créer de nouveaux.",
+    "Relier chaque guide aux produits et aux magasins."
+   ],
+   "kpi": "clics Google vers les guides"
+  },
+  {
+   "m": "E-mails et jeux-concours",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Caler les e-mails sur le calendrier commercial, avec une seule idée par message."
+   ],
+   "kpi": "visites venues des e-mails"
+  },
+  {
+   "m": "Travail avec les équipes",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un planning partagé avec le SEO, le CRM, la marketplace et le design.",
+    "Annoncer les retards tôt, avec une solution."
+   ],
+   "kpi": "validations faites à temps"
+  },
+  {
+   "m": "Résultats et veille",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un bilan après chaque opération : trafic, clics, ventes, et ce qu'on change la fois suivante.",
+    "Utiliser l'IA pour préparer les premiers jets, puis relire."
+   ],
+   "kpi": "améliorations reprises d'une opération à l'autre"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le client prépare en ligne et achète souvent en magasin.",
+   "faire": "Je mets le magasin le plus proche et le stock bien en vue dans les guides."
+  },
+  {
+   "t": "Les temps forts se préparent longtemps avant.",
+   "faire": "Je pars de la date de fin et je remonte le planning."
+  }
+ ]
+}

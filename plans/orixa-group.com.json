@@ -1,0 +1,91 @@
+{
+ "d": "orixa-group.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Prendre en main les comptes clients",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lire l'historique de chaque client : objectifs, positions, actions déjà faites.",
+    "Un premier rendez-vous pour fixer trois priorités, pas quinze."
+   ],
+   "kpi": "feuille de route validée par le client"
+  },
+  {
+   "m": "Audits techniques",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Exploration, indexation, vitesse, données structurées.",
+    "Classer les corrections par effet attendu et les expliquer aux développeurs."
+   ],
+   "kpi": "corrections mises en ligne"
+  },
+  {
+   "m": "Stratégie de contenus SEO et GEO",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Partir des questions posées à Google et aux IA sur le secteur du client.",
+    "Des réponses courtes et sourcées en haut de page, puis le détail."
+   ],
+   "kpi": "clics et citations dans les réponses IA"
+  },
+  {
+   "m": "Visibilité dans les IA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Mesurer avec Brand Score AI où la marque est citée, et où un concurrent l'est à sa place.",
+    "Transformer chaque écart en action : page, source, donnée structurée."
+   ],
+   "kpi": "évolution de la visibilité par marque"
+  },
+  {
+   "m": "Netlinking et notoriété",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Chercher les sites que les IA et Google citent déjà sur le sujet.",
+    "Viser peu de liens, mais bien choisis."
+   ],
+   "kpi": "liens obtenus sur des sites cités"
+  },
+  {
+   "m": "SEO et SEA ensemble",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Repérer les requêtes payées où le client est déjà premier.",
+    "Utiliser les annonces qui marchent pour réécrire les titres SEO."
+   ],
+   "kpi": "budget économisé ou réinvesti"
+  },
+  {
+   "m": "Outils et automatisation",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Proposer à l'équipe mes scripts d'audit et mes agents IA pour les tâches répétitives.",
+    "Toujours une relecture humaine avant l'envoi au client."
+   ],
+   "kpi": "heures gagnées par audit"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un client paie pour des résultats, pas pour un rapport.",
+   "faire": "Chaque bilan commence par ce qui a bougé et finit par la décision à prendre."
+  },
+  {
+   "t": "Le GEO est nouveau pour beaucoup de clients.",
+   "faire": "J'explique avec des exemples de leur secteur, sans jargon."
+  }
+ ]
+}
