@@ -1,0 +1,81 @@
+{
+ "d": "maeven",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Piloter Google Ads, Meta Ads et LinkedIn Ads",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Prendre en main les comptes : structure, termes de recherche, audiences, budgets.",
+    "Une liste de corrections par compte, classée par gain attendu."
+   ],
+   "kpi": "coût par résultat de chaque client"
+  },
+  {
+   "m": "Stratégie d'acquisition",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Partir de l'objectif du client et de sa marge, puis choisir les leviers.",
+    "Adapter le plan au secteur : e-commerce, entreprises ou magasins."
+   ],
+   "kpi": "objectifs validés avec le client"
+  },
+  {
+   "m": "Structure des comptes et annonces",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Des campagnes simples à lire, avec un nommage commun.",
+    "Écrire plusieurs angles d'annonces et garder ceux qui rapportent."
+   ],
+   "kpi": "taux de clic et de conversion"
+  },
+  {
+   "m": "Analyse et optimisation",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Vérifier le tracking dans GA4 et Tag Manager avant de conclure.",
+    "Un test à la fois, avec une durée et un résultat attendu."
+   ],
+   "kpi": "tests menés jusqu'au bilan"
+  },
+  {
+   "m": "Reporting et échanges clients",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un tableau Looker Studio par client, lisible en une minute.",
+    "Chaque point client finit par une décision."
+   ],
+   "kpi": "clients qui comprennent leurs résultats"
+  },
+  {
+   "m": "Outils, automatisation et IA",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Proposer des agents IA pour les relevés, les alertes et les premiers jets d'annonces.",
+    "Une relecture humaine avant chaque mise en ligne."
+   ],
+   "kpi": "heures gagnées par semaine"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Dans une jeune agence, tout s'écrit au fur et à mesure.",
+   "faire": "Je note chaque méthode qui marche pour que le prochain arrivé gagne du temps."
+  },
+  {
+   "t": "Un client reste quand il voit le lien entre sa dépense et ses ventes.",
+   "faire": "Je relie chaque campagne à un chiffre qui compte pour lui."
+  }
+ ]
+}

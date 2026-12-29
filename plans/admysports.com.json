@@ -1,0 +1,91 @@
+{
+ "d": "admysports.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Comprendre le brief et les objectifs",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Reprendre les campagnes en cours : client, cible, budget, dates, indicateur suivi.",
+    "Une fiche d'une page par campagne, relue avec le chef de publicité."
+   ],
+   "kpi": "campagnes lancées sans aller-retour"
+  },
+  {
+   "m": "Programmer les campagnes",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Display, vidéo, réseaux sociaux et programmatique, plateforme par plateforme.",
+    "Suivre une liste de contrôle avant chaque mise en ligne : ciblage, dates, budget, plafond."
+   ],
+   "kpi": "campagnes en ligne à la date prévue"
+  },
+  {
+   "m": "Contrôler les créations et les tags",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Vérifier formats, poids, liens et tags HTML avant l'intégration.",
+    "Garder un modèle de demande pour recevoir les bons fichiers du premier coup."
+   ],
+   "kpi": "erreurs trouvées avant la mise en ligne"
+  },
+  {
+   "m": "Tracking et mesure",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Tester chaque pixel et chaque événement dans Tag Manager et GA4.",
+    "Comparer les chiffres des plateformes avec ceux du site."
+   ],
+   "kpi": "écarts de mesure expliqués"
+  },
+  {
+   "m": "Suivi quotidien et optimisation",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Regarder chaque matin la diffusion, le budget et le rythme.",
+    "Prévenir tôt quand une campagne prend du retard, avec une solution."
+   ],
+   "kpi": "budget diffusé et objectif atteint"
+  },
+  {
+   "m": "Bilans de campagne",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un tableau Looker Studio par client, puis un bilan court : ce qui a marché, ce qu'on change.",
+    "Préparer les points clients avec les chefs de publicité."
+   ],
+   "kpi": "bilans envoyés à temps"
+  },
+  {
+   "m": "Veille et automatisation",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Automatiser les contrôles et les relevés répétitifs avec des agents IA.",
+    "Partager chaque mois un test utile avec l'équipe."
+   ],
+   "kpi": "temps gagné sur les contrôles"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le sport et la montagne dépendent de la saison et de la météo.",
+   "faire": "Je prépare des créations et des budgets prêts à être activés au bon moment."
+  },
+  {
+   "t": "Une petite erreur de réglage coûte cher.",
+   "faire": "Chaque campagne est relue par une deuxième personne avant le lancement."
+  }
+ ]
+}

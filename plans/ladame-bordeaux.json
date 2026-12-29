@@ -1,0 +1,93 @@
+{
+ "d": "ladame-bordeaux",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Stratégie et image des deux établissements",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Passer du temps au restaurant et au club pour comprendre les clients de chacun.",
+    "Écrire une ligne simple par établissement : ton, visuels, sujets, calendrier."
+   ],
+   "kpi": "calendrier validé par la direction"
+  },
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Instagram et TikTok d'abord, avec des rendez-vous réguliers.",
+    "Répondre vite aux messages et aux avis.",
+    "Inviter des créateurs bordelais et mesurer ce que chaque venue apporte."
+   ],
+   "kpi": "réservations venues des réseaux"
+  },
+  {
+   "m": "Photos, vidéos et affiches",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Tourner sur place : cuisine, équipe, salle, soirées.",
+    "Monter des formats courts et créer les affiches des événements."
+   ],
+   "kpi": "contenus publiés chaque semaine"
+  },
+  {
+   "m": "Publicité et réservations",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Des campagnes locales pour les soirs creux et les grands événements.",
+    "Suivre chaque réservation, de la publicité jusqu'à Zenchef."
+   ],
+   "kpi": "coût par réservation"
+  },
+  {
+   "m": "Sites et référencement local",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Mettre à jour les fiches Google : horaires, photos, menus, avis.",
+    "Travailler les recherches comme restaurant, club ou privatisation à Bordeaux."
+   ],
+   "kpi": "appels, itinéraires et réservations depuis Google"
+  },
+  {
+   "m": "Automatisations et IA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Lister les tâches répétitives avec les équipes et commencer par la plus longue.",
+    "Relier Zenchef, WhatsApp Business et les sites pour les confirmations et les questions fréquentes.",
+    "Tester un assistant qui répond aux clients, avec un relais humain."
+   ],
+   "kpi": "heures gagnées par semaine"
+  },
+  {
+   "m": "Accompagner les équipes",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Des démonstrations courtes, avec des cas tirés du service.",
+    "Une fiche par outil, écrite simplement."
+   ],
+   "kpi": "outils utilisés sans aide"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un club et un restaurant ne vivent pas aux mêmes heures.",
+   "faire": "Je publie quand les clients décident de sortir, et je suis présent aux grands événements."
+  },
+  {
+   "t": "Un client du restaurant peut devenir un client du club.",
+   "faire": "Je propose des offres communes et je mesure combien de clients passent de l'un à l'autre."
+  }
+ ]
+}
