@@ -1,0 +1,92 @@
+{
+ "d": "gsf",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Référencement naturel de chaque site",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Auditer chaque site : technique, contenus, mots-clés, concurrents.",
+    "Commencer par les catégories qui peuvent vendre le plus vite.",
+    "Relier les pages entre elles et chercher quelques liens de qualité."
+   ],
+   "kpi": "clics et ventes venus de Google"
+  },
+  {
+   "m": "Référencement local des boutiques",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Compléter la fiche Google de chaque boutique : horaires, photos, avis, produits.",
+    "Une page par boutique, avec un vrai contenu."
+   ],
+   "kpi": "appels, itinéraires et visites"
+  },
+  {
+   "m": "Sites WooCommerce et catalogue",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Un modèle de fiche produit commun, adapté au ton de chaque marque.",
+    "Repérer où les clients quittent le panier et corriger une étape à la fois."
+   ],
+   "kpi": "taux de conversion"
+  },
+  {
+   "m": "Newsletters et fidélisation",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Séparer nouveaux clients, clients réguliers et clients inactifs.",
+    "Mettre en place trois scénarios : bienvenue, panier abandonné, retour client."
+   ],
+   "kpi": "ventes venues des e-mails"
+  },
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un calendrier par marque, avec des sujets différents.",
+    "Vérifier les règles de chaque plateforme avant de publier."
+   ],
+   "kpi": "visites venues des réseaux"
+  },
+  {
+   "m": "Photos, vidéos et visuels",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Photographier les produits avec une lumière et un cadrage constants.",
+    "Tourner des vidéos courtes en boutique, puis les réutiliser sur les sites et les e-mails."
+   ],
+   "kpi": "fiches avec photos à jour"
+  },
+  {
+   "m": "Suivi des résultats et IA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau par site : trafic, ventes, conversion, positions.",
+    "Des agents IA pour les relevés et les premiers jets, toujours relus."
+   ],
+   "kpi": "décisions prises chaque mois"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Plusieurs marques peuvent se gêner sur Google.",
+   "faire": "J'attribue à chaque site ses propres mots-clés pour qu'ils ne se concurrencent pas."
+  },
+  {
+   "t": "La publicité est très encadrée dans ce secteur.",
+   "faire": "Je mise sur le référencement et l'e-mail, et je relis chaque texte avant publication."
+  }
+ ]
+}
