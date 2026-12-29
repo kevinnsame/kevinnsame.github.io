@@ -52,7 +52,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
     try{ if(!sessionStorage.getItem("kn_ping")){ sessionStorage.setItem("kn_ping","1"); new Image().src = RELANCE_URL+"?a=ouverture&e="+encodeURIComponent(e); } }catch(x){}
   }
   try{
-    if(e){ if(!d && sessionStorage.getItem("kn_e")!==e) sessionStorage.removeItem("kn_d"); sessionStorage.setItem("kn_e", e); if(p) sessionStorage.setItem("kn_p", p); }
+    if(e){ if((!d || d.indexOf(".")<0) && sessionStorage.getItem("kn_e")!==e) sessionStorage.removeItem("kn_d"); sessionStorage.setItem("kn_e", e); if(p) sessionStorage.setItem("kn_p", p); }
     else { e = sessionStorage.getItem("kn_e") || ""; p = p || sessionStorage.getItem("kn_p") || ""; }
   }catch(x){}
   if(!e) return;
@@ -323,7 +323,7 @@ function el(tag, cls, txt){ var n=document.createElement(tag); if(cls) n.classNa
 
   (function(){
     var d=""; try{ d=sessionStorage.getItem("kn_d")||""; }catch(x){}
-    if(!d) return;
+    if(!d || d.indexOf(".")<0) return;
     var box=document.getElementById("hero-audit");
     function fill(txt, withLink, linkTxt){
       if(!box) return; box.innerHTML=""; box.hidden=false;
