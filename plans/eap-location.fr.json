@@ -1,0 +1,92 @@
+{
+ "d": "eap-location.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Stratégie SEO",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Relever les pages et les recherches qui apportent déjà des demandes.",
+    "Classer les sujets par machine, par ville et par potentiel de chiffre d'affaires."
+   ],
+   "kpi": "demandes venues de Google"
+  },
+  {
+   "m": "Pages villes et matériel",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Commencer par les villes et les machines les plus demandées : mini-pelle, nacelle, chariot télescopique.",
+    "Donner à chaque page un contenu propre : machines disponibles, délais, exemples de chantiers."
+   ],
+   "kpi": "pages indexées et demandes par page"
+  },
+  {
+   "m": "Pages produits",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Partir des fiches techniques : poids, hauteur, portée, usages.",
+    "Relier chaque machine à sa catégorie et aux villes."
+   ],
+   "kpi": "clics vers les fiches"
+  },
+  {
+   "m": "Nouveau nom de domaine",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lister toutes les anciennes adresses et vérifier chaque redirection.",
+    "Suivre l'indexation et les positions chaque semaine dans Search Console."
+   ],
+   "kpi": "trafic conservé"
+  },
+  {
+   "m": "Google Ads",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Reprendre les termes de recherche, ajouter les exclusions, écarter les particuliers.",
+    "Une annonce et une page par famille de matériel.",
+    "Régler le budget avec le chiffre d'affaires, pas seulement avec le nombre de demandes."
+   ],
+   "kpi": "chiffre d'affaires par euro investi"
+  },
+  {
+   "m": "Mesure et bilan",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Relier GA4, Search Console et l'outil interne pour suivre chaque demande jusqu'à la location.",
+    "Un bilan mensuel d'une page pour la direction."
+   ],
+   "kpi": "chiffre d'affaires par source"
+  },
+  {
+   "m": "LinkedIn, catalogue et nouveaux canaux",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Montrer des chantiers réels et des machines en service.",
+    "Noter ce que ChatGPT et Google répondent aux demandes de location, puis tester la publicité dans les assistants IA."
+   ],
+   "kpi": "demandes par canal"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Sur un chantier, la demande est urgente.",
+   "faire": "Le téléphone et le délai de réponse sont visibles dès le haut de page, surtout sur mobile."
+  },
+  {
+   "t": "L'activité doit s'ouvrir à d'autres pays.",
+   "faire": "Je construis des modèles de pages faciles à traduire."
+  }
+ ]
+}

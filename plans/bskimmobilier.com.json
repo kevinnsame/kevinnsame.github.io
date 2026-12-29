@@ -1,0 +1,92 @@
+{
+ "d": "bskimmobilier.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Google Ads, Meta Ads, LinkedIn Ads",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lire les comptes : campagnes, termes de recherche, audiences, budgets.",
+    "Séparer deux objectifs : trouver des vendeurs et recruter des mandataires.",
+    "Couper ce qui dépense sans apporter de contact."
+   ],
+   "kpi": "coût par contact qualifié"
+  },
+  {
+   "m": "Tracking",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Vérifier GA4, Tag Manager et les pixels avant de juger les campagnes.",
+    "Suivre chaque formulaire et chaque appel, de la publicité au contact."
+   ],
+   "kpi": "conversions fiables dans GA4"
+  },
+  {
+   "m": "Budget",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un point chaque semaine : dépensé, contacts, coût, décision.",
+    "Déplacer le budget vers les campagnes qui apportent de vrais projets."
+   ],
+   "kpi": "budget respecté et coût d'acquisition"
+  },
+  {
+   "m": "Pages d'atterrissage et tests A/B",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Une page pour l'estimation, une page pour devenir mandataire, chacune avec un seul formulaire.",
+    "Tester un élément à la fois : titre, visuel, longueur du formulaire."
+   ],
+   "kpi": "taux de conversion"
+  },
+  {
+   "m": "Visuels et vidéos publicitaires",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Des briefs courts pour le graphiste : cible, message, format.",
+    "Faire parler de vrais mandataires en vidéo, tournage et montage compris."
+   ],
+   "kpi": "taux de clic par visuel"
+  },
+  {
+   "m": "Affiliation des mandataires et cold e-mailing",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Écrire le parcours d'affiliation étape par étape, puis y placer les offres commerciales.",
+    "Des séquences courtes dans Lemlist, testées sur un petit groupe."
+   ],
+   "kpi": "réponses et inscriptions"
+  },
+  {
+   "m": "Tableaux de bord et veille",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau Looker Studio lisible en une minute.",
+    "Suivre les annonces des autres réseaux et proposer un nouveau canal à tester."
+   ],
+   "kpi": "tests menés jusqu'au bilan"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un vendeur et un futur mandataire ne cherchent pas la même chose.",
+   "faire": "Chaque public a ses campagnes, ses pages et son objectif."
+  },
+  {
+   "t": "Un contact rappelé vite vaut plus cher.",
+   "faire": "Je suis aussi le délai entre la demande et le premier appel."
+  }
+ ]
+}

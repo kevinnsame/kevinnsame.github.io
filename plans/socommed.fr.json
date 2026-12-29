@@ -1,0 +1,91 @@
+{
+ "d": "socommed.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Contenus produits",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Recenser les fiches du catalogue et noter ce qui manque : dimensions, normes, options, photos, documentation.",
+    "Fixer un modèle de fiche unique et commencer par les gammes les plus demandées : fauteuils, brancards, lits, chariots."
+   ],
+   "kpi": "fiches complètes par gamme"
+  },
+  {
+   "m": "Supports commerciaux et PDF",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Créer des modèles InDesign et Canva pour les fiches techniques, les plaquettes et les catalogues par service.",
+    "Demander aux commerciaux quel document leur manque le plus en rendez-vous, et le produire en premier."
+   ],
+   "kpi": "supports utilisés par les commerciaux"
+  },
+  {
+   "m": "Site internet",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Mettre à jour les pages, les visuels et les documents à télécharger.",
+    "Rendre la demande de devis visible depuis chaque produit."
+   ],
+   "kpi": "demandes de devis"
+  },
+  {
+   "m": "Référencement naturel",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Partir des recherches des acheteurs : fauteuil de dialyse, brancard de transfert, chevet hospitalier.",
+    "Réécrire les titres et les textes des catégories, puis relier les produits entre eux."
+   ],
+   "kpi": "clics Google vers les catégories"
+  },
+  {
+   "m": "Données produits dans Excel",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Un fichier de référence : code, fabricant, caractéristiques, prix, visuel, date de mise à jour.",
+    "Le site et les PDF partent du même fichier, pour éviter les écarts."
+   ],
+   "kpi": "erreurs corrigées"
+  },
+  {
+   "m": "Échanges avec les fabricants européens",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Demander photos, fiches et certificats en anglais, avec un suivi par fournisseur.",
+    "Traduire les documents et garder un lexique des termes médicaux."
+   ],
+   "kpi": "dossiers fournisseurs complets"
+  },
+  {
+   "m": "E-mailing et IA",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Un e-mail par type d'établissement, avec un seul produit ou un seul besoin.",
+    "Utiliser des agents IA pour les premiers jets, puis relire chaque donnée technique."
+   ],
+   "kpi": "clics et demandes de devis"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le poste est nouveau.",
+   "faire": "Je commence par écouter les commerciaux, puis je classe les demandes par urgence."
+  },
+  {
+   "t": "Un hôpital compare des caractéristiques précises.",
+   "faire": "Chaque chiffre publié est vérifié avec la documentation du fabricant."
+  }
+ ]
+}
