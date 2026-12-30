@@ -1,0 +1,81 @@
+{
+ "d": "agence-wam.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Prise en main des clients",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Lire les audits, les bilans et les objectifs de chaque client.",
+    "Rencontrer les responsables de compte et les équipes éditorial, technique, data et RP."
+   ],
+   "kpi": "une feuille de route à jour par client"
+  },
+  {
+   "m": "Audits SEO et GEO",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Vérifier la technique, les contenus et la popularité.",
+    "Relever où chaque client est cité par ChatGPT, Perplexity et les réponses IA de Google.",
+    "Classer les actions par gain attendu et par effort."
+   ],
+   "kpi": "actions validées par le client"
+  },
+  {
+   "m": "Stratégie et mots-clés",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Comparer chaque client à ses concurrents, sujet par sujet.",
+    "Donner aux équipes éditoriales des briefs prêts à rédiger."
+   ],
+   "kpi": "positions et trafic sur les sujets choisis"
+  },
+  {
+   "m": "Suivi et bilans",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau de bord Looker Studio par client, lisible en deux minutes.",
+    "À chaque bilan : ce qui a changé, pourquoi, et la suite."
+   ],
+   "kpi": "décisions prises à chaque bilan"
+  },
+  {
+   "m": "Appels d'offres",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Préparer une première analyse du site du prospect pour appuyer la réponse."
+   ],
+   "kpi": "réponses rendues à temps"
+  },
+  {
+   "m": "Veille et outils IA",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Créer des agents IA pour les relevés répétitifs, avec relecture humaine.",
+    "Partager les tests utiles avec l'équipe."
+   ],
+   "kpi": "temps gagné par audit"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un client ne lit pas un audit de 80 pages.",
+   "faire": "Je commence par les trois actions à lancer, le détail vient après."
+  },
+  {
+   "t": "La visibilité dans les réponses IA varie d'un jour à l'autre.",
+   "faire": "Je répète les mêmes questions chaque mois et je compare des tendances."
+  }
+ ]
+}

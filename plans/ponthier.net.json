@@ -1,0 +1,81 @@
+{
+ "d": "ponthier.net",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Poser un calendrier éditorial par saison de fruits et par temps fort.",
+    "Alterner recettes de chefs, producteurs et coulisses des ateliers en Corrèze."
+   ],
+   "kpi": "publications tenues et interactions"
+  },
+  {
+   "m": "Newsletters mensuelles",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un modèle commun, puis un contenu adapté aux distributeurs, utilisateurs, prospects et partenaires.",
+    "Préparer les textes assez tôt pour laisser le temps aux traductions.",
+    "Comparer les résultats de chaque envoi pour ajuster le suivant."
+   ],
+   "kpi": "ouvertures et clics par public"
+  },
+  {
+   "m": "Relations presse",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Mettre à jour le dossier de presse et la liste des médias.",
+    "Fixer le planning des communiqués et des achats d'espace sur l'année."
+   ],
+   "kpi": "retombées par sujet"
+  },
+  {
+   "m": "Kits marketing des temps forts",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Un kit par temps fort : visuels, textes, fiche d'utilisation.",
+    "Demander aux commerciaux et aux distributeurs ce qu'ils utilisent vraiment."
+   ],
+   "kpi": "kits utilisés par le réseau"
+  },
+  {
+   "m": "Projets Trade, Digital, Boissons et salons",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un planning partagé avec une date et un responsable par action."
+   ],
+   "kpi": "actions livrées à la date prévue"
+  },
+  {
+   "m": "Demandes internes, France et international",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Centraliser les demandes au même endroit et fixer un délai de réponse.",
+    "Préparer des réponses types en français et en anglais."
+   ],
+   "kpi": "délai de réponse"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Une newsletter traduite prend du retard au moindre changement.",
+   "faire": "Je fais valider le texte français avant de lancer les traductions."
+  },
+  {
+   "t": "La démarche B Corp et société à mission doit rester concrète.",
+   "faire": "Je m'appuie sur des faits vérifiés avec les équipes, jamais sur des promesses."
+  }
+ ]
+}
