@@ -1,0 +1,80 @@
+{
+ "d": "ecma-solutions.com",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Ligne et calendrier éditorial",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Écouter les équipes commerciales et le support : leurs questions deviennent des sujets.",
+    "Poser un calendrier commun aux cinq solutions, calé sur les échéances des cabinets."
+   ],
+   "kpi": "contenus publiés à la date prévue"
+  },
+  {
+   "m": "Articles, e-mailings, pages et vidéos",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Décliner chaque sujet en article, e-mail, publication LinkedIn et script vidéo.",
+    "Donner des briefs précis aux graphistes et vidéastes."
+   ],
+   "kpi": "demandes générées par contenu"
+  },
+  {
+   "m": "Génération de contacts et automatisation",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Créer un parcours d'e-mails par solution, de la découverte à la démonstration.",
+    "Relancer différemment les inscrits aux webinaires, présents ou absents."
+   ],
+   "kpi": "demandes de démonstration"
+  },
+  {
+   "m": "SEO, SEA et GEO",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Relever les questions des cabinets sur Google et dans les réponses IA.",
+    "Préparer les briefs de l'agence et suivre les positions chaque mois."
+   ],
+   "kpi": "positions et trafic par solution"
+  },
+  {
+   "m": "Site et parcours",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Vérifier le chemin entre la page d'accueil, chaque solution et la demande de démo.",
+    "Proposer des tests simples sur les pages les plus vues."
+   ],
+   "kpi": "taux de demande par page"
+  },
+  {
+   "m": "Mesure et bilans",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Un tableau de bord unique, avec les actions à garder, corriger ou arrêter."
+   ],
+   "kpi": "décisions prises à chaque bilan"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un cabinet et son client ne se posent pas les mêmes questions.",
+   "faire": "J'écris deux versions quand le sujet concerne les deux."
+  },
+  {
+   "t": "Un cabinet qui utilise une solution ne connaît pas toujours les quatre autres.",
+   "faire": "Je prévois des e-mails dédiés aux utilisateurs actuels."
+  }
+ ]
+}

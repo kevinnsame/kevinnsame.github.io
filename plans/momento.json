@@ -1,0 +1,81 @@
+{
+ "d": "momento",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Cadrage des projets web",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Recueillir les besoins des équipes marketing, commerciales et du groupe.",
+    "Classer les projets par gain attendu et par effort."
+   ],
+   "kpi": "une feuille de route validée"
+  },
+  {
+   "m": "Stratégie SEO et GEO",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Auditer la technique, les contenus et la popularité du site.",
+    "Relever les questions des professionnels de la construction sur Google et dans les réponses IA."
+   ],
+   "kpi": "trafic naturel et présence sur les sujets choisis"
+  },
+  {
+   "m": "Pilotage des prestataires",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Écrire pour chaque projet un brief avec livrable, responsable et date.",
+    "Tenir un point court chaque semaine et suivre les risques."
+   ],
+   "kpi": "livrables rendus à la date prévue"
+  },
+  {
+   "m": "Contenus",
+   "quand": "Mois 2",
+   "vu": "",
+   "faire": [
+    "Préparer avec l'équipe communication des briefs tirés des recherches réelles.",
+    "S'appuyer sur les experts internes et des cas clients."
+   ],
+   "kpi": "contenus publiés et contacts générés"
+  },
+  {
+   "m": "Parcours et conversion",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Analyser les pages et formulaires où les visiteurs abandonnent.",
+    "Tester un changement à la fois."
+   ],
+   "kpi": "demandes reçues par page"
+  },
+  {
+   "m": "Maintenance et mesure",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Vérifier avec l'IT les sauvegardes, les certificats et les redirections.",
+    "Partager un tableau de bord GA4 et Search Console lisible en deux minutes."
+   ],
+   "kpi": "incidents évités et décisions prises"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Le site français dépend aussi des choix du groupe en Europe.",
+   "faire": "Je clarifie dès le départ ce qui se décide en France et ce qui se décide au groupe."
+  },
+  {
+   "t": "Une migration peut faire perdre du trafic.",
+   "faire": "Je prépare les redirections avant et je contrôle les positions après."
+  }
+ ]
+}

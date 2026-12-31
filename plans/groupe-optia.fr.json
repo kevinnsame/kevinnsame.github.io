@@ -1,0 +1,80 @@
+{
+ "d": "groupe-optia.fr",
+ "kws": [],
+ "comp": null,
+ "perf": null,
+ "seo": null,
+ "lcp": null,
+ "issues": [],
+ "missions": [
+  {
+   "m": "Stratégie marketing du groupe",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Rencontrer les équipes des trois sociétés et noter les questions que posent leurs clients.",
+    "Fixer avec la direction un objectif simple par société."
+   ],
+   "kpi": "un plan validé par la direction"
+  },
+  {
+   "m": "Sites et référencement",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Donner une page claire à chaque société, dont le courtage en crédits et assurances.",
+    "Travailler les recherches locales au Havre et à Rouen, puis les fiches Google."
+   ],
+   "kpi": "positions locales et demandes reçues par le site"
+  },
+  {
+   "m": "Campagnes, newsletters et contacts",
+   "quand": "Mois 2 et 3",
+   "vu": "",
+   "faire": [
+    "Lancer une newsletter par type de client, avec un seul sujet par envoi.",
+    "Suivre chaque demande, du clic au rendez-vous."
+   ],
+   "kpi": "rendez-vous obtenus par canal"
+  },
+  {
+   "m": "Vidéos et témoignages",
+   "quand": "Mois 1 à 3",
+   "vu": "",
+   "faire": [
+    "Filmer des réponses courtes de conseillers aux questions les plus fréquentes.",
+    "Recueillir des témoignages clients avec leur accord écrit."
+   ],
+   "kpi": "vidéos publiées et vues jusqu'au bout"
+  },
+  {
+   "m": "Réseaux sociaux",
+   "quand": "Mois 1",
+   "vu": "",
+   "faire": [
+    "Définir une ligne éditoriale par société et un calendrier commun."
+   ],
+   "kpi": "publications tenues et messages reçus"
+  },
+  {
+   "m": "Outils et suivi informatique",
+   "quand": "Mois 1 et 2",
+   "vu": "",
+   "faire": [
+    "Faire l'inventaire du matériel, des licences et des accès avec les prestataires.",
+    "Écrire des fiches simples pour les outils utilisés chaque jour."
+   ],
+   "kpi": "délai de réponse aux demandes internes"
+  }
+ ],
+ "implicite": [
+  {
+   "t": "Un contenu sur le crédit ou le placement doit respecter des règles strictes.",
+   "faire": "Je prévois une relecture par un conseiller avant chaque publication."
+  },
+  {
+   "t": "Un même client peut avoir besoin des trois sociétés.",
+   "faire": "Je relie les pages entre elles pour orienter le visiteur vers le bon conseiller."
+  }
+ ]
+}
